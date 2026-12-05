@@ -83,43 +83,6 @@ export const INDUSTRY_CATEGORIES = [
       "Inhalation Anaesthesia Products",
       "Accessories"
     ]
-  },
-  {
-    "name": "Clinics & Nursing Homes",
-    "icon": "clinic",
-    "productCategories": [
-      "Surgical Tapes & Medical Fixation",
-      "Wound Care & Dressings",
-      "Infection Prevention",
-      "Skin Protection",
-      "Patient Monitoring Accessories",
-      "Alcohol-Based Hand Rubs",
-      "Surgical Hand Scrubs",
-      "Hand & Body Wash",
-      "General Surface Disinfectants",
-      "Hospital Surface Disinfectants",
-      "Instrument Disinfectants",
-      "Instrument Cleaning Solutions",
-      "Alcohol-Based Surface Disinfectants",
-      "Sporicidal Disinfectants",
-      "Skin Antiseptics",
-      "Fogging & Environmental Disinfection",
-      "Accessories"
-    ]
-  },
-  {
-    "name": "Biotechnology & Research",
-    "icon": "research",
-    "productCategories": [
-      "Infection Prevention",
-      "Sterilisation & Monitoring",
-      "General Surface Disinfectants",
-      "Hospital Surface Disinfectants",
-      "Alcohol-Based Surface Disinfectants",
-      "Pharmaceutical Disinfectants",
-      "Sporicidal Disinfectants",
-      "Fogging & Environmental Disinfection"
-    ]
   }
 ];
 
@@ -213,7 +176,7 @@ export const MEDICAL_CATEGORIES = [
 export const MEDICAL_PRODUCTS = [
   {
     "id": "3m-micropore-s-surgical-tape",
-    "name": "3M\u2122 Micropore\u2122 S Surgical Tape",
+    "name": "3M™ Micropore™ S Surgical Tape",
     "brand": "3M",
     "line": "Micropore",
     "category": "Surgical Tapes & Medical Fixation",
@@ -251,13 +214,12 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-micropore-surgical-tape-with-dispenser",
-    "name": "3M\u2122 Micropore\u2122 Surgical Tape with Dispenser",
+    "name": "3M™ Micropore™ Surgical Tape with Dispenser",
     "brand": "3M",
     "line": "Micropore",
     "category": "Surgical Tapes & Medical Fixation",
@@ -290,23 +252,22 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-micropore-surgical-tape-1530-series",
-    "name": "3M\u2122 Micropore\u2122 Surgical Tape, 1530 Series",
+    "name": "3M™ Micropore™ Surgical Tape, 1530 Series",
     "brand": "3M",
     "line": "Micropore",
     "category": "Surgical Tapes & Medical Fixation",
     "model": "Micropore",
-    "packaging": "1530-0 \u2014 1.25 cm \u00d7 9.14 m (0.5 in \u00d7 10 yd)",
+    "packaging": "1530-0 — 1.25 cm × 9.14 m (0.5 in × 10 yd)",
     "packOptions": [
-      "1530-0 \u2014 1.25 cm \u00d7 9.14 m (0.5 in \u00d7 10 yd)",
-      "1530-1 \u2014 2.5 cm \u00d7 9.14 m (1 in \u00d7 10 yd)",
-      "1530-2 \u2014 5 cm \u00d7 9.14 m (2 in \u00d7 10 yd)",
-      "1530-3 \u2014 7.6 cm \u00d7 9.14 m (3 in \u00d7 10 yd)"
+      "1530-0 — 1.25 cm × 9.14 m (0.5 in × 10 yd)",
+      "1530-1 — 2.5 cm × 9.14 m (1 in × 10 yd)",
+      "1530-2 — 5 cm × 9.14 m (2 in × 10 yd)",
+      "1530-3 — 7.6 cm × 9.14 m (3 in × 10 yd)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/2155944J/3m-micropore-surgical-tape-b-image-1.jpg",
@@ -327,23 +288,22 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-medipore-h-soft-cloth-surgical-tape-286xx",
-    "name": "3M\u2122 Medipore\u2122 H Soft Cloth Surgical Tape (286XX)",
+    "name": "3M™ Medipore™ H Soft Cloth Surgical Tape (286XX)",
     "brand": "3M",
     "line": "Medipore",
     "category": "Surgical Tapes & Medical Fixation",
     "model": "Medipore",
-    "packaging": "2861 \u2014 2.5 cm \u00d7 9.14 m (1 in \u00d7 10 yd)",
+    "packaging": "2861 — 2.5 cm × 9.14 m (1 in × 10 yd)",
     "packOptions": [
-      "2861 \u2014 2.5 cm \u00d7 9.14 m (1 in \u00d7 10 yd)",
-      "2862 \u2014 5 cm \u00d7 9.14 m (2 in \u00d7 10 yd)",
-      "2863 \u2014 7.6 cm \u00d7 9.14 m (3 in \u00d7 10 yd)",
-      "2864 \u2014 10.16 cm \u00d7 9.14 m (4 in \u00d7 10 yd)"
+      "2861 — 2.5 cm × 9.14 m (1 in × 10 yd)",
+      "2862 — 5 cm × 9.14 m (2 in × 10 yd)",
+      "2863 — 7.6 cm × 9.14 m (3 in × 10 yd)",
+      "2864 — 10.16 cm × 9.14 m (4 in × 10 yd)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/2383647J/medipore-h-family-of-tapes-out-of-package-on-white-background.jpg",
@@ -368,23 +328,22 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-durapore-surgical-tape",
-    "name": "3M\u2122 Durapore\u2122 Surgical Tape",
+    "name": "3M™ Durapore™ Surgical Tape",
     "brand": "3M",
     "line": "Durapore",
     "category": "Surgical Tapes & Medical Fixation",
     "model": "Durapore",
-    "packaging": "1538-0 \u2014 1.25 cm \u00d7 9.14 m (0.5 in \u00d7 10 yd)",
+    "packaging": "1538-0 — 1.25 cm × 9.14 m (0.5 in × 10 yd)",
     "packOptions": [
-      "1538-0 \u2014 1.25 cm \u00d7 9.14 m (0.5 in \u00d7 10 yd)",
-      "1538-1 \u2014 2.5 cm \u00d7 9.14 m (1 in \u00d7 10 yd)",
-      "1538-2 \u2014 5 cm \u00d7 9.14 m (2 in \u00d7 10 yd)",
-      "1538-3 \u2014 7.6 cm \u00d7 9.14 m (3 in \u00d7 10 yd)"
+      "1538-0 — 1.25 cm × 9.14 m (0.5 in × 10 yd)",
+      "1538-1 — 2.5 cm × 9.14 m (1 in × 10 yd)",
+      "1538-2 — 5 cm × 9.14 m (2 in × 10 yd)",
+      "1538-3 — 7.6 cm × 9.14 m (3 in × 10 yd)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/1013736J/durapore-family-photo.jpg",
@@ -407,13 +366,12 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-tegaderm-hp-pad-film-dressing-with-non-adherent-pad",
-    "name": "3M\u2122 Tegaderm\u2122 HP+Pad Film Dressing with Non-Adherent Pad",
+    "name": "3M™ Tegaderm™ HP+Pad Film Dressing with Non-Adherent Pad",
     "brand": "3M",
     "line": "Tegaderm",
     "category": "Wound Care & Dressings",
@@ -458,20 +416,19 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-tegaderm-transparent-film-dressing-frame-style",
-    "name": "3M\u2122 Tegaderm\u2122 Transparent Film Dressing Frame Style",
+    "name": "3M™ Tegaderm™ Transparent Film Dressing Frame Style",
     "brand": "3M",
     "line": "Tegaderm",
     "category": "Wound Care & Dressings",
     "model": "3M ID IA410112329",
-    "packaging": "1623WIN \u2014 6 cm \u00d7 7 cm Frame Style Dressing",
+    "packaging": "1623WIN — 6 cm × 7 cm Frame Style Dressing",
     "packOptions": [
-      "1623WIN \u2014 6 cm \u00d7 7 cm Frame Style Dressing"
+      "1623WIN — 6 cm × 7 cm Frame Style Dressing"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/1156846J/ia410112329.jpg",
@@ -494,20 +451,19 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-tegaderm-8526in",
-    "name": "3M\u2122 Tegaderm\u2122 8526IN",
+    "name": "3M™ Tegaderm™ 8526IN",
     "brand": "3M",
     "line": "Tegaderm",
     "category": "Wound Care & Dressings",
     "model": "3M ID IA410134711",
-    "packaging": "8526IN \u2014 10 cm \u00d7 12 cm Film Dressing",
+    "packaging": "8526IN — 10 cm × 12 cm Film Dressing",
     "packOptions": [
-      "8526IN \u2014 10 cm \u00d7 12 cm Film Dressing"
+      "8526IN — 10 cm × 12 cm Film Dressing"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/1156913J",
@@ -530,13 +486,12 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-avagard-chlorhexidine-gluconate-1-solution-and-ethyl-alcohol-61-w-w-surgical-and-healthcare-personnel-hand-antiseptic-with-moisturizers",
-    "name": "3M\u2122 Avagard\u2122 (Chlorhexidine Gluconate 1% Solution and Ethyl Alcohol 61% w/w) Surgical and Healthcare Personnel Hand Antiseptic with Moisturizers",
+    "name": "3M™ Avagard™ (Chlorhexidine Gluconate 1% Solution and Ethyl Alcohol 61% w/w) Surgical and Healthcare Personnel Hand Antiseptic with Moisturizers",
     "brand": "3M",
     "line": "Avagard",
     "category": "Infection Prevention",
@@ -566,14 +521,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-skin-prepping-antiseptic-solution-chg-2-w-v-and-isopropyl-alcohol-ip-70-v-v",
-    "name": "3M\u2122 Skin Prepping Antiseptic Solution, CHG 2% W/V and Isopropyl Alcohol IP 70% V/V",
+    "name": "3M™ Skin Prepping Antiseptic Solution, CHG 2% W/V and Isopropyl Alcohol IP 70% V/V",
     "brand": "3M",
     "line": "3M Medical",
     "category": "Infection Prevention",
@@ -608,14 +561,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-avagard-chg-handrub",
-    "name": "3M\u2122 Avagard\u2122 CHG Handrub",
+    "name": "3M™ Avagard™ CHG Handrub",
     "brand": "3M",
     "line": "Avagard",
     "category": "Infection Prevention",
@@ -652,14 +603,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-avagard-handrub",
-    "name": "3M\u2122 Avagard\u2122 Handrub",
+    "name": "3M™ Avagard™ Handrub",
     "brand": "3M",
     "line": "Avagard",
     "category": "Infection Prevention",
@@ -695,14 +644,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-avagard-chg-scrub-4",
-    "name": "3M\u2122 Avagard\u2122 CHG Scrub 4%",
+    "name": "3M™ Avagard™ CHG Scrub 4%",
     "brand": "3M",
     "line": "Avagard",
     "category": "Infection Prevention",
@@ -737,14 +684,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-avagard-foam-handrub",
-    "name": "3M\u2122 Avagard\u2122 Foam Handrub",
+    "name": "3M™ Avagard™ Foam Handrub",
     "brand": "3M",
     "line": "Avagard",
     "category": "Infection Prevention",
@@ -778,24 +723,22 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-cavilon-no-sting-barrier-film",
-    "name": "3M\u2122 Cavilon\u2122 No Sting Barrier Film",
+    "name": "3M™ Cavilon™ No Sting Barrier Film",
     "brand": "3M",
     "line": "Cavilon",
     "category": "Skin Protection",
     "model": "3M ID B00042019",
-    "packaging": "3343 \u2014 1 mL Wand Applicator",
+    "packaging": "3343 — 1 mL Wand Applicator",
     "packOptions": [
-      "3343 \u2014 1 mL Wand Applicator",
-      "3344 \u2014 28 mL Spray Bottle",
-      "3345 \u2014 3 mL Wand Applicator",
-      "3346 \u2014 1 mL Foam Applicator"
+      "3343 — 1 mL Wand Applicator",
+      "3344 — 28 mL Spray Bottle",
+      "3345 — 3 mL Wand Applicator",
+      "3346 — 1 mL Foam Applicator"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/801975J/cavilon-no-sting-barrier-film-family-3343-3344-3345-3346.jpg",
@@ -804,7 +747,7 @@ export const MEDICAL_PRODUCTS = [
       "https://multimedia.3m.com/mws/media/801975J/cavilon-no-sting-barrier-film-family-3343-3344-3345-3346.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042019/",
-    "description": "Clinically-Proven \u2013 Supported by more clinical evidence than any other moisture barrier or barrier film, 70+ clinical studies  Versatile Solution that Guards Skin From the Outside in- solution for many skin problems including, medical adhesive-related skin injury (MARSI), periwound skin damage, peristomal skin damage, incontinence-associated dermatitis and other mositure and friction skin damage prevention needs  Patient Friendly \u2013 Alcohol-free, hypoallergenic formula won't sting or irritate skin -- can be used on intact or damaged skin",
+    "description": "Clinically-Proven – Supported by more clinical evidence than any other moisture barrier or barrier film, 70+ clinical studies  Versatile Solution that Guards Skin From the Outside in- solution for many skin problems including, medical adhesive-related skin injury (MARSI), periwound skin damage, peristomal skin damage, incontinence-associated dermatitis and other mositure and friction skin damage prevention needs  Patient Friendly – Alcohol-free, hypoallergenic formula won't sting or irritate skin -- can be used on intact or damaged skin",
     "applications": [
       "Model / Size: 3343 / 3344 / 3345 / 3346 (options on 3M site)"
     ],
@@ -816,20 +759,19 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-attest-rapid-readout-biological-indicator-1295-for-vaporized-hydrogen-peroxide-sterilization",
-    "name": "3M\u2122 Attest\u2122 Rapid Readout Biological Indicator 1295 for vaporized hydrogen peroxide sterilization",
+    "name": "3M™ Attest™ Rapid Readout Biological Indicator 1295 for vaporized hydrogen peroxide sterilization",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B00042761",
-    "packaging": "1295 \u2014 30 Indicators/Bag (Pink Cap, VH2O2)",
+    "packaging": "1295 — 30 Indicators/Bag (Pink Cap, VH2O2)",
     "packOptions": [
-      "1295 \u2014 30 Indicators/Bag (Pink Cap, VH2O2)"
+      "1295 — 30 Indicators/Bag (Pink Cap, VH2O2)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/1882556J/sterilization-monitoring.jpg",
@@ -838,7 +780,7 @@ export const MEDICAL_PRODUCTS = [
       "https://multimedia.3m.com/mws/media/1882556J/sterilization-monitoring.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042761/",
-    "description": "Biological indicator provides results in just 24-minutes  The single-use, 3M\u2122 Steri-Gas\u2122 Cartridge (100% EO) is punctured only when the chamber door is sealed and the proper vacuum has been drawn, ensuring that gas remains safely inside the chamber  Ethylene oxide is a proven, efficacious sterilant offering maximum assurance that instruments are sterilized",
+    "description": "Biological indicator provides results in just 24-minutes  The single-use, 3M™ Steri-Gas™ Cartridge (100% EO) is punctured only when the chamber door is sealed and the proper vacuum has been drawn, ensuring that gas remains safely inside the chamber  Ethylene oxide is a proven, efficacious sterilant offering maximum assurance that instruments are sterilized",
     "applications": [
       "Model / Size: 1295"
     ],
@@ -852,13 +794,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-attest-ethylene-oxide-biological-indicator",
-    "name": "3M\u2122 Attest\u2122 Ethylene Oxide Biological Indicator",
+    "name": "3M™ Attest™ Ethylene Oxide Biological Indicator",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
@@ -866,7 +807,7 @@ export const MEDICAL_PRODUCTS = [
     "packaging": "1264-S (3M ID 70200750571)",
     "packOptions": [
       "1264-S (3M ID 70200750571)",
-      "3M\u2122 Attest\u2122 Ethylene Oxide Biological Indicator - Green, Green (3M ID 70200536962)"
+      "3M™ Attest™ Ethylene Oxide Biological Indicator - Green, Green (3M ID 70200536962)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/278446J/attest-1264.jpg",
@@ -894,20 +835,19 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-attest-super-rapid-steam-biological-indicator-1492v",
-    "name": "3M\u2122 Attest\u2122 Super Rapid Steam Biological Indicator, 1492V",
+    "name": "3M™ Attest™ Super Rapid Steam Biological Indicator, 1492V",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B00042766",
-    "packaging": "1492V \u2014 50 Indicators/Box (Brown Cap, Steam 24-min)",
+    "packaging": "1492V — 50 Indicators/Box (Brown Cap, Steam 24-min)",
     "packOptions": [
-      "1492V \u2014 50 Indicators/Box (Brown Cap, Steam 24-min)"
+      "1492V — 50 Indicators/Box (Brown Cap, Steam 24-min)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/1882556J/sterilization-monitoring.jpg",
@@ -916,7 +856,7 @@ export const MEDICAL_PRODUCTS = [
       "https://multimedia.3m.com/mws/media/1882556J/sterilization-monitoring.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042766/",
-    "description": "Provides BI results in 24 minutes in 3M Attest 490/490H Auto-readers with software version 4.2.7 or greater  Dynamic-air-removal (Pre-vacuum and SFPP): 132\u02daC (270\u02daF) 3 or 4 min. 135\u02daC (275\u02daF) 3 min  Meets ISO and FDA performance requirements for biological indicators",
+    "description": "Provides BI results in 24 minutes in 3M Attest 490/490H Auto-readers with software version 4.2.7 or greater  Dynamic-air-removal (Pre-vacuum and SFPP): 132˚C (270˚F) 3 or 4 min. 135˚C (275˚F) 3 min  Meets ISO and FDA performance requirements for biological indicators",
     "applications": [
       "Model / Size: 1492V"
     ],
@@ -930,20 +870,19 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-comply-lead-free-steam-indicator-tape-1322-aami-class-1",
-    "name": "3M\u2122 Comply\u2122 Lead Free Steam Indicator Tape 1322 (AAMI Class 1)",
+    "name": "3M™ Comply™ Lead Free Steam Indicator Tape 1322 (AAMI Class 1)",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B00043059",
-    "packaging": "1322-18MM \u2014 18 mm \u00d7 55 m Roll (28 Rolls/Case)",
+    "packaging": "1322-18MM — 18 mm × 55 m Roll (28 Rolls/Case)",
     "packOptions": [
-      "1322-18MM \u2014 18 mm \u00d7 55 m Roll (28 Rolls/Case)"
+      "1322-18MM — 18 mm × 55 m Roll (28 Rolls/Case)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/1369106J/comply-tape-1322-steam-lr.jpg",
@@ -966,20 +905,19 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-comply-ethylene-oxide-chemical-indicator-strip-1251",
-    "name": "3M\u2122 Comply\u2122 Ethylene Oxide Chemical Indicator Strip, 1251",
+    "name": "3M™ Comply™ Ethylene Oxide Chemical Indicator Strip, 1251",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B00042802",
-    "packaging": "1251 \u2014 240 Strips/Box (EO Sterilization)",
+    "packaging": "1251 — 240 Strips/Box (EO Sterilization)",
     "packOptions": [
-      "1251 \u2014 240 Strips/Box (EO Sterilization)"
+      "1251 — 240 Strips/Box (EO Sterilization)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/11156J/comply-eo-steam-chemical-indicator-strips-1251.jpg",
@@ -1002,20 +940,19 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-comply-hydrogen-peroxide-chemical-indicator-1248-for-vaporized-hydrogen-peroxide-sterilization",
-    "name": "3M\u2122 Comply\u2122 Hydrogen Peroxide Chemical Indicator 1248, for vaporized hydrogen peroxide sterilization",
+    "name": "3M™ Comply™ Hydrogen Peroxide Chemical Indicator 1248, for vaporized hydrogen peroxide sterilization",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B10057970",
-    "packaging": "1248 \u2014 250 Strips/Box (Hydrogen Peroxide)",
+    "packaging": "1248 — 250 Strips/Box (Hydrogen Peroxide)",
     "packOptions": [
-      "1248 \u2014 250 Strips/Box (Hydrogen Peroxide)"
+      "1248 — 250 Strips/Box (Hydrogen Peroxide)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/1216493J/comply-hydrogen-peroxide-chemical-indicator-1248.jpg",
@@ -1024,7 +961,7 @@ export const MEDICAL_PRODUCTS = [
       "https://multimedia.3m.com/mws/media/1216493J/comply-hydrogen-peroxide-chemical-indicator-1248.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b10057970/",
-    "description": "After processing in a vaporized hydrogen peroxide sterilization cycle, the blue bar changes toward pink. If the colour change is not complete, inadequate exposure to vaporized hydrogen peroxide is indicated  For use in STERRAD\u00ae 100, 100S, NX\u00ae (Standard and Advanced cycles), 100NX\u00ae (Standard, Flex, Express and Duo cycles), AMSCO\u00ae V-PRO\u2122 1 (Lumen cycle), AMSCO\u00ae V-PRO\u2122 1 Plus (Lumen and Non Lumen cycles), and AMSCO\u00ae V-PRO\u2122 maX Low Temperature Sterilization System (Lumen, Non Lumen, and Flexible cycles) sterilizers  Consistent blue-toward-pink colour change for all 3M chemical indicators for vaporized hydrogen peroxide",
+    "description": "After processing in a vaporized hydrogen peroxide sterilization cycle, the blue bar changes toward pink. If the colour change is not complete, inadequate exposure to vaporized hydrogen peroxide is indicated  For use in STERRAD® 100, 100S, NX® (Standard and Advanced cycles), 100NX® (Standard, Flex, Express and Duo cycles), AMSCO® V-PRO™ 1 (Lumen cycle), AMSCO® V-PRO™ 1 Plus (Lumen and Non Lumen cycles), and AMSCO® V-PRO™ maX Low Temperature Sterilization System (Lumen, Non Lumen, and Flexible cycles) sterilizers  Consistent blue-toward-pink colour change for all 3M chemical indicators for vaporized hydrogen peroxide",
     "applications": [
       "Model / Size: 1248"
     ],
@@ -1038,13 +975,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-attest-rapid-steam-biological-indicator",
-    "name": "3M\u2122 Attest\u2122 Rapid Steam Biological Indicator",
+    "name": "3M™ Attest™ Rapid Steam Biological Indicator",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
@@ -1078,20 +1014,19 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-attest-rapid-ethylene-oxide-biological-indicator-1294",
-    "name": "3M\u2122 Attest\u2122 Rapid Ethylene Oxide Biological Indicator, 1294",
+    "name": "3M™ Attest™ Rapid Ethylene Oxide Biological Indicator, 1294",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B00042759",
-    "packaging": "1294 \u2014 50 Each/Carton \u00b7 4 Cartons/Case (Green Cap)",
+    "packaging": "1294 — 50 Each/Carton · 4 Cartons/Case (Green Cap)",
     "packOptions": [
-      "1294 \u2014 50 Each/Carton \u00b7 4 Cartons/Case (Green Cap)"
+      "1294 — 50 Each/Carton · 4 Cartons/Case (Green Cap)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/109083J/attest-rapid-readout-biological-indicators-for-eo.jpg",
@@ -1100,7 +1035,7 @@ export const MEDICAL_PRODUCTS = [
       "https://multimedia.3m.com/mws/media/109083J/attest-rapid-readout-biological-indicators-for-eo.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042759/",
-    "description": "Compliant with ANSI/AAMI/ISO 11138:2006 Parts 1 and 2  4-hour readout  Used in conjunction with the 3M\u2122 Attest\u2122 Auto-reader 390G",
+    "description": "Compliant with ANSI/AAMI/ISO 11138:2006 Parts 1 and 2  4-hour readout  Used in conjunction with the 3M™ Attest™ Auto-reader 390G",
     "applications": [
       "Model / Size: 1294, 50 Each per Carton, 4 Cartons/Case"
     ],
@@ -1114,13 +1049,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-attest-steam-biological-indicator",
-    "name": "3M\u2122 Attest\u2122 Steam Biological Indicator",
+    "name": "3M™ Attest™ Steam Biological Indicator",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
@@ -1154,20 +1088,19 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-comply-steam-type-4-chemical-indicator-strip-1250",
-    "name": "3M\u2122 Comply\u2122 Steam Type 4 Chemical Indicator Strip, 1250",
+    "name": "3M™ Comply™ Steam Type 4 Chemical Indicator Strip, 1250",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID 70200614793",
-    "packaging": "1250 \u2014 Class 4 Steam Indicator Strip (240/Box)",
+    "packaging": "1250 — Class 4 Steam Indicator Strip (240/Box)",
     "packOptions": [
-      "1250 \u2014 Class 4 Steam Indicator Strip (240/Box)"
+      "1250 — Class 4 Steam Indicator Strip (240/Box)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/11155J/comply-steam-chemical-indicator-strip-1250.jpg",
@@ -1176,7 +1109,7 @@ export const MEDICAL_PRODUCTS = [
       "https://multimedia.3m.com/mws/media/11155J/comply-steam-chemical-indicator-strip-1250.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000057872/",
-    "description": "Can be used in all 121-134\u00b0C steam sterilization cycles  Color changes fro yellow to dark brown/black when exposed to steam sterilization. For use in all steam sterilizers  Long strip of chemical indicator ink printed on perforated-style strip. Allows full- or half-length use for different pack sizes. Have a large portion of indicator ink for a greater area of monitoring in the pack",
+    "description": "Can be used in all 121-134°C steam sterilization cycles  Color changes fro yellow to dark brown/black when exposed to steam sterilization. For use in all steam sterilizers  Long strip of chemical indicator ink printed on perforated-style strip. Allows full- or half-length use for different pack sizes. Have a large portion of indicator ink for a greater area of monitoring in the pack",
     "applications": [
       "Model / Size: 1250"
     ],
@@ -1190,20 +1123,19 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-comply-bowie-dick-plus-test-pack-with-early-warning-test-sheet-00135lf-aami-class-2",
-    "name": "3M\u2122 Comply\u2122 Bowie-Dick Plus Test Pack with Early Warning Test Sheet 00135LF (AAMI Class 2)",
+    "name": "3M™ Comply™ Bowie-Dick Plus Test Pack with Early Warning Test Sheet 00135LF (AAMI Class 2)",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID 70200760729",
-    "packaging": "00135LF \u2014 5 Test Packs/Case with Early Warning Sheet",
+    "packaging": "00135LF — 5 Test Packs/Case with Early Warning Sheet",
     "packOptions": [
-      "00135LF \u2014 5 Test Packs/Case with Early Warning Sheet"
+      "00135LF — 5 Test Packs/Case with Early Warning Sheet"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/637317J/comply-bowie-dick-test-pack-00135lf.jpg",
@@ -1227,20 +1159,19 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-comply-bowie-dick-test-pack-1233lf-aami-class-2",
-    "name": "3M\u2122 Comply\u2122 Bowie-Dick Test Pack 1233LF (AAMI Class 2)",
+    "name": "3M™ Comply™ Bowie-Dick Test Pack 1233LF (AAMI Class 2)",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID 70200760745",
-    "packaging": "1233LF \u2014 30 Test Packs/Case (AAMI Class 2)",
+    "packaging": "1233LF — 30 Test Packs/Case (AAMI Class 2)",
     "packOptions": [
-      "1233LF \u2014 30 Test Packs/Case (AAMI Class 2)"
+      "1233LF — 30 Test Packs/Case (AAMI Class 2)"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/692624J/comply-bowie-dick-test-pack-1233lf.jpg",
@@ -1264,13 +1195,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "3m-bair-hugger-warming-unit-model-77500",
-    "name": "3M\u2122 Bair Hugger\u2122 Warming Unit, Model 77500",
+    "name": "3M™ Bair Hugger™ Warming Unit, Model 77500",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
@@ -1286,7 +1216,7 @@ export const MEDICAL_PRODUCTS = [
       "https://multimedia.3m.com/mws/media/804008J/3m-bair-hugger-temperature-management-unit-model-775.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042359/",
-    "description": "3M\u2122 Bair Hugger\u2122 warming units provide safe, quiet and effective warming to patients around the world  Adjustable airflow, precise temperature delivery and ease of use from a single, quiet warming unit  Safe, quick temperature response",
+    "description": "3M™ Bair Hugger™ warming units provide safe, quiet and effective warming to patients around the world  Adjustable airflow, precise temperature delivery and ease of use from a single, quiet warming unit  Safe, quick temperature response",
     "applications": [
       "Model / Size: 77500"
     ],
@@ -1303,7 +1233,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-temperature-monitoring-patient-sensors",
-    "name": "3M\u2122 Bair Hugger\u2122 Temperature Monitoring Patient Sensors",
+    "name": "3M™ Bair Hugger™ Temperature Monitoring Patient Sensors",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
@@ -1319,7 +1249,7 @@ export const MEDICAL_PRODUCTS = [
       "https://multimedia.3m.com/mws/media/879797J/3m-spoton-temperature-monitoring-system.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042343/",
-    "description": "Non-invasive technique: A single-use sensor is placed on the patient's forehead before surgery and is worn throughout the perioperative journey  Accurate: In a clinical trial comparing the SpotOn system to pulmonary artery catheters, the SpotOn system bias was less than 0.23 \u00b0C\u00b9  Continuous: The temperature is always displayed. A patient temperature trend graph provides two hours of temperature data",
+    "description": "Non-invasive technique: A single-use sensor is placed on the patient's forehead before surgery and is worn throughout the perioperative journey  Accurate: In a clinical trial comparing the SpotOn system to pulmonary artery catheters, the SpotOn system bias was less than 0.23 °C¹  Continuous: The temperature is always displayed. A patient temperature trend graph provides two hours of temperature data",
     "applications": [
       "Model / Size: 36000"
     ],
@@ -1336,7 +1266,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-underbody-warming-blanket",
-    "name": "3M\u2122 Bair Hugger\u2122 Underbody Warming Blanket",
+    "name": "3M™ Bair Hugger™ Underbody Warming Blanket",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
@@ -1381,14 +1311,14 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-warming-blanket-full-access-underbody",
-    "name": "3M\u2122 Bair Hugger\u2122 Warming Blanket, Full Access Underbody",
+    "name": "3M™ Bair Hugger™ Warming Blanket, Full Access Underbody",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
     "model": "3M ID 70201185843",
-    "packaging": "63500 \u2014 Full Access Underbody (91 cm \u00d7 221 cm) \u00b7 5/Case",
+    "packaging": "63500 — Full Access Underbody (91 cm × 221 cm) · 5/Case",
     "packOptions": [
-      "63500 \u2014 Full Access Underbody (91 cm \u00d7 221 cm) \u00b7 5/Case"
+      "63500 — Full Access Underbody (91 cm × 221 cm) · 5/Case"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/803977J/3m-bair-hugger-full-access-underbody-blanket-model-635-637.jpg",
@@ -1416,14 +1346,14 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-warming-blanket-lithotomy-underbody",
-    "name": "3M\u2122 Bair Hugger\u2122 Warming Blanket, Lithotomy Underbody",
+    "name": "3M™ Bair Hugger™ Warming Blanket, Lithotomy Underbody",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
     "model": "3M ID 70201185827",
-    "packaging": "58501 \u2014 Lithotomy Underbody (91 cm \u00d7 188 cm) \u00b7 10/Case",
+    "packaging": "58501 — Lithotomy Underbody (91 cm × 188 cm) · 10/Case",
     "packOptions": [
-      "58501 \u2014 Lithotomy Underbody (91 cm \u00d7 188 cm) \u00b7 10/Case"
+      "58501 — Lithotomy Underbody (91 cm × 188 cm) · 10/Case"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/803979J/3m-bair-hugger-lithotomy-underbody-blanket-model-585.jpg",
@@ -1454,14 +1384,14 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-warming-blanket-surgical-access",
-    "name": "3M\u2122 Bair Hugger\u2122 Warming Blanket, Surgical Access",
+    "name": "3M™ Bair Hugger™ Warming Blanket, Surgical Access",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
     "model": "3M ID 70201185801",
-    "packaging": "57000 \u2014 Surgical Access Blanket (213 cm \u00d7 91 cm) \u00b7 10/Case",
+    "packaging": "57000 — Surgical Access Blanket (213 cm × 91 cm) · 10/Case",
     "packOptions": [
-      "57000 \u2014 Surgical Access Blanket (213 cm \u00d7 91 cm) \u00b7 10/Case"
+      "57000 — Surgical Access Blanket (213 cm × 91 cm) · 10/Case"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/804044J/3m-bair-hugger-surgical-access-blanket-model-570.jpg",
@@ -1490,14 +1420,14 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-warming-blanket-lower-body",
-    "name": "3M\u2122 Bair Hugger\u2122 Warming Blanket, Lower Body",
+    "name": "3M™ Bair Hugger™ Warming Blanket, Lower Body",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
     "model": "3M ID 70201185710",
-    "packaging": "52500 \u2014 Lower Body Blanket (152 cm \u00d7 91 cm) \u00b7 10/Case",
+    "packaging": "52500 — Lower Body Blanket (152 cm × 91 cm) · 10/Case",
     "packOptions": [
-      "52500 \u2014 Lower Body Blanket (152 cm \u00d7 91 cm) \u00b7 10/Case"
+      "52500 — Lower Body Blanket (152 cm × 91 cm) · 10/Case"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/803980J/3m-bair-hugger-lower-body-blanket-model-525.jpg",
@@ -1525,14 +1455,14 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-warming-blanket-multi-position-upper-body",
-    "name": "3M\u2122 Bair Hugger\u2122 Warming Blanket, Multi-position Upper Body",
+    "name": "3M™ Bair Hugger™ Warming Blanket, Multi-position Upper Body",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
     "model": "3M ID 70201185876",
-    "packaging": "62200 \u2014 Multi-position Upper Body (198 cm \u00d7 60 cm) \u00b7 10/Case",
+    "packaging": "62200 — Multi-position Upper Body (198 cm × 60 cm) · 10/Case",
     "packOptions": [
-      "62200 \u2014 Multi-position Upper Body (198 cm \u00d7 60 cm) \u00b7 10/Case"
+      "62200 — Multi-position Upper Body (198 cm × 60 cm) · 10/Case"
     ],
     "colorOptions": [],
     "image": "https://multimedia.3m.com/mws/media/1270365J",
@@ -1562,8 +1492,8 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "littmann-core-digital-stethoscope",
-    "name": "Littmann\u00ae CORE Digital Stethoscope",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® CORE Digital Stethoscope",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "Littmann",
@@ -1587,21 +1517,20 @@ export const MEDICAL_PRODUCTS = [
       "Model / Size: Multiple options on 3M site"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Color Options": "3 options available"
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-stethoscope-spare-parts-kit-lightweight-ii-s-e",
-    "name": "Littmann\u00ae Stethoscope Spare Parts Kit, Lightweight II S.E.",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Stethoscope Spare Parts Kit, Lightweight II S.E.",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70200788407",
@@ -1630,7 +1559,7 @@ export const MEDICAL_PRODUCTS = [
       "Model: 40020"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70200788407",
@@ -1638,14 +1567,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-stethoscope-spare-parts-kit-master-cardiology",
-    "name": "Littmann\u00ae Stethoscope Spare Parts Kit, Master Cardiology\u2122",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Stethoscope Spare Parts Kit, Master Cardiology™",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70200788332",
@@ -1676,7 +1604,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 40011, 40018"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70200788332",
@@ -1684,14 +1612,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-stethoscope-spare-parts-kit-classic-ii-infant-assembly",
-    "name": "Littmann\u00ae Stethoscope Spare Parts Kit, Classic II Infant Assembly",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Stethoscope Spare Parts Kit, Classic II Infant Assembly",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70200788357",
@@ -1715,7 +1642,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / Size: 40013"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70200788357",
@@ -1723,14 +1650,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-stethoscope-spare-parts-kit-classic-iii-cardiology-iv-and-core",
-    "name": "Littmann\u00ae Stethoscope Spare Parts Kit, Classic III\u2122, Cardiology IV\u2122 and CORE",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Stethoscope Spare Parts Kit, Classic III™, Cardiology IV™ and CORE",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70201174557",
@@ -1761,7 +1687,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 40016, 40017"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70201174557",
@@ -1769,14 +1695,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-stethoscope-spare-parts-kit-master-classic",
-    "name": "Littmann\u00ae Stethoscope Spare Parts Kit, Master Classic\u2122",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Stethoscope Spare Parts Kit, Master Classic™",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70200788423",
@@ -1807,7 +1732,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 40022, 40023"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70200788423",
@@ -1815,14 +1740,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-stethoscope-spare-parts-kit-classic-ii-s-e",
-    "name": "Littmann\u00ae Stethoscope Spare Parts Kit, Classic II S.E.",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Stethoscope Spare Parts Kit, Classic II S.E.",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70200788258",
@@ -1853,7 +1777,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 40005, 40006"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70200788258",
@@ -1861,14 +1785,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-stethoscope-spare-parts-kit-snap-tight-soft-sealing-eartips-large-and-small",
-    "name": "Littmann\u00ae Stethoscope Spare Parts Kit, Snap Tight Soft-Sealing Eartips, Large and Small",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Stethoscope Spare Parts Kit, Snap Tight Soft-Sealing Eartips, Large and Small",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70200788209",
@@ -1898,7 +1821,7 @@ export const MEDICAL_PRODUCTS = [
       "Model: 40002"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70200788209",
@@ -1906,14 +1829,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-stethoscope-spare-parts-kit-classic-ii-pediatric-diaphragm-assembly",
-    "name": "Littmann\u00ae Stethoscope Spare Parts Kit, Classic II Pediatric Diaphragm Assembly",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Stethoscope Spare Parts Kit, Classic II Pediatric Diaphragm Assembly",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70200788340",
@@ -1937,7 +1859,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / Size: 40012"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70200788340",
@@ -1945,14 +1867,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-stethoscope-identification-tag",
-    "name": "Littmann\u00ae Stethoscope Identification Tag",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Stethoscope Identification Tag",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70200788217",
@@ -1976,7 +1897,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 40007, 40008"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70200788217",
@@ -1984,14 +1905,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-classic-ii-infant-stethoscope",
-    "name": "Littmann\u00ae Classic II Infant Stethoscope",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Classic II Infant Stethoscope",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70201184754",
@@ -2024,7 +1944,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 2124, 2114R, 2157, 2114"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70201184754",
@@ -2032,14 +1952,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-classic-ii-pediatric-stethoscope",
-    "name": "Littmann\u00ae Classic II Pediatric Stethoscope",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Classic II Pediatric Stethoscope",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70201184747",
@@ -2073,7 +1992,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 2122, 2119, 2113R, 2153, 2113"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70201184747",
@@ -2081,14 +2000,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-lightweight-ii-s-e-stethoscope",
-    "name": "Littmann\u00ae Lightweight II S.E. Stethoscope",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Lightweight II S.E. Stethoscope",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70201184762",
@@ -2115,7 +2033,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 2450, 2451"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70201184762",
@@ -2123,14 +2041,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-master-cardiology-stethoscope",
-    "name": "Littmann\u00ae Master Cardiology\u2122 Stethoscope",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Master Cardiology™ Stethoscope",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70201184440",
@@ -2166,7 +2083,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 2160, 2161, 2167, 2176, 2163, 2164, 2175"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70201184440",
@@ -2174,14 +2091,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-cardiology-iv-diagnostic-stethoscope",
-    "name": "Littmann\u00ae Cardiology IV\u2122 Diagnostic Stethoscope",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Cardiology IV™ Diagnostic Stethoscope",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70201186122",
@@ -2232,7 +2148,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 6204, 6234, 6241, 6190, 6187C, 6154, 6179, 6202, 6205, 6156, 6240, 6242, 6186C, 6177, 6165, 6201, 6203, 6200, 6238, 6163, 6152, 6176"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70201186122",
@@ -2240,14 +2156,13 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "littmann-classic-iii-monitoring-stethoscope",
-    "name": "Littmann\u00ae Classic III\u2122 Monitoring Stethoscope",
-    "brand": "Littmann\u00ae",
+    "name": "Littmann® Classic III™ Monitoring Stethoscope",
+    "brand": "Littmann®",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70201185942",
@@ -2302,7 +2217,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 5863, 5811, 5960, 5633, 5912C, 5839, 5630, 5870, 5910C, 5959, 5832, 5868, 5803, 5807, 5864, 5806, 5620, 5621, 5962, 5809, 5835, 5622, 5861, 5623, 5627, 5831"
     ],
     "specifications": {
-      "Brand": "Littmann\u00ae",
+      "Brand": "Littmann®",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70201185942",
@@ -2310,13 +2225,12 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-sterillium",
-    "name": "Sterillium\u00ae",
+    "name": "Sterillium®",
     "brand": "Raman & Weil",
     "line": "Alcohol-Based Hand Rubs",
     "category": "Alcohol-Based Hand Rubs",
@@ -2362,13 +2276,12 @@ export const MEDICAL_PRODUCTS = [
     "industries": [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-baccirub",
-    "name": "Baccirub\u00ae",
+    "name": "Baccirub®",
     "brand": "Raman & Weil",
     "line": "Alcohol-Based Hand Rubs",
     "category": "Alcohol-Based Hand Rubs",
@@ -2411,13 +2324,12 @@ export const MEDICAL_PRODUCTS = [
     "industries": [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-bactorub-pink",
-    "name": "Bactorub Pink\u00ae",
+    "name": "Bactorub Pink®",
     "brand": "Raman & Weil",
     "line": "Alcohol-Based Hand Rubs",
     "category": "Alcohol-Based Hand Rubs",
@@ -2461,8 +2373,7 @@ export const MEDICAL_PRODUCTS = [
     "industries": [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
@@ -2509,13 +2420,12 @@ export const MEDICAL_PRODUCTS = [
     "industries": [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-stellisept-med",
-    "name": "Stellisept Med\u00ae",
+    "name": "Stellisept Med®",
     "brand": "Raman & Weil",
     "line": "Surgical Hand Scrubs",
     "category": "Surgical Hand Scrubs",
@@ -2550,13 +2460,12 @@ export const MEDICAL_PRODUCTS = [
     "industries": [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-baktolin-5-5",
-    "name": "Baktolin\u00ae 5.5",
+    "name": "Baktolin® 5.5",
     "brand": "Raman & Weil",
     "line": "Hand & Body Wash",
     "category": "Hand & Body Wash",
@@ -2597,13 +2506,12 @@ export const MEDICAL_PRODUCTS = [
     "industries": [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-bacillocid-extra",
-    "name": "Bacillocid\u00ae Extra",
+    "name": "Bacillocid® Extra",
     "brand": "Raman & Weil",
     "line": "General Surface Disinfectants",
     "category": "General Surface Disinfectants",
@@ -2647,9 +2555,7 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
@@ -2694,14 +2600,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-aceptik-hc-plus",
-    "name": "Aceptik\u00ae HC Plus",
+    "name": "Aceptik® HC Plus",
     "brand": "Raman & Weil",
     "line": "General Surface Disinfectants",
     "category": "General Surface Disinfectants",
@@ -2738,14 +2642,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-bacillocid-special",
-    "name": "Bacillocid\u00ae Special",
+    "name": "Bacillocid® Special",
     "brand": "Raman & Weil",
     "line": "Hospital Surface Disinfectants",
     "category": "Hospital Surface Disinfectants",
@@ -2784,14 +2686,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-mikrobac-forte",
-    "name": "Mikrobac\u00ae Forte",
+    "name": "Mikrobac® Forte",
     "brand": "Raman & Weil",
     "line": "Hospital Surface Disinfectants",
     "category": "Hospital Surface Disinfectants",
@@ -2830,9 +2730,7 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
@@ -2873,8 +2771,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
@@ -2915,8 +2812,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
@@ -2955,13 +2851,12 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-korsolex-rapid",
-    "name": "Korsolex\u00ae Rapid",
+    "name": "Korsolex® Rapid",
     "brand": "Raman & Weil",
     "line": "Instrument Disinfectants",
     "category": "Instrument Disinfectants",
@@ -2997,13 +2892,12 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-bodedex-forte",
-    "name": "Bodedex\u00ae Forte",
+    "name": "Bodedex® Forte",
     "brand": "Raman & Weil",
     "line": "Instrument Cleaning Solutions",
     "category": "Instrument Cleaning Solutions",
@@ -3039,13 +2933,12 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-bacillol-25",
-    "name": "Bacillol\u00ae 25",
+    "name": "Bacillol® 25",
     "brand": "Raman & Weil",
     "line": "Alcohol-Based Surface Disinfectants",
     "category": "Alcohol-Based Surface Disinfectants",
@@ -3088,9 +2981,7 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
@@ -3137,14 +3028,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-mikrobac-forte-pharma",
-    "name": "Mikrobac\u00ae Forte (Pharma)",
+    "name": "Mikrobac® Forte (Pharma)",
     "brand": "Raman & Weil",
     "line": "Pharmaceutical Disinfectants",
     "category": "Pharmaceutical Disinfectants",
@@ -3179,8 +3068,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Biotechnology & Research"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -3221,8 +3109,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Biotechnology & Research"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -3260,13 +3147,12 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Biotechnology & Research"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
     "id": "raman-weil-baccishield",
-    "name": "Baccishield\u00ae",
+    "name": "Baccishield®",
     "brand": "Raman & Weil",
     "line": "Sporicidal Disinfectants",
     "category": "Sporicidal Disinfectants",
@@ -3304,14 +3190,12 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-bacillocid-special-pharma",
-    "name": "Bacillocid\u00ae Special (Pharma)",
+    "name": "Bacillocid® Special (Pharma)",
     "brand": "Raman & Weil",
     "line": "Sporicidal Disinfectants",
     "category": "Sporicidal Disinfectants",
@@ -3345,13 +3229,12 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Biotechnology & Research"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
     "id": "raman-weil-bacillocid-extra-pharma",
-    "name": "Bacillocid\u00ae Extra (Pharma)",
+    "name": "Bacillocid® Extra (Pharma)",
     "brand": "Raman & Weil",
     "line": "Sporicidal Disinfectants",
     "category": "Sporicidal Disinfectants",
@@ -3385,13 +3268,12 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Biotechnology & Research"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
     "id": "raman-weil-cutasept",
-    "name": "Cutasept\u00ae",
+    "name": "Cutasept®",
     "brand": "Raman & Weil",
     "line": "Skin Antiseptics",
     "category": "Skin Antiseptics",
@@ -3429,13 +3311,12 @@ export const MEDICAL_PRODUCTS = [
     "industries": [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-cutasept-f",
-    "name": "Cutasept\u00ae F",
+    "name": "Cutasept® F",
     "brand": "Raman & Weil",
     "line": "Skin Antiseptics",
     "category": "Skin Antiseptics",
@@ -3473,13 +3354,12 @@ export const MEDICAL_PRODUCTS = [
     "industries": [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-bactoprep",
-    "name": "Bactoprep\u00ae",
+    "name": "Bactoprep®",
     "brand": "Raman & Weil",
     "line": "Skin Antiseptics",
     "category": "Skin Antiseptics",
@@ -3518,13 +3398,12 @@ export const MEDICAL_PRODUCTS = [
     "industries": [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-ramadine-5-7-5-10",
-    "name": "Ramadine\u00ae 5%, 7.5%, 10%",
+    "name": "Ramadine® 5%, 7.5%, 10%",
     "brand": "Raman & Weil",
     "line": "Skin Antiseptics",
     "category": "Skin Antiseptics",
@@ -3564,13 +3443,12 @@ export const MEDICAL_PRODUCTS = [
     "industries": [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
     "id": "raman-weil-korso-plus",
-    "name": "Korso Plus\u00ae",
+    "name": "Korso Plus®",
     "brand": "Raman & Weil",
     "line": "Fogging & Environmental Disinfection",
     "category": "Fogging & Environmental Disinfection",
@@ -3612,9 +3490,7 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Diagnostic Laboratories",
       "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes",
-      "Biotechnology & Research"
+      "Operation Theatres & CSSD"
     ]
   },
   {
@@ -3769,8 +3645,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
@@ -3809,8 +3684,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
@@ -3847,8 +3721,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
@@ -3885,8 +3758,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   },
   {
@@ -3923,8 +3795,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Operation Theatres & CSSD",
-      "Clinics & Nursing Homes"
+      "Operation Theatres & CSSD"
     ]
   }
 ];
