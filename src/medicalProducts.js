@@ -1,4 +1,4 @@
-// Auto-generated comprehensive Medical & Healthcare Catalog (3M & Raman & Weil: 88 Products)
+// Auto-generated comprehensive Medical & Healthcare Catalog (3M & Raman & Weil)
 export const INDUSTRY_CATEGORIES = [
   {
     "name": "Hospitals & Healthcare",
@@ -30,58 +30,15 @@ export const INDUSTRY_CATEGORIES = [
     "name": "Diagnostic Laboratories",
     "icon": "laboratory",
     "productCategories": [
-      "Infection Prevention",
-      "Sterilisation & Monitoring",
-      "Alcohol-Based Hand Rubs",
-      "Surgical Hand Scrubs",
-      "Hand & Body Wash",
-      "General Surface Disinfectants",
-      "Hospital Surface Disinfectants",
-      "Alcohol-Based Surface Disinfectants",
-      "Pharmaceutical Disinfectants",
-      "Sporicidal Disinfectants",
-      "Skin Antiseptics",
-      "Fogging & Environmental Disinfection"
+      "Alcohol-Based Hand Rubs"
     ]
   },
   {
     "name": "Pharmaceutical Manufacturing",
     "icon": "pharmaceutical",
     "productCategories": [
-      "Infection Prevention",
       "Sterilisation & Monitoring",
-      "General Surface Disinfectants",
-      "Hospital Surface Disinfectants",
-      "Alcohol-Based Surface Disinfectants",
-      "Pharmaceutical Disinfectants",
-      "Sporicidal Disinfectants",
-      "Fogging & Environmental Disinfection"
-    ]
-  },
-  {
-    "name": "Operation Theatres & CSSD",
-    "icon": "theatre",
-    "productCategories": [
-      "Surgical Tapes & Medical Fixation",
-      "Wound Care & Dressings",
-      "Infection Prevention",
-      "Skin Protection",
-      "Sterilisation & Monitoring",
-      "Patient Temperature Management",
-      "Patient Monitoring Accessories",
-      "Alcohol-Based Hand Rubs",
-      "Surgical Hand Scrubs",
-      "Hand & Body Wash",
-      "General Surface Disinfectants",
-      "Hospital Surface Disinfectants",
-      "Instrument Disinfectants",
-      "Instrument Cleaning Solutions",
-      "Alcohol-Based Surface Disinfectants",
-      "Sporicidal Disinfectants",
-      "Skin Antiseptics",
-      "Fogging & Environmental Disinfection",
-      "Inhalation Anaesthesia Products",
-      "Accessories"
+      "Hospital Surface Disinfectants"
     ]
   }
 ];
@@ -148,10 +105,6 @@ export const MEDICAL_CATEGORIES = [
     "icon": "alcohol_surface"
   },
   {
-    "name": "Pharmaceutical Disinfectants",
-    "icon": "pharmaceutical"
-  },
-  {
     "name": "Sporicidal Disinfectants",
     "icon": "sporicidal"
   },
@@ -213,8 +166,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201176743"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -251,8 +203,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IE410160147"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -287,8 +238,7 @@ export const MEDICAL_PRODUCTS = [
       "Category": "Surgical Tapes & Medical Fixation"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -327,8 +277,7 @@ export const MEDICAL_PRODUCTS = [
       "Category": "Surgical Tapes & Medical Fixation"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -365,8 +314,7 @@ export const MEDICAL_PRODUCTS = [
       "Category": "Surgical Tapes & Medical Fixation"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -415,8 +363,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA410134562"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -450,8 +397,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA410112329"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -485,8 +431,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA410134711"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -518,10 +463,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID B00041984"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -558,10 +500,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA420100298"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -600,10 +539,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA420100215"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -641,10 +577,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA420100199"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -681,10 +614,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA420100330"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -720,10 +650,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA420100314"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -758,8 +685,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID B00042019"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -792,9 +718,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -833,9 +757,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -868,9 +790,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -903,9 +823,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -938,9 +856,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -973,9 +889,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1012,9 +926,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1047,9 +959,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1086,9 +996,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1121,9 +1029,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1157,9 +1063,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1193,9 +1097,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1227,8 +1129,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID B00042359"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1260,8 +1161,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID B00042343"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1305,8 +1205,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185769"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1340,8 +1239,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185843"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1378,8 +1276,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185827"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1414,8 +1311,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185801"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1449,8 +1345,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185710"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1486,8 +1381,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185876"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1523,525 +1417,7 @@ export const MEDICAL_PRODUCTS = [
       "Color Options": "3 options available"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-stethoscope-spare-parts-kit-lightweight-ii-s-e",
-    "name": "Littmann® Stethoscope Spare Parts Kit, Lightweight II S.E.",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70200788407",
-    "packaging": "Model 40020 Spare Parts Kit (10 Kit/Case)",
-    "packOptions": [
-      "Model 40020 Spare Parts Kit (10 Kit/Case)"
-    ],
-    "colorOptions": [
-      "Black (40020, 3M ID 70200788407)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/1088007J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/1088007J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-      "https://multimedia.3m.com/mws/media/1088008J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-      "https://multimedia.3m.com/mws/media/1089444J/3m-littmann-stethoscope-spare-parts-kit-model-40022.jpg",
-      "https://multimedia.3m.com/mws/media/1089443J/3m-littmann-stethoscope-spare-parts-kit-model-40022.jpg",
-      "https://multimedia.3m.com/mws/media/1064646J/3m-littmann-stethoscope-spare-parts-kit-model-40005.jpg",
-      "https://multimedia.3m.com/mws/media/1064645J/3m-littmann-stethoscope-spare-parts-kit-model-40005.jpg",
-      "https://multimedia.3m.com/mws/media/1089438J/3m-littmann-stethoscope-spare-parts-kit-model-40011.jpg",
-      "https://multimedia.3m.com/mws/media/1089437J/3m-littmann-stethoscope-spare-parts-kit-model-40011.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000226858/",
-    "description": "Quality and reliability in one convienient package  Contains one tunable diaghragm and rim assembly for the stethoscope chestpiece, Black  Contains on non-chill bell sleeve, black",
-    "applications": [
-      "Model: 40020"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70200788407",
-      "Color Options": "1 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-stethoscope-spare-parts-kit-master-cardiology",
-    "name": "Littmann® Stethoscope Spare Parts Kit, Master Cardiology™",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70200788332",
-    "packaging": "Standard Clinical Length (27 - 28 in)",
-    "packOptions": [
-      "Standard Clinical Length (27 - 28 in)"
-    ],
-    "colorOptions": [
-      "Black (40011, 3M ID 70200788332)",
-      "Gray (40018, 3M ID 70200788381)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/1088007J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/1088007J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-      "https://multimedia.3m.com/mws/media/1088008J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-      "https://multimedia.3m.com/mws/media/1089444J/3m-littmann-stethoscope-spare-parts-kit-model-40022.jpg",
-      "https://multimedia.3m.com/mws/media/1089443J/3m-littmann-stethoscope-spare-parts-kit-model-40022.jpg",
-      "https://multimedia.3m.com/mws/media/1064646J/3m-littmann-stethoscope-spare-parts-kit-model-40005.jpg",
-      "https://multimedia.3m.com/mws/media/1064645J/3m-littmann-stethoscope-spare-parts-kit-model-40005.jpg",
-      "https://multimedia.3m.com/mws/media/1089438J/3m-littmann-stethoscope-spare-parts-kit-model-40011.jpg",
-      "https://multimedia.3m.com/mws/media/1089437J/3m-littmann-stethoscope-spare-parts-kit-model-40011.jpg",
-      "https://multimedia.3m.com/mws/media/1089440J/3m-littmann-stethoscope-spare-parts-kit-model-40017.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000226851/",
-    "description": "Quality and reliability in one convienient package  Contains one tunable diaghragm and rim assembly for the stethoscope chestpiece, Black  Contains on non-chill bell sleeve, black",
-    "applications": [
-      "Models Available: 40011, 40018"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70200788332",
-      "Color Options": "2 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-stethoscope-spare-parts-kit-classic-ii-infant-assembly",
-    "name": "Littmann® Stethoscope Spare Parts Kit, Classic II Infant Assembly",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70200788357",
-    "packaging": "Standard Clinical Length (27 - 28 in)",
-    "packOptions": [
-      "Standard Clinical Length (27 - 28 in)"
-    ],
-    "colorOptions": [
-      "Black Rim (40013)",
-      "Grey Rim"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/1088003J/3m-littmann-stethoscope-spare-parts-kit-model-40013.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/1088003J/3m-littmann-stethoscope-spare-parts-kit-model-40013.jpg",
-      "https://multimedia.3m.com/mws/media/1088004J/3m-littmann-stethoscope-spare-parts-kit-model-40013.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000226853/",
-    "description": "Quality and reliability in one convienient package  Contains one floating diaghragm for the stethoscope chestpiece  Contains a black rim for assembly of the diaphragm to the chestpiece",
-    "applications": [
-      "Model / Size: 40013"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70200788357",
-      "Color Options": "2 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-stethoscope-spare-parts-kit-classic-iii-cardiology-iv-and-core",
-    "name": "Littmann® Stethoscope Spare Parts Kit, Classic III™, Cardiology IV™ and CORE",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70201174557",
-    "packaging": "69 cm (27 in) Double Lumen Tube",
-    "packOptions": [
-      "69 cm (27 in) Double Lumen Tube"
-    ],
-    "colorOptions": [
-      "Black (40016, 3M ID 70201174557)",
-      "Gray (40017, 3M ID 70201174565)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/1064650J/3m-littmann-stethoscope-spare-parts-kit-model-40016.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/1064650J/3m-littmann-stethoscope-spare-parts-kit-model-40016.jpg",
-      "https://multimedia.3m.com/mws/media/1064649J/3m-littmann-stethoscope-spare-parts-kit-model-40016.jpg",
-      "https://multimedia.3m.com/mws/media/1089440J/3m-littmann-stethoscope-spare-parts-kit-model-40017.jpg",
-      "https://multimedia.3m.com/mws/media/1089446J/3m-littmann-stethoscope-spare-parts-kit-model-40023.jpg",
-      "https://multimedia.3m.com/mws/media/1089445J/3m-littmann-stethoscope-spare-parts-kit-model-40023.jpg",
-      "https://multimedia.3m.com/mws/media/1064648J/3m-littmann-stethoscope-spare-parts-kit-model-40006.jpg",
-      "https://multimedia.3m.com/mws/media/1064647J/3m-littmann-stethoscope-spare-parts-kit-model-40006.jpg",
-      "https://multimedia.3m.com/mws/media/1146823J/3m-tm-littmann-r-stethoscope-parts-kit.jpg",
-      "https://multimedia.3m.com/mws/media/1146822J/3m-tm-littmann-r-stethoscope-parts-kit.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000226854/",
-    "description": "Quality and reliability in one convienient package  Contains one tunable single piece diaphragm for the adult side of the stethoscope chestpiece, Black  Contains one tunable single piece diaghragm for the pediatric side of the stethoscope chestpiece, Black",
-    "applications": [
-      "Models Available: 40016, 40017"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70201174557",
-      "Color Options": "2 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-stethoscope-spare-parts-kit-master-classic",
-    "name": "Littmann® Stethoscope Spare Parts Kit, Master Classic™",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70200788423",
-    "packaging": "Standard Clinical Length (27 - 28 in)",
-    "packOptions": [
-      "Standard Clinical Length (27 - 28 in)"
-    ],
-    "colorOptions": [
-      "Black (40022, 3M ID 70200788423)",
-      "Gray (40023, 3M ID 70200788431)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/1088007J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/1088007J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-      "https://multimedia.3m.com/mws/media/1088008J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-      "https://multimedia.3m.com/mws/media/1089444J/3m-littmann-stethoscope-spare-parts-kit-model-40022.jpg",
-      "https://multimedia.3m.com/mws/media/1089443J/3m-littmann-stethoscope-spare-parts-kit-model-40022.jpg",
-      "https://multimedia.3m.com/mws/media/1064646J/3m-littmann-stethoscope-spare-parts-kit-model-40005.jpg",
-      "https://multimedia.3m.com/mws/media/1064645J/3m-littmann-stethoscope-spare-parts-kit-model-40005.jpg",
-      "https://multimedia.3m.com/mws/media/1089438J/3m-littmann-stethoscope-spare-parts-kit-model-40011.jpg",
-      "https://multimedia.3m.com/mws/media/1089437J/3m-littmann-stethoscope-spare-parts-kit-model-40011.jpg",
-      "https://multimedia.3m.com/mws/media/1089440J/3m-littmann-stethoscope-spare-parts-kit-model-40017.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000226860/",
-    "description": "Quality and reliability in one convienient package  Contains one tunable diaghragm and rim assembly for the stethoscope chestpiece, Black  Contains on non-chill bell sleeve, black",
-    "applications": [
-      "Models Available: 40022, 40023"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70200788423",
-      "Color Options": "2 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-stethoscope-spare-parts-kit-classic-ii-s-e",
-    "name": "Littmann® Stethoscope Spare Parts Kit, Classic II S.E.",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70200788258",
-    "packaging": "Standard Clinical Length (27 - 28 in)",
-    "packOptions": [
-      "Standard Clinical Length (27 - 28 in)"
-    ],
-    "colorOptions": [
-      "Black (40005, 3M ID 70200788258)",
-      "Gray (40006, 3M ID 70200788266)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/1088007J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/1088007J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-      "https://multimedia.3m.com/mws/media/1088008J/3m-littmann-stethoscope-spare-parts-kit-model-40020.jpg",
-      "https://multimedia.3m.com/mws/media/1089444J/3m-littmann-stethoscope-spare-parts-kit-model-40022.jpg",
-      "https://multimedia.3m.com/mws/media/1089443J/3m-littmann-stethoscope-spare-parts-kit-model-40022.jpg",
-      "https://multimedia.3m.com/mws/media/1064646J/3m-littmann-stethoscope-spare-parts-kit-model-40005.jpg",
-      "https://multimedia.3m.com/mws/media/1064645J/3m-littmann-stethoscope-spare-parts-kit-model-40005.jpg",
-      "https://multimedia.3m.com/mws/media/1089438J/3m-littmann-stethoscope-spare-parts-kit-model-40011.jpg",
-      "https://multimedia.3m.com/mws/media/1089437J/3m-littmann-stethoscope-spare-parts-kit-model-40011.jpg",
-      "https://multimedia.3m.com/mws/media/1089440J/3m-littmann-stethoscope-spare-parts-kit-model-40017.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000226849/",
-    "description": "Quality and reliability in one convienient package  Contains one tunable diaghragm and rim assembly for the stethoscope chestpiece, Black  Contains on non-chill bell sleeve, black",
-    "applications": [
-      "Models Available: 40005, 40006"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70200788258",
-      "Color Options": "2 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-stethoscope-spare-parts-kit-snap-tight-soft-sealing-eartips-large-and-small",
-    "name": "Littmann® Stethoscope Spare Parts Kit, Snap Tight Soft-Sealing Eartips, Large and Small",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70200788209",
-    "packaging": "Model 40002 Snap Tight Soft-Sealing Eartips (Pair)",
-    "packOptions": [
-      "Model 40002 Snap Tight Soft-Sealing Eartips (Pair)"
-    ],
-    "colorOptions": [
-      "Grey (40002, 3M ID 70200788209)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/1089440J/3m-littmann-stethoscope-spare-parts-kit-model-40017.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/1089440J/3m-littmann-stethoscope-spare-parts-kit-model-40017.jpg",
-      "https://multimedia.3m.com/mws/media/1089446J/3m-littmann-stethoscope-spare-parts-kit-model-40023.jpg",
-      "https://multimedia.3m.com/mws/media/1089445J/3m-littmann-stethoscope-spare-parts-kit-model-40023.jpg",
-      "https://multimedia.3m.com/mws/media/1064648J/3m-littmann-stethoscope-spare-parts-kit-model-40006.jpg",
-      "https://multimedia.3m.com/mws/media/1064647J/3m-littmann-stethoscope-spare-parts-kit-model-40006.jpg",
-      "https://multimedia.3m.com/mws/media/1146823J/3m-tm-littmann-r-stethoscope-parts-kit.jpg",
-      "https://multimedia.3m.com/mws/media/1146822J/3m-tm-littmann-r-stethoscope-parts-kit.jpg",
-      "https://multimedia.3m.com/mws/media/1089441J/3m-littmann-stethoscope-spare-parts-kit-model-40018.jpg",
-      "https://multimedia.3m.com/mws/media/1089442J/3m-littmann-stethoscope-spare-parts-kit-model-40018.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000226844/",
-    "description": "Quality and reliability in one convenient package  Contains one tunable diaphragm and rim assembly for the stethoscope chestpiece  Fits all models",
-    "applications": [
-      "Model: 40002"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70200788209",
-      "Color Options": "1 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-stethoscope-spare-parts-kit-classic-ii-pediatric-diaphragm-assembly",
-    "name": "Littmann® Stethoscope Spare Parts Kit, Classic II Pediatric Diaphragm Assembly",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70200788340",
-    "packaging": "Standard Clinical Length (27 - 28 in)",
-    "packOptions": [
-      "Standard Clinical Length (27 - 28 in)"
-    ],
-    "colorOptions": [
-      "Black Rim (40012)",
-      "Grey Rim"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/1088001J/3m-littmann-stethoscope-spare-parts-kit-model-40012.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/1088001J/3m-littmann-stethoscope-spare-parts-kit-model-40012.jpg",
-      "https://multimedia.3m.com/mws/media/1088002J/3m-littmann-stethoscope-spare-parts-kit-model-40012.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000226852/",
-    "description": "Dual-sided chestpiece with small 3.3cm diaphragm is ideal for pediatric patients  Contains one floating diaghragm for the stethoscope chestpiece  Contains a black rim for assembly of the diaphragm to the chestpiece",
-    "applications": [
-      "Model / Size: 40012"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70200788340",
-      "Color Options": "2 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-stethoscope-identification-tag",
-    "name": "Littmann® Stethoscope Identification Tag",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70200788217",
-    "packaging": "Standard Identification Tag with Name Plates",
-    "packOptions": [
-      "Standard Identification Tag with Name Plates"
-    ],
-    "colorOptions": [
-      "Black (40007, 3M ID 70200788217)",
-      "Grey (40008, 3M ID 70200788225)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/2311080J/3m-littmann-stethoscope-identification-tag-40007-black.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/2311080J/3m-littmann-stethoscope-identification-tag-40007-black.jpg",
-      "https://multimedia.3m.com/mws/media/2311065J/3m-littmann-stethoscope-identification-tag-grey-40008.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000226845/",
-    "description": "I.D. tag provides easy identification of stethoscope  Includes one write-on and one engravable name plate  Fits all models",
-    "applications": [
-      "Models Available: 40007, 40008"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70200788217",
-      "Color Options": "2 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-classic-ii-infant-stethoscope",
-    "name": "Littmann® Classic II Infant Stethoscope",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70201184754",
-    "packaging": "Standard Clinical Length (27 - 28 in)",
-    "packOptions": [
-      "Standard Clinical Length (27 - 28 in)"
-    ],
-    "colorOptions": [
-      "Standard-Finish Chestpiece, Caribbean Blue Tube, 28 in (2124, 3M ID 70201184754)",
-      "Red Tube, 28 in (2114R, 3M ID 70201184382)",
-      "Rainbow-Finish Chestpiece, Raspberry Tube, 28 in (2157, 3M ID 70201185041)",
-      "Standard-Finish Chestpiece, Black Tube, 28 in (2114, 3M ID 70201184374)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/552641J/3m-tm-littmann-r-classic-ii-infant-stethoscope-model-2124.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/552641J/3m-tm-littmann-r-classic-ii-infant-stethoscope-model-2124.jpg",
-      "https://multimedia.3m.com/mws/media/996121J/3m-tm-littmann-r-classic-ii-infant-stethoscope-model-2114.jpg",
-      "https://multimedia.3m.com/mws/media/996201J/3m-tm-littmann-r-classic-ii-infant-stethoscope-model-2124.jpg",
-      "https://multimedia.3m.com/mws/media/723595J/3m-tm-littmann-r-classic-ii-infant-stethoscope-model-2114r.jpg",
-      "https://multimedia.3m.com/mws/media/996145J/3m-tm-littmann-r-classic-ii-infant-stethoscope-model-2114r.jpg",
-      "https://multimedia.3m.com/mws/media/751049J/3m-tm-littmann-r-classic-ii-infant-stethoscope-model-2157.jpg",
-      "https://multimedia.3m.com/mws/media/996810J/3m-tm-littmann-r-classic-ii-infant-stethoscope-model-2157.jpg",
-      "https://multimedia.3m.com/mws/media/552616J/3m-tm-littmann-r-classic-ii-infant-stethoscope-model-2114.jpg",
-      "https://multimedia.3m.com/mws/media/996123J/3m-tm-littmann-r-classic-ii-infant-stethoscope-model-2114.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000057983/",
-    "description": "Dual-sided chestpiece with small 2.7cm diaphragm is ideal for infant patients  Versatile chestpiece design provides high acoustic sensitivity with both a floating diaphragm and open bell  Non-chill rim and diaphragm provide patient comfort",
-    "applications": [
-      "Models Available: 2124, 2114R, 2157, 2114"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70201184754",
-      "Color Options": "4 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-classic-ii-pediatric-stethoscope",
-    "name": "Littmann® Classic II Pediatric Stethoscope",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70201184747",
-    "packaging": "Standard Clinical Length (27 - 28 in)",
-    "packOptions": [
-      "Standard Clinical Length (27 - 28 in)"
-    ],
-    "colorOptions": [
-      "Standard-Finish Chestpiece, Raspberry Tube, 28 in (2122, 3M ID 70201184747)",
-      "Caribbean Blue Tube, 28 in (2119, 3M ID 70201184739)",
-      "Red Tube, 28 in (2113R, 3M ID 70201184366)",
-      "Rainbow Chestpiece, Caribbean Blue Tube, 28 in (2153, 3M ID 70201185033)",
-      "Standard-Finish Chestpiece, Black Tube, 28 in (2113, 3M ID 70201184358)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/555205J/3m-tm-littmann-r-classic-ii-pediatric-stethoscope-model-2122.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/555205J/3m-tm-littmann-r-classic-ii-pediatric-stethoscope-model-2122.jpg",
-      "https://multimedia.3m.com/mws/media/996079J/3m-tm-littmann-r-classic-ii-pediatric-stethoscope-model-2113.jpg",
-      "https://multimedia.3m.com/mws/media/996181J/3m-tm-littmann-r-classic-ii-pediatric-stethoscope-model-2122.jpg",
-      "https://multimedia.3m.com/mws/media/555190J/littmann-classic-ii-pediatric-stethoscope-2119-caribbean-blue.jpg",
-      "https://multimedia.3m.com/mws/media/996167J/3m-tm-littmann-r-classic-ii-pediatric-stethoscope-model-2119.jpg",
-      "https://multimedia.3m.com/mws/media/723588J/3m-tm-littmann-r-classic-ii-pediatric-stethoscope-model-2113r.jpg",
-      "https://multimedia.3m.com/mws/media/996099J/3m-tm-littmann-r-classic-ii-pediatric-stethoscope-model-2113r.jpg",
-      "https://multimedia.3m.com/mws/media/723587J/3m-tm-littmann-r-classic-ii-pediatric-stethoscope-model-2153.jpg",
-      "https://multimedia.3m.com/mws/media/996865J/3m-tm-littmann-r-classic-ii-pediatric-stethoscope-model-2153.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000057982/",
-    "description": "Dual-sided chestpiece with smaller 3.3cm diaphragm is ideal for paediatric patients  Versatile chestpiece design provides high acoustic sensitivity with both a floating diaphragm and open bell  Non-chill rim and diaphragm provide patient comfort",
-    "applications": [
-      "Models Available: 2122, 2119, 2113R, 2153, 2113"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70201184747",
-      "Color Options": "5 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-lightweight-ii-s-e-stethoscope",
-    "name": "Littmann® Lightweight II S.E. Stethoscope",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70201184762",
-    "packaging": "Standard Clinical Length (27 - 28 in)",
-    "packOptions": [
-      "Standard Clinical Length (27 - 28 in)"
-    ],
-    "colorOptions": [
-      "Black Tube, 28 in (2450, 3M ID 70201184762)",
-      "Standard-Finish Chestpiece, Burgundy Tube, 28 in (2451, 3M ID 70201184770)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/221101J/3m-tm-littmann-r-lightweight-ii-s-e-stethoscope-model-2450.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/221101J/3m-tm-littmann-r-lightweight-ii-s-e-stethoscope-model-2450.jpg",
-      "https://multimedia.3m.com/mws/media/998415J/3m-tm-littmann-r-lightweight-ii-s-e-stethoscope-model-2450.jpg",
-      "https://multimedia.3m.com/mws/media/998417J/3m-tm-littmann-r-lightweight-ii-s-e-stethoscope-model-2450.jpg",
-      "https://multimedia.3m.com/mws/media/730313J/3m-tm-littmann-r-lightweight-ii-s-e-stethoscope-model-2451.jpg",
-      "https://multimedia.3m.com/mws/media/998425J/3m-tm-littmann-r-lightweight-ii-s-e-stethoscope-model-2451.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000058021/",
-    "description": "Lightest weight of all Littmann adult stethoscopes at just 118 grams  Dual-sided chestpiece provides versatility of both a tunable diaphragm and open bell  Teardrop-shaped chestpiece for easier positioning under blood pressure cuffs and around bandages",
-    "applications": [
-      "Models Available: 2450, 2451"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70201184762",
-      "Color Options": "2 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2090,142 +1466,7 @@ export const MEDICAL_PRODUCTS = [
       "Color Options": "7 options available"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-cardiology-iv-diagnostic-stethoscope",
-    "name": "Littmann® Cardiology IV™ Diagnostic Stethoscope",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70201186122",
-    "packaging": "Standard Clinical Length (27 - 28 in)",
-    "packOptions": [
-      "Standard Clinical Length (27 - 28 in)"
-    ],
-    "colorOptions": [
-      "High Polish Smoke Chestpiece, Black Tube, Champagne Stem (6204, 3M ID 70201186122)",
-      "High Polish Smoke Chestpiece, Caribbean Blue Tube, Mirror Stem (6234, 3M ID 70201186247)",
-      "High Polish Rainbow Chestpiece, Raspberry Tube, Smoke Stem and Headset (6241, 3M ID 70201186270)",
-      "Champagne-Finish Chestpiece and Stem, Caribbean Blue Tube (6190, 3M ID 70201185918)",
-      "Stainless-Finish Chestpiece, Midnight Blue Tube (6187C, 3M ID 70201808147)",
-      "Standard-Finish Chestpiece, Navy Blue Tube, Stainless Stem (6154, 3M ID 70201185405)",
-      "Champagne-Finish Chestpiece, Black Tube, Smoke Stem, 27 in (6179, 3M ID 70201185892)",
-      "High Polish Smoke-Finish Chestpiece, Navy Tube, Blue Stem (6202, 3M ID 70201186106)",
-      "Rainbow-Finish Chestpiece, Plum Tube, Violet Stem, 27 in (6205, 3M ID 70201186130)",
-      "Standard-Finish Chestpiece, Plum Tube, Stainless Stem (6156, 3M ID 70201185421)",
-      "High Polish Rainbow Chestpiece, Black Tube, Smoke Stem and Headset (6240, 3M ID 70201186262)",
-      "High Polish Rainbow Chestpiece, Navy Tube, Black Stem and Headset (6242, 3M ID 70201186288)",
-      "Black Matte Chestpiece, Alabaster Satin Finish Tube (6186C, 3M ID 70201808139)",
-      "Mirror-Finish Chestpiece and Stem, Black Tube, 27 in (6177, 3M ID 70201185884)",
-      "Rainbow-Finish Chestpiece, Black Tube, Black Stem, 27 in (6165, 3M ID 70201185488)",
-      "Black-Finish Chestpiece, Black Tube, Blue Stem, 27 in (6201, 3M ID 70201186098)",
-      "Black-Finish Chestpiece, Black Tube, Violet Stem, 27 in (6203, 3M ID 70201186114)",
-      "Black-Finish Chestpiece, Black Tube, Red Stem, 27 in (6200, 3M ID 70201186080)",
-      "High Polish Smoke Chestpiece, Gray Tube, Smoke Stem and Headset (6238, 3M ID 70201186254)",
-      "Black-Finish Chestpiece, Black Tube, Black Stem, 27 in (6163, 3M ID 70201185462)",
-      "Standard-Finish Chestpiece, Black Tube (6152, 3M ID 70201185397)",
-      "Champagne-Finish Chestpiece and Stem, Burgundy Tube, 27 in (6176, 3M ID 70201185538)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/1594514J/3m-littmann-cardiology-iv-diagnostic-stethoscope-6204.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/1594514J/3m-littmann-cardiology-iv-diagnostic-stethoscope-6204.jpg",
-      "https://multimedia.3m.com/mws/media/1594515J/3m-littmann-cardiology-iv-diagnostic-stethoscope-6204.jpg",
-      "https://multimedia.3m.com/mws/media/1594516J/3m-littmann-cardiology-iv-diagnostic-stethoscope-6204.jpg",
-      "https://multimedia.3m.com/mws/media/1701975J/cardiology-iv-6234-high-polish-smoke-finish-carribean-blue-tube-mirror-stem-smoke-headset.jpg",
-      "https://multimedia.3m.com/mws/media/1701976J/cardiology-iv-6234-high-polish-smoke-finish-carribean-blue-tube-mirror-stem-smoke-headset.jpg",
-      "https://multimedia.3m.com/mws/media/1701977J/cardiology-iv-6234-high-polish-smoke-finish-carribean-blue-tube-mirror-stem-smoke-headset.jpg",
-      "https://multimedia.3m.com/mws/media/1701993J/cardiology-iv-6241-high-polish-rainbow-finish-raspberry-tube-smoke-stem-and-smoke-headset.jpg",
-      "https://multimedia.3m.com/mws/media/1701994J/cardiology-iv-6241-high-polish-rainbow-finish-raspberry-tube-smoke-stem-and-smoke-headset.jpg",
-      "https://multimedia.3m.com/mws/media/1701995J/cardiology-iv-6241-high-polish-rainbow-finish-raspberry-tube-smoke-stem-and-smoke-headset.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v100714410/",
-    "description": "Diagnose and make decisions with confidence  Hear subtle changes in patient status  Useful in critical care and challenging environments such as the ED, ICU, Cardiac ICU, step-down unit and other dynamic locations",
-    "applications": [
-      "Models Available: 6204, 6234, 6241, 6190, 6187C, 6154, 6179, 6202, 6205, 6156, 6240, 6242, 6186C, 6177, 6165, 6201, 6203, 6200, 6238, 6163, 6152, 6176"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70201186122",
-      "Color Options": "22 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "littmann-classic-iii-monitoring-stethoscope",
-    "name": "Littmann® Classic III™ Monitoring Stethoscope",
-    "brand": "Littmann®",
-    "line": "Littmann",
-    "category": "Patient Monitoring Accessories",
-    "model": "3M ID 70201185942",
-    "packaging": "Standard Clinical Length (27 - 28 in)",
-    "packOptions": [
-      "Standard Clinical Length (27 - 28 in)"
-    ],
-    "colorOptions": [
-      "Mirror-Finish Chestpiece, Navy Blue Tube, Smoke Stem (5863, 3M ID 70201185942)",
-      "Smoke-Finish Chestpiece, Black Tube, 27 in (5811, 3M ID 70201185215)",
-      "Mirror-Finish Chestpiece, Plum Tube, Pink Stem and Smoke Headset (5960, 3M ID 70201186213)",
-      "Standard-Finish Chestpiece, Pearl Pink Tube, 27 in (5633, 3M ID 70201185298)",
-      "Stainless Chestpiece, Marine Blue Satin Finish Tube (5912C, 3M ID 70201808162)",
-      "Standard-Finish Chestpiece, Lemon-Lime Tube, 27 in (5839, 3M ID 70201185330)",
-      "Standard-Finish Chestpiece, Ceil Blue Tube, 27 in (5630, 3M ID 70201185280)",
-      "Rainbow-Finish Chestpiece, Black Tube, Black Stem, 27 in (5870, 3M ID 70201185975)",
-      "Stainless Chestpiece, Champagne Rose Satin Finish Tube (5910C, 3M ID 70201808154)",
-      "Mirror-Finish Chestpiece, Ceil Blue Tube, Smoke Stem and Headset (5959, 3M ID 70201186205)",
-      "Standard-Finish Chestpiece, Lavender Tube, 27 in (5832, 3M ID 70201185314)",
-      "Black-Finish Chestpiece and Stem, Burgundy Tube, 27 in (5868, 3M ID 70201185967)",
-      "Black Edition Chestpiece, Black Tube, 27 in (5803, 3M ID 70201185173)",
-      "Rainbow-Finish, Caribbean Blue Tube, 27 in (5807, 3M ID 70201185199)",
-      "Champagne-Finish Chestpiece, Burgundy Tube, Smoke Stem, 27 in (5864, 3M ID 70201185959)",
-      "Rainbow-Finish, Raspberry Tube, 27 in (5806, 3M ID 70201185181)",
-      "Standard-Finish Chestpiece, Black Tube, 27 in (5620, 3M ID 70201185231)",
-      "Standard-Finish Chestpiece, Gray Tube, 27 in (5621, 3M ID 70201185249)",
-      "Mirror-Finish Chestpiece, Pearl Pink Tube, Pink Stem and Smoke Headset (5962, 3M ID 70201186221)",
-      "Copper-Finish Chestpiece, Chocolate Tube, 27 in (5809, 3M ID 70201185207)",
-      "Standard-Finish Chestpiece, Turquoise Tube, 27 in (5835, 3M ID 70201185322)",
-      "Navy Blue Tube, 27 in (5622, 3M ID 70201185256)",
-      "Champagne-Finish Chestpiece, Black Tube, Smoke Stem, 27 in (5861, 3M ID 70201185926)",
-      "Standard-Finish Chestpiece, Caribbean Blue Tube, 27 in (5623, 3M ID 70201185264)",
-      "Standard-Finish Chestpiece, Burgundy Tube, 27 in (5627, 3M ID 70201185272)",
-      "Standard-Finish Chestpiece, Plum Tube, 27 in (5831, 3M ID 70201185306)"
-    ],
-    "image": "https://multimedia.3m.com/mws/media/1566310J/littmann-classic-iii-monitoring-stethoscope-5863.jpg",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://multimedia.3m.com/mws/media/1566310J/littmann-classic-iii-monitoring-stethoscope-5863.jpg",
-      "https://multimedia.3m.com/mws/media/1566311J/littmann-classic-iii-monitoring-stethoscope-5863.jpg",
-      "https://multimedia.3m.com/mws/media/1566312J/littmann-classic-iii-monitoring-stethoscope-5863.jpg",
-      "https://multimedia.3m.com/mws/media/1566265J/littmann-classic-iii-monitoring-stethoscope-5811.jpg",
-      "https://multimedia.3m.com/mws/media/1566266J/littmann-classic-iii-monitoring-stethoscope-5811.jpg",
-      "https://multimedia.3m.com/mws/media/1566267J/littmann-classic-iii-monitoring-stethoscope-5811.jpg",
-      "https://multimedia.3m.com/mws/media/1702026J/classic-iii-monitoring-5960-mirror-chestpiece-plum-tube-pink-stem-and-smoke-headset.jpg",
-      "https://multimedia.3m.com/mws/media/1702030J",
-      "https://multimedia.3m.com/mws/media/1702027J/classic-iii-monitoring-5960-mirror-chestpiece-plum-tube-pink-stem-and-smoke-headset.jpg"
-    ],
-    "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v100011226/",
-    "description": "Monitor and assess a wide range of patients  Detect normal and abnormal sounds and rhythms  Useful in non-critical care environments such as a medical office, general ward, OB/GYN, ambulatory clinic or urgent care",
-    "applications": [
-      "Models Available: 5863, 5811, 5960, 5633, 5912C, 5839, 5630, 5870, 5910C, 5959, 5832, 5868, 5803, 5807, 5864, 5806, 5620, 5621, 5962, 5809, 5835, 5622, 5861, 5623, 5627, 5831"
-    ],
-    "specifications": {
-      "Brand": "Littmann®",
-      "Product line": "Littmann",
-      "Category": "Patient Monitoring Accessories",
-      "Model / SKU": "3M ID 70201185942",
-      "Color Options": "26 options available"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2275,8 +1516,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Diagnostic Laboratories"
     ]
   },
   {
@@ -2323,8 +1563,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Diagnostic Laboratories"
     ]
   },
   {
@@ -2372,8 +1611,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Diagnostic Laboratories"
     ]
   },
   {
@@ -2418,9 +1656,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "100 ml, 500 ml, 5 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2458,9 +1694,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "Not listed on R&W site (enquiry only)"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2504,9 +1738,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "500 ml, 5 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2552,10 +1784,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "500 ml, 5 L, Pack of 2 x 500 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2597,10 +1826,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "500 ml, 5 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2639,10 +1865,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack size": "1 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2684,53 +1907,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "raman-weil-mikrobac-forte",
-    "name": "Mikrobac® Forte",
-    "brand": "Raman & Weil",
-    "line": "Hospital Surface Disinfectants",
-    "category": "Hospital Surface Disinfectants",
-    "model": "500 ml",
-    "packaging": "500 ml",
-    "packOptions": [
-      "500 ml"
-    ],
-    "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/mikrobac-forte-8381242_1500x.png?v=1766474327",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://ramanweil.com/cdn/shop/products/mikrobac-forte-8381242_1500x.png?v=1766474327",
-      "https://ramanweil.com/cdn/shop/products/mikrobac-forte-1487727_1500x.png?v=1766474325",
-      "https://ramanweil.com/cdn/shop/products/mikrobac-forte-2463203_1500x.png?v=1766474326"
-    ],
-    "sourceUrl": "https://ramanweil.com/products/mikrobac-forte",
-    "description": "Aldehyde- and alcohol-free 5th-generation QAC surface disinfectant concentrate with strong cleansing power.",
-    "applications": [
-      "5th-generation QAC, aldehyde- and alcohol-free",
-      "Neutral odour - suits patient areas",
-      "For surfaces, walls, floors and medical equipment",
-      "Corrosion inhibitors, excellent material tolerance",
-      "Bactericidal, fungicidal, tuberculocidal, virucidal"
-    ],
-    "specifications": {
-      "Brand": "Raman & Weil",
-      "Product line": "Hospital Surface Disinfectants",
-      "Category": "Disinfectants & Antiseptics",
-      "Manufacturer": "Raman & Weil Pvt. Ltd.",
-      "Product type": "QAC surface disinfectant cleaner concentrate",
-      "Use": "Dilute as per R&W chart; exposure 15-20 min",
-      "Pack size": "500 ml"
-    },
-    "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -2770,8 +1947,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack size": "5 L with liquid activator"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2811,8 +1987,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack size": "5 L with liquid activator"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2850,8 +2025,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "Not listed on R&W site (enquiry only)"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2891,8 +2065,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack size": "500 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2932,8 +2105,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack size": "500 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2978,10 +2150,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "250 ml, 5 L, Pack of 2 x 250 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3025,129 +2194,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "250 ml, 1 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
-    ]
-  },
-  {
-    "id": "raman-weil-mikrobac-forte-pharma",
-    "name": "Mikrobac® Forte (Pharma)",
-    "brand": "Raman & Weil",
-    "line": "Pharmaceutical Disinfectants",
-    "category": "Pharmaceutical Disinfectants",
-    "model": "Not listed (enquiry only)",
-    "packaging": "Not listed (enquiry only)",
-    "packOptions": [
-      "Not listed (enquiry only)"
-    ],
-    "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/mikrobac-forte-pharma-1467999_1500x.webp?v=1766406299",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://ramanweil.com/cdn/shop/files/mikrobac-forte-pharma-1467999_1500x.webp?v=1766406299"
-    ],
-    "sourceUrl": "https://ramanweil.com/products/mikrobac-forte-pharma",
-    "description": "Aldehyde-free QAC surface and environmental disinfectant-cleanser concentrate for pharma cleanrooms; USP <1072> compliant.",
-    "applications": [
-      "USP <1072> compliant; passes EN norms",
-      "Aldehyde- and alcohol-free 5th-gen QAC",
-      "Effective vs Burkholderia cepacia",
-      "Powerful cleanser with corrosion inhibitors",
-      "For high-risk pharma areas"
-    ],
-    "specifications": {
-      "Brand": "Raman & Weil",
-      "Product line": "Pharmaceutical Disinfectants",
-      "Category": "Disinfectants & Antiseptics",
-      "Manufacturer": "Raman & Weil Pvt. Ltd.",
-      "Product type": "QAC surface & environmental disinfectant-cleanser concentrate",
-      "Compliance": "USP <1072>",
-      "Pack sizes": "Not listed (enquiry only)"
-    },
-    "industries": [
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing"
-    ]
-  },
-  {
-    "id": "raman-weil-baccishield-pharma",
-    "name": "Baccishield (Pharma)",
-    "brand": "Raman & Weil",
-    "line": "Pharmaceutical Disinfectants",
-    "category": "Pharmaceutical Disinfectants",
-    "model": "Enquiry only",
-    "packaging": "Enquiry only",
-    "packOptions": [
-      "Enquiry only"
-    ],
-    "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/baccishield-pharma-8892185_1500x.webp?v=1766474395",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://ramanweil.com/cdn/shop/files/baccishield-pharma-8892185_1500x.webp?v=1766474395"
-    ],
-    "sourceUrl": "https://ramanweil.com/products/baccishield-pharma",
-    "description": "Hydrogen peroxide-based, high-level sporicidal surface and environmental disinfectant concentrate for pharma high-risk areas.",
-    "applications": [
-      "Hydrogen peroxide-based, aldehyde- and alcohol-free",
-      "High-level sporicidal",
-      "Passes USP <1072> and EN norms",
-      "Low dosage: 100 ppm",
-      "For pharma high-risk areas"
-    ],
-    "specifications": {
-      "Brand": "Raman & Weil",
-      "Product line": "Pharmaceutical Disinfectants",
-      "Category": "Disinfectants & Antiseptics",
-      "Manufacturer": "Raman & Weil Pvt. Ltd.",
-      "Product type": "H2O2-based surface & environmental disinfectant concentrate",
-      "Dosage": "100 ppm (100 ml in 1000 L water)",
-      "Compliance": "USP <1072>, EN norms",
-      "Pack sizes": "Enquiry only"
-    },
-    "industries": [
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing"
-    ]
-  },
-  {
-    "id": "raman-weil-bacto-256-pharma",
-    "name": "Bacto-256 (Pharma)",
-    "brand": "Raman & Weil",
-    "line": "Pharmaceutical Disinfectants",
-    "category": "Pharmaceutical Disinfectants",
-    "model": "Not listed (enquiry only)",
-    "packaging": "Not listed (enquiry only)",
-    "packOptions": [
-      "Not listed (enquiry only)"
-    ],
-    "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/bacto-256-pharma-4551031_533x.webp?v=1766474397",
-    "imageIsRepresentative": false,
-    "gallery": [
-      "https://ramanweil.com/cdn/shop/files/bacto-256-pharma-4551031_533x.webp?v=1766474397"
-    ],
-    "sourceUrl": "https://ramanweil.com/products/bacto-258",
-    "description": "Aldehyde- and alcohol-free QAC surface and environmental disinfectant concentrate for pharma facilities.",
-    "applications": [
-      "QAC-based, aldehyde- and alcohol-free",
-      "Sporicidal, yeasticidal, fungicidal",
-      "Bactericidal, tuberculocidal, virucidal",
-      "For pharma surface and environmental disinfection"
-    ],
-    "specifications": {
-      "Brand": "Raman & Weil",
-      "Product line": "Pharmaceutical Disinfectants",
-      "Category": "Disinfectants & Antiseptics",
-      "Manufacturer": "Raman & Weil Pvt. Ltd.",
-      "Product type": "QAC surface & environmental disinfectant concentrate",
-      "Pack sizes": "Not listed (enquiry only)"
-    },
-    "industries": [
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3187,10 +2234,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "Not listed (enquiry only)"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3228,8 +2272,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "Not listed (enquiry only)"
     },
     "industries": [
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3267,8 +2310,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "Not listed (enquiry only)"
     },
     "industries": [
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3309,9 +2351,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "100 ml, 500 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3352,9 +2392,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "50 ml, 250 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3396,9 +2434,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "100 ml, 500 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3441,9 +2477,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "100 ml and 500 ml (all strengths); 2 L (5% only)"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3487,10 +2521,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "100 ml, 1 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3529,8 +2560,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes / price": "Enquiry only on R&W site"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3568,8 +2598,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes / price": "Enquiry only on R&W site"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3605,8 +2634,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes / price": "Enquiry only on R&W site"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3644,8 +2672,7 @@ export const MEDICAL_PRODUCTS = [
       "Fits": "100 ml bottle"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3683,8 +2710,7 @@ export const MEDICAL_PRODUCTS = [
       "Fits": "500 ml bottle"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3720,8 +2746,7 @@ export const MEDICAL_PRODUCTS = [
       "Material": "Stainless steel"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3757,8 +2782,7 @@ export const MEDICAL_PRODUCTS = [
       "Material": "Plastic"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -3794,8 +2818,7 @@ export const MEDICAL_PRODUCTS = [
       "Material": "Stainless steel"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   }
 ];
