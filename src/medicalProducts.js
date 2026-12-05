@@ -129,7 +129,7 @@ export const MEDICAL_CATEGORIES = [
 export const MEDICAL_PRODUCTS = [
   {
     "id": "3m-micropore-s-surgical-tape",
-    "name": "3M™ Micropore™ S Surgical Tape",
+    "name": "3M\u2122 Micropore\u2122 S Surgical Tape",
     "brand": "3M",
     "line": "Micropore",
     "category": "Surgical Tapes & Medical Fixation",
@@ -142,14 +142,14 @@ export const MEDICAL_PRODUCTS = [
       "2770-2, 5 cm x 5 m, 6 Rolls/Box, 10 Boxes/Case (3M ID UU011120977)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1739108J/micropore-s-surgical-tape-sur-sup.jpg",
+    "image": "/images/products/micropore-s-surgical-tape-sur-sup-7b4e67a8.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1739108J/micropore-s-surgical-tape-sur-sup.jpg",
-      "https://multimedia.3m.com/mws/media/1739090J/micropore-s-surgical-tape-1-x-5x5-yd-roll.jpg",
-      "https://multimedia.3m.com/mws/media/1739096J/micropore-s-surgical-tape-2-x-5x5-yd-roll.jpg",
-      "https://multimedia.3m.com/mws/media/1739114J/micropore-s-surgical-tape-sur-sup.jpg",
-      "https://multimedia.3m.com/mws/media/1771968J/3m-micropore-s-soft-surgical-tape-sell-sheet.jpg"
+      "/images/products/micropore-s-surgical-tape-sur-sup-7b4e67a8.jpg",
+      "/images/products/micropore-s-surgical-tape-1-x-5x5-yd-roll-f79291df.jpg",
+      "/images/products/micropore-s-surgical-tape-2-x-5x5-yd-roll-ad8cb206.jpg",
+      "/images/products/micropore-s-surgical-tape-sur-sup-07f6a3c7.jpg",
+      "/images/products/3m-micropore-s-soft-surgical-tape-sell-sheet-ccbcf233.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v101031216/",
     "description": "Reliable adhesion: Good initial and long term adhesion to skin  Skin performance: Delivers the securement power you need while minimizing damage to skin  Easy to use: Can be torn by hand and repositioned",
@@ -171,7 +171,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-micropore-surgical-tape-with-dispenser",
-    "name": "3M™ Micropore™ Surgical Tape with Dispenser",
+    "name": "3M\u2122 Micropore\u2122 Surgical Tape with Dispenser",
     "brand": "3M",
     "line": "Micropore",
     "category": "Surgical Tapes & Medical Fixation",
@@ -183,10 +183,10 @@ export const MEDICAL_PRODUCTS = [
       "1535-3, 7.6 cm x 9.14 m (3 in x 10 yd), 4 rolls/Box (3M ID IE410160139)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/539184J/micropore-surgical-tape-with-dispenser.jpg",
+    "image": "/images/products/micropore-surgical-tape-with-dispenser-f425817e.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/539184J/micropore-surgical-tape-with-dispenser.jpg"
+      "/images/products/micropore-surgical-tape-with-dispenser-f425817e.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000428976/",
     "description": "Hypo-allergenic and latex-free material for safe application with a gentle to skin non-woven rayon backing  High-quality adhesive for gentle bonding and clean removal with minimal residue  Highly breathable to allow ventilation and maintain skin integrity",
@@ -208,24 +208,24 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-micropore-surgical-tape-1530-series",
-    "name": "3M™ Micropore™ Surgical Tape, 1530 Series",
+    "name": "3M\u2122 Micropore\u2122 Surgical Tape, 1530 Series",
     "brand": "3M",
     "line": "Micropore",
     "category": "Surgical Tapes & Medical Fixation",
     "model": "Micropore",
-    "packaging": "1530-0 — 1.25 cm × 9.14 m (0.5 in × 10 yd)",
+    "packaging": "1530-0 \u2014 1.25 cm \u00d7 9.14 m (0.5 in \u00d7 10 yd)",
     "packOptions": [
-      "1530-0 — 1.25 cm × 9.14 m (0.5 in × 10 yd)",
-      "1530-1 — 2.5 cm × 9.14 m (1 in × 10 yd)",
-      "1530-2 — 5 cm × 9.14 m (2 in × 10 yd)",
-      "1530-3 — 7.6 cm × 9.14 m (3 in × 10 yd)"
+      "1530-0 \u2014 1.25 cm \u00d7 9.14 m (0.5 in \u00d7 10 yd)",
+      "1530-1 \u2014 2.5 cm \u00d7 9.14 m (1 in \u00d7 10 yd)",
+      "1530-2 \u2014 5 cm \u00d7 9.14 m (2 in \u00d7 10 yd)",
+      "1530-3 \u2014 7.6 cm \u00d7 9.14 m (3 in \u00d7 10 yd)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/2155944J/3m-micropore-surgical-tape-b-image-1.jpg",
+    "image": "/images/products/3m-micropore-surgical-tape-b-image-1-952c70ba.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/2155944J/3m-micropore-surgical-tape-b-image-1.jpg",
-      "https://multimedia.3m.com/mws/media/2155946J/3m-micropore-surgical-tape-b-image-2.jpg"
+      "/images/products/3m-micropore-surgical-tape-b-image-1-952c70ba.jpg",
+      "/images/products/3m-micropore-surgical-tape-b-image-2-22a469d7.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b10057822/",
     "description": "Breathable paper tape  Conformable  Not made with natural rubber latex",
@@ -243,28 +243,28 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-medipore-h-soft-cloth-surgical-tape-286xx",
-    "name": "3M™ Medipore™ H Soft Cloth Surgical Tape (286XX)",
+    "name": "3M\u2122 Medipore\u2122 H Soft Cloth Surgical Tape (286XX)",
     "brand": "3M",
     "line": "Medipore",
     "category": "Surgical Tapes & Medical Fixation",
     "model": "Medipore",
-    "packaging": "2861 — 2.5 cm × 9.14 m (1 in × 10 yd)",
+    "packaging": "2861 \u2014 2.5 cm \u00d7 9.14 m (1 in \u00d7 10 yd)",
     "packOptions": [
-      "2861 — 2.5 cm × 9.14 m (1 in × 10 yd)",
-      "2862 — 5 cm × 9.14 m (2 in × 10 yd)",
-      "2863 — 7.6 cm × 9.14 m (3 in × 10 yd)",
-      "2864 — 10.16 cm × 9.14 m (4 in × 10 yd)"
+      "2861 \u2014 2.5 cm \u00d7 9.14 m (1 in \u00d7 10 yd)",
+      "2862 \u2014 5 cm \u00d7 9.14 m (2 in \u00d7 10 yd)",
+      "2863 \u2014 7.6 cm \u00d7 9.14 m (3 in \u00d7 10 yd)",
+      "2864 \u2014 10.16 cm \u00d7 9.14 m (4 in \u00d7 10 yd)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/2383647J/medipore-h-family-of-tapes-out-of-package-on-white-background.jpg",
+    "image": "/images/products/medipore-h-family-of-tapes-out-of-package-on-whi-45820951.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/2383647J/medipore-h-family-of-tapes-out-of-package-on-white-background.jpg",
-      "https://multimedia.3m.com/mws/media/1924405J",
-      "https://multimedia.3m.com/mws/media/1963285J/3m-medipore-h-soft-cloth-surgical-tape-2861-1-inch-x-10-yard-2-5cm-x-9-1m.jpg",
-      "https://multimedia.3m.com/mws/media/1963287J/3m-medipore-h-soft-cloth-surgical-tape-2861-1-inch-x-10-yard-2-5cm-x-9-1m.jpg",
-      "https://multimedia.3m.com/mws/media/1771836J/made-to-move-with-your-patients.jpg",
-      "https://multimedia.3m.com/mws/media/1771839J/3m-medipore-h-soft-cloth-surgical-tape-sell-sheet-hr.jpg"
+      "/images/products/medipore-h-family-of-tapes-out-of-package-on-whi-45820951.jpg",
+      "/images/products/1924405J-b7954cb7.jpg",
+      "/images/products/3m-medipore-h-soft-cloth-surgical-tape-2861-1-in-4a5e521b.jpg",
+      "/images/products/3m-medipore-h-soft-cloth-surgical-tape-2861-1-in-32850a20.jpg",
+      "/images/products/made-to-move-with-your-patients-7058267c.jpg",
+      "/images/products/3m-medipore-h-soft-cloth-surgical-tape-sell-shee-036a232d.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042428/",
     "description": "Conformability: Bi-directional stretch accommodates swelling, distention and movement  Breathability: Highly breathable, soft cloth tape  Easy to use: Easy tear at perforations with no scissors necessary",
@@ -282,26 +282,26 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-durapore-surgical-tape",
-    "name": "3M™ Durapore™ Surgical Tape",
+    "name": "3M\u2122 Durapore\u2122 Surgical Tape",
     "brand": "3M",
     "line": "Durapore",
     "category": "Surgical Tapes & Medical Fixation",
     "model": "Durapore",
-    "packaging": "1538-0 — 1.25 cm × 9.14 m (0.5 in × 10 yd)",
+    "packaging": "1538-0 \u2014 1.25 cm \u00d7 9.14 m (0.5 in \u00d7 10 yd)",
     "packOptions": [
-      "1538-0 — 1.25 cm × 9.14 m (0.5 in × 10 yd)",
-      "1538-1 — 2.5 cm × 9.14 m (1 in × 10 yd)",
-      "1538-2 — 5 cm × 9.14 m (2 in × 10 yd)",
-      "1538-3 — 7.6 cm × 9.14 m (3 in × 10 yd)"
+      "1538-0 \u2014 1.25 cm \u00d7 9.14 m (0.5 in \u00d7 10 yd)",
+      "1538-1 \u2014 2.5 cm \u00d7 9.14 m (1 in \u00d7 10 yd)",
+      "1538-2 \u2014 5 cm \u00d7 9.14 m (2 in \u00d7 10 yd)",
+      "1538-3 \u2014 7.6 cm \u00d7 9.14 m (3 in \u00d7 10 yd)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1013736J/durapore-family-photo.jpg",
+    "image": "/images/products/durapore-family-photo-4d00f530.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1013736J/durapore-family-photo.jpg",
-      "https://multimedia.3m.com/mws/media/1963214J/3m-durapore-surgical-tape-1538-2-2-inch-x-10-yard-5cm-x-9-1m.jpg",
-      "https://multimedia.3m.com/mws/media/1963217J/3m-durapore-surgical-tape-1538-2-2-inch-x-10-yard-5cm-x-9-1m.jpg",
-      "https://multimedia.3m.com/mws/media/1963218J/3m-durapore-surgical-tape-1538-2-2-inch-x-10-yard-5cm-x-9-1m.jpg"
+      "/images/products/durapore-family-photo-4d00f530.jpg",
+      "/images/products/3m-durapore-surgical-tape-1538-2-2-inch-x-10-yar-576a00ac.jpg",
+      "/images/products/3m-durapore-surgical-tape-1538-2-2-inch-x-10-yar-fe607d1f.jpg",
+      "/images/products/3m-durapore-surgical-tape-1538-2-2-inch-x-10-yar-6202cecb.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042420/",
     "description": "High strength, versatile, conformable  Adheres well to dry skin  Convenient bidirectional tear",
@@ -319,7 +319,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-tegaderm-hp-pad-film-dressing-with-non-adherent-pad",
-    "name": "3M™ Tegaderm™ HP+Pad Film Dressing with Non-Adherent Pad",
+    "name": "3M\u2122 Tegaderm\u2122 HP+Pad Film Dressing with Non-Adherent Pad",
     "brand": "3M",
     "line": "Tegaderm",
     "category": "Wound Care & Dressings",
@@ -335,18 +335,18 @@ export const MEDICAL_PRODUCTS = [
       "8593, 9 cm x 35 cm (3M ID IA410134638)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1156851J/3m-tm-tegaderm-hp-plus-pad-8582-in-dressing-tif.jpg",
+    "image": "/images/products/3m-tm-tegaderm-hp-plus-pad-8582-in-dressing-tif-3a1aa0f7.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1156851J/3m-tm-tegaderm-hp-plus-pad-8582-in-dressing-tif.jpg",
-      "https://multimedia.3m.com/mws/media/1156853J/3m-tm-tegaderm-hp-plus-pad-8582-in-pouch-tif.jpg",
-      "https://multimedia.3m.com/mws/media/1156854J/3m-tm-tegaderm-hp-plus-pad-8582-in-box-2-tif.jpg",
-      "https://multimedia.3m.com/mws/media/1156856J/3m-tm-tegaderm-hp-plus-pad-8584-in-dressing-tif.jpg",
-      "https://multimedia.3m.com/mws/media/1156857J/ia410134588.jpg",
-      "https://multimedia.3m.com/mws/media/1156874J/3m-tm-tegaderm-hp-plus-pad-8591-in-dressing-2-tif.jpg",
-      "https://multimedia.3m.com/mws/media/1156859J/ia410134596.jpg",
-      "https://multimedia.3m.com/mws/media/1156860J/ia410134596.jpg",
-      "https://multimedia.3m.com/mws/media/1156861J/ia410134596.jpg"
+      "/images/products/3m-tm-tegaderm-hp-plus-pad-8582-in-dressing-tif-3a1aa0f7.jpg",
+      "/images/products/3m-tm-tegaderm-hp-plus-pad-8582-in-pouch-tif-d4bcc02b.jpg",
+      "/images/products/3m-tm-tegaderm-hp-plus-pad-8582-in-box-2-tif-bc726375.jpg",
+      "/images/products/3m-tm-tegaderm-hp-plus-pad-8584-in-dressing-tif-f62a695b.jpg",
+      "/images/products/ia410134588-1b48e168.jpg",
+      "/images/products/3m-tm-tegaderm-hp-plus-pad-8591-in-dressing-2-ti-95685b7f.jpg",
+      "/images/products/ia410134596-21ada637.jpg",
+      "/images/products/ia410134596-8cb80794.jpg",
+      "/images/products/ia410134596-a473ea84.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000511854/",
     "description": "Bacterial and Viral barrier to prevent surgical site infections  Waterproof barrier which allows patients to bathe or shower without removing dressing  Unique, absorbent, non-adherent pad won`t stick to the wound, allowing moist wound healing with less pain and trauma",
@@ -368,22 +368,22 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-tegaderm-transparent-film-dressing-frame-style",
-    "name": "3M™ Tegaderm™ Transparent Film Dressing Frame Style",
+    "name": "3M\u2122 Tegaderm\u2122 Transparent Film Dressing Frame Style",
     "brand": "3M",
     "line": "Tegaderm",
     "category": "Wound Care & Dressings",
     "model": "3M ID IA410112329",
-    "packaging": "1623WIN — 6 cm × 7 cm Frame Style Dressing",
+    "packaging": "1623WIN \u2014 6 cm \u00d7 7 cm Frame Style Dressing",
     "packOptions": [
-      "1623WIN — 6 cm × 7 cm Frame Style Dressing"
+      "1623WIN \u2014 6 cm \u00d7 7 cm Frame Style Dressing"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1156846J/ia410112329.jpg",
+    "image": "/images/products/ia410112329-c4080802.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1156846J/ia410112329.jpg",
-      "https://multimedia.3m.com/mws/media/1156847J/3m-tm-tegaderm-1623-pouch-tif.jpg",
-      "https://multimedia.3m.com/mws/media/1156849J/3m-tm-tegaderm-1623-box-2-tif.jpg"
+      "/images/products/ia410112329-c4080802.jpg",
+      "/images/products/3m-tm-tegaderm-1623-pouch-tif-28cbdb2c.jpg",
+      "/images/products/3m-tm-tegaderm-1623-box-2-tif-feb270a8.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000428709/",
     "description": "Provides a waterproof, sterile barrier to external contaminants including liquids, bacteria and viruses*  Gentle to the skin, yet holds catheters and other devices in place  Hypoallergenic and not made with natural rubber latex",
@@ -402,22 +402,22 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-tegaderm-8526in",
-    "name": "3M™ Tegaderm™ 8526IN",
+    "name": "3M\u2122 Tegaderm\u2122 8526IN",
     "brand": "3M",
     "line": "Tegaderm",
     "category": "Wound Care & Dressings",
     "model": "3M ID IA410134711",
-    "packaging": "8526IN — 10 cm × 12 cm Film Dressing",
+    "packaging": "8526IN \u2014 10 cm \u00d7 12 cm Film Dressing",
     "packOptions": [
-      "8526IN — 10 cm × 12 cm Film Dressing"
+      "8526IN \u2014 10 cm \u00d7 12 cm Film Dressing"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1156913J",
+    "image": "/images/products/1156913J-157aa466.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1156913J",
-      "https://multimedia.3m.com/mws/media/1156928J/ia410134711.jpg",
-      "https://multimedia.3m.com/mws/media/1265821J/ia410134711-1-tif.jpg"
+      "/images/products/1156913J-157aa466.jpg",
+      "/images/products/ia410134711-687c6049.jpg",
+      "/images/products/ia410134711-1-tif-fab8cddc.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000428710/",
     "description": "Provides a waterproof, sterile barrier to external contaminants including liquids, bacteria and viruses*  Gentle to the skin, yet holds catheters and other devices in place  Hypoallergenic and not made with natural rubber latex",
@@ -436,7 +436,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-avagard-chlorhexidine-gluconate-1-solution-and-ethyl-alcohol-61-w-w-surgical-and-healthcare-personnel-hand-antiseptic-with-moisturizers",
-    "name": "3M™ Avagard™ (Chlorhexidine Gluconate 1% Solution and Ethyl Alcohol 61% w/w) Surgical and Healthcare Personnel Hand Antiseptic with Moisturizers",
+    "name": "3M\u2122 Avagard\u2122 (Chlorhexidine Gluconate 1% Solution and Ethyl Alcohol 61% w/w) Surgical and Healthcare Personnel Hand Antiseptic with Moisturizers",
     "brand": "3M",
     "line": "Avagard",
     "category": "Infection Prevention",
@@ -446,10 +446,10 @@ export const MEDICAL_PRODUCTS = [
       "Standard Manufacturer Pack"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/935718J",
+    "image": "/images/products/935718J-193f6d0e.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/935718J"
+      "/images/products/935718J-193f6d0e.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00041984/",
     "description": "Fast, effective antimicrobial protection, without water or scrubbing, for surgical hand antisepsis  Persistent antimicrobial protection for up to six hours  Provides rapid antimicrobial kill of a broad spectrum of microorganisms, including antibiotic resistant strains, with greater than 99% microbial kill in 15 seconds",
@@ -468,7 +468,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-skin-prepping-antiseptic-solution-chg-2-w-v-and-isopropyl-alcohol-ip-70-v-v",
-    "name": "3M™ Skin Prepping Antiseptic Solution, CHG 2% W/V and Isopropyl Alcohol IP 70% V/V",
+    "name": "3M\u2122 Skin Prepping Antiseptic Solution, CHG 2% W/V and Isopropyl Alcohol IP 70% V/V",
     "brand": "3M",
     "line": "3M Medical",
     "category": "Infection Prevention",
@@ -479,11 +479,11 @@ export const MEDICAL_PRODUCTS = [
       "500 mL (3M ID IA420100306)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1253122J/ia420100298-jpg.jpg",
+    "image": "/images/products/ia420100298-jpg-2d6ea244.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1253122J/ia420100298-jpg.jpg",
-      "https://multimedia.3m.com/mws/media/1253123J/ia420100306-jpg.jpg"
+      "/images/products/ia420100298-jpg-2d6ea244.jpg",
+      "/images/products/ia420100306-jpg-5fe8d3ff.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000550542/",
     "description": "Contains Chlorhexidine Gluconate IP 10% v/v (Equivalent to 2% w/v Chlorhexidine Gluconate) and Isopropyl Alcohol IP 70% v/v  Persistent activity for 6 hours  Suppresses bacterial regrowth for 72 hours",
@@ -505,7 +505,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-avagard-chg-handrub",
-    "name": "3M™ Avagard™ CHG Handrub",
+    "name": "3M\u2122 Avagard\u2122 CHG Handrub",
     "brand": "3M",
     "line": "Avagard",
     "category": "Infection Prevention",
@@ -517,12 +517,12 @@ export const MEDICAL_PRODUCTS = [
       "500 mL, 24 Bottles/Case (3M ID IA420100207)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1253118J",
+    "image": "/images/products/1253118J-a7066a24.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1253118J",
-      "https://multimedia.3m.com/mws/media/1253117J",
-      "https://multimedia.3m.com/mws/media/1253131J/ia420100496-jpg.jpg"
+      "/images/products/1253118J-a7066a24.jpg",
+      "/images/products/1253117J-14ebf548.jpg",
+      "/images/products/ia420100496-jpg-c1281569.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000429475/",
     "description": "Chlorhexidine Gluconate 0.5% w/v and Ethyl Alcohol IP 70% v/v  Broad spectrum antimicrobial - Kills 99.99% of microbes within 15 seconds of application;  Persistent action - Antimicrobial effect lasts for almost an hour from the time of application",
@@ -544,7 +544,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-avagard-handrub",
-    "name": "3M™ Avagard™ Handrub",
+    "name": "3M\u2122 Avagard\u2122 Handrub",
     "brand": "3M",
     "line": "Avagard",
     "category": "Infection Prevention",
@@ -556,11 +556,11 @@ export const MEDICAL_PRODUCTS = [
       "500 mL, 24 Bottles/Case (3M ID IA420100249)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/927922J/avagard-handrub-400.jpg",
+    "image": "/images/products/avagard-handrub-400-2ae07bbd.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/927922J/avagard-handrub-400.jpg",
-      "https://multimedia.3m.com/mws/media/1253130J/ia420100439-jpg.jpg"
+      "/images/products/avagard-handrub-400-2ae07bbd.jpg",
+      "/images/products/ia420100439-jpg-59b7ca07.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000429469/",
     "description": "Broad spectrum activity, rapid kill and cumulative action that effectively kills 99.99% bacteria in 15 seconds  Contains moisturizer and emollients that prevent skin dryness and irritation even after repeated usage  Provides enhanced user experience with pleasant color and fragrance",
@@ -582,7 +582,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-avagard-chg-scrub-4",
-    "name": "3M™ Avagard™ CHG Scrub 4%",
+    "name": "3M\u2122 Avagard\u2122 CHG Scrub 4%",
     "brand": "3M",
     "line": "Avagard",
     "category": "Infection Prevention",
@@ -593,11 +593,11 @@ export const MEDICAL_PRODUCTS = [
       "500 mL, 24 Bottles/Case (3M ID IA420100348)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1253126J/ia420100330-jpg.jpg",
+    "image": "/images/products/ia420100330-jpg-9af8694d.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1253126J/ia420100330-jpg.jpg",
-      "https://multimedia.3m.com/mws/media/1253127J/3m-tm-avagard-tm-chg-4-scrub-500-ml-with-pump-jpg.jpg"
+      "/images/products/ia420100330-jpg-9af8694d.jpg",
+      "/images/products/3m-tm-avagard-tm-chg-4-scrub-500-ml-with-pump-jp-d3b8afd0.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000329058/",
     "description": "Contains CHG that results in a long persistent action  Enriched with high-quality moisturizers to prevent skin irritation and maintain skin health  High foaming and viscosity to prevent wastage and excess use",
@@ -619,7 +619,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-avagard-foam-handrub",
-    "name": "3M™ Avagard™ Foam Handrub",
+    "name": "3M\u2122 Avagard\u2122 Foam Handrub",
     "brand": "3M",
     "line": "Avagard",
     "category": "Infection Prevention",
@@ -630,10 +630,10 @@ export const MEDICAL_PRODUCTS = [
       "500 mL, 24 Bottles/Case (3M ID IA420100322)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1848919J/hand-antiseptics-surgical-scrubs.jpg",
+    "image": "/images/products/hand-antiseptics-surgical-scrubs-43fcf258.jpg",
     "imageIsRepresentative": true,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1848919J/hand-antiseptics-surgical-scrubs.jpg"
+      "/images/products/hand-antiseptics-surgical-scrubs-43fcf258.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v101217006/",
     "description": "Unique foam dispening mechanism that ensures no drips or splatters, thus reducing wastage  Broad spectrum antimicrobial - Kills 99.99% of microbes within 15 seconds of application;  Persistent action - Antimicrobial effect lasts for almost an hour from the time of application",
@@ -655,26 +655,26 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-cavilon-no-sting-barrier-film",
-    "name": "3M™ Cavilon™ No Sting Barrier Film",
+    "name": "3M\u2122 Cavilon\u2122 No Sting Barrier Film",
     "brand": "3M",
     "line": "Cavilon",
     "category": "Skin Protection",
     "model": "3M ID B00042019",
-    "packaging": "3343 — 1 mL Wand Applicator",
+    "packaging": "3343 \u2014 1 mL Wand Applicator",
     "packOptions": [
-      "3343 — 1 mL Wand Applicator",
-      "3344 — 28 mL Spray Bottle",
-      "3345 — 3 mL Wand Applicator",
-      "3346 — 1 mL Foam Applicator"
+      "3343 \u2014 1 mL Wand Applicator",
+      "3344 \u2014 28 mL Spray Bottle",
+      "3345 \u2014 3 mL Wand Applicator",
+      "3346 \u2014 1 mL Foam Applicator"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/801975J/cavilon-no-sting-barrier-film-family-3343-3344-3345-3346.jpg",
+    "image": "/images/products/cavilon-no-sting-barrier-film-family-3343-3344-3-8ed2a552.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/801975J/cavilon-no-sting-barrier-film-family-3343-3344-3345-3346.jpg"
+      "/images/products/cavilon-no-sting-barrier-film-family-3343-3344-3-8ed2a552.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042019/",
-    "description": "Clinically-Proven – Supported by more clinical evidence than any other moisture barrier or barrier film, 70+ clinical studies  Versatile Solution that Guards Skin From the Outside in- solution for many skin problems including, medical adhesive-related skin injury (MARSI), periwound skin damage, peristomal skin damage, incontinence-associated dermatitis and other mositure and friction skin damage prevention needs  Patient Friendly – Alcohol-free, hypoallergenic formula won't sting or irritate skin -- can be used on intact or damaged skin",
+    "description": "Clinically-Proven \u2013 Supported by more clinical evidence than any other moisture barrier or barrier film, 70+ clinical studies  Versatile Solution that Guards Skin From the Outside in- solution for many skin problems including, medical adhesive-related skin injury (MARSI), periwound skin damage, peristomal skin damage, incontinence-associated dermatitis and other mositure and friction skin damage prevention needs  Patient Friendly \u2013 Alcohol-free, hypoallergenic formula won't sting or irritate skin -- can be used on intact or damaged skin",
     "applications": [
       "Model / Size: 3343 / 3344 / 3345 / 3346 (options on 3M site)"
     ],
@@ -690,23 +690,23 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-attest-rapid-readout-biological-indicator-1295-for-vaporized-hydrogen-peroxide-sterilization",
-    "name": "3M™ Attest™ Rapid Readout Biological Indicator 1295 for vaporized hydrogen peroxide sterilization",
+    "name": "3M\u2122 Attest\u2122 Rapid Readout Biological Indicator 1295 for vaporized hydrogen peroxide sterilization",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B00042761",
-    "packaging": "1295 — 30 Indicators/Bag (Pink Cap, VH2O2)",
+    "packaging": "1295 \u2014 30 Indicators/Bag (Pink Cap, VH2O2)",
     "packOptions": [
-      "1295 — 30 Indicators/Bag (Pink Cap, VH2O2)"
+      "1295 \u2014 30 Indicators/Bag (Pink Cap, VH2O2)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1882556J/sterilization-monitoring.jpg",
+    "image": "/images/products/sterilization-monitoring-e8ef0e8e.jpg",
     "imageIsRepresentative": true,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1882556J/sterilization-monitoring.jpg"
+      "/images/products/sterilization-monitoring-e8ef0e8e.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042761/",
-    "description": "Biological indicator provides results in just 24-minutes  The single-use, 3M™ Steri-Gas™ Cartridge (100% EO) is punctured only when the chamber door is sealed and the proper vacuum has been drawn, ensuring that gas remains safely inside the chamber  Ethylene oxide is a proven, efficacious sterilant offering maximum assurance that instruments are sterilized",
+    "description": "Biological indicator provides results in just 24-minutes  The single-use, 3M\u2122 Steri-Gas\u2122 Cartridge (100% EO) is punctured only when the chamber door is sealed and the proper vacuum has been drawn, ensuring that gas remains safely inside the chamber  Ethylene oxide is a proven, efficacious sterilant offering maximum assurance that instruments are sterilized",
     "applications": [
       "Model / Size: 1295"
     ],
@@ -723,7 +723,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-attest-ethylene-oxide-biological-indicator",
-    "name": "3M™ Attest™ Ethylene Oxide Biological Indicator",
+    "name": "3M\u2122 Attest\u2122 Ethylene Oxide Biological Indicator",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
@@ -731,15 +731,15 @@ export const MEDICAL_PRODUCTS = [
     "packaging": "1264-S (3M ID 70200750571)",
     "packOptions": [
       "1264-S (3M ID 70200750571)",
-      "3M™ Attest™ Ethylene Oxide Biological Indicator - Green, Green (3M ID 70200536962)"
+      "3M\u2122 Attest\u2122 Ethylene Oxide Biological Indicator - Green, Green (3M ID 70200536962)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/278446J/attest-1264.jpg",
+    "image": "/images/products/attest-1264-5482af41.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/278446J/attest-1264.jpg",
-      "https://multimedia.3m.com/mws/media/497757J/3m-attest-1264-1264p-biological-indicator.jpg",
-      "https://multimedia.3m.com/mws/media/456467J/attest-eo-biological-ind-1264-s-tif.jpg"
+      "/images/products/attest-1264-5482af41.jpg",
+      "/images/products/3m-attest-1264-1264p-biological-indicator-75eef8d8.jpg",
+      "/images/products/attest-eo-biological-ind-1264-s-tif-696a4c2e.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b10219310/",
     "description": "Used to monitor ethylene oxide (EO) sterilization processes  Biological indicator vials are easy to use and interpret with visual colour readout after 48 hours  Self-contained design",
@@ -762,23 +762,23 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-attest-super-rapid-steam-biological-indicator-1492v",
-    "name": "3M™ Attest™ Super Rapid Steam Biological Indicator, 1492V",
+    "name": "3M\u2122 Attest\u2122 Super Rapid Steam Biological Indicator, 1492V",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B00042766",
-    "packaging": "1492V — 50 Indicators/Box (Brown Cap, Steam 24-min)",
+    "packaging": "1492V \u2014 50 Indicators/Box (Brown Cap, Steam 24-min)",
     "packOptions": [
-      "1492V — 50 Indicators/Box (Brown Cap, Steam 24-min)"
+      "1492V \u2014 50 Indicators/Box (Brown Cap, Steam 24-min)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1882556J/sterilization-monitoring.jpg",
+    "image": "/images/products/sterilization-monitoring-e8ef0e8e.jpg",
     "imageIsRepresentative": true,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1882556J/sterilization-monitoring.jpg"
+      "/images/products/sterilization-monitoring-e8ef0e8e.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042766/",
-    "description": "Provides BI results in 24 minutes in 3M Attest 490/490H Auto-readers with software version 4.2.7 or greater  Dynamic-air-removal (Pre-vacuum and SFPP): 132˚C (270˚F) 3 or 4 min. 135˚C (275˚F) 3 min  Meets ISO and FDA performance requirements for biological indicators",
+    "description": "Provides BI results in 24 minutes in 3M Attest 490/490H Auto-readers with software version 4.2.7 or greater  Dynamic-air-removal (Pre-vacuum and SFPP): 132\u02daC (270\u02daF) 3 or 4 min. 135\u02daC (275\u02daF) 3 min  Meets ISO and FDA performance requirements for biological indicators",
     "applications": [
       "Model / Size: 1492V"
     ],
@@ -795,20 +795,20 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-comply-lead-free-steam-indicator-tape-1322-aami-class-1",
-    "name": "3M™ Comply™ Lead Free Steam Indicator Tape 1322 (AAMI Class 1)",
+    "name": "3M\u2122 Comply\u2122 Lead Free Steam Indicator Tape 1322 (AAMI Class 1)",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B00043059",
-    "packaging": "1322-18MM — 18 mm × 55 m Roll (28 Rolls/Case)",
+    "packaging": "1322-18MM \u2014 18 mm \u00d7 55 m Roll (28 Rolls/Case)",
     "packOptions": [
-      "1322-18MM — 18 mm × 55 m Roll (28 Rolls/Case)"
+      "1322-18MM \u2014 18 mm \u00d7 55 m Roll (28 Rolls/Case)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1369106J/comply-tape-1322-steam-lr.jpg",
+    "image": "/images/products/comply-tape-1322-steam-lr-3257f836.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1369106J/comply-tape-1322-steam-lr.jpg"
+      "/images/products/comply-tape-1322-steam-lr-3257f836.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00043059/",
     "description": "Not made with Natural Rubber Latex  Trusted, high quality adhesive  Lead Free Ink means no hazardous waste issues",
@@ -828,20 +828,20 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-comply-ethylene-oxide-chemical-indicator-strip-1251",
-    "name": "3M™ Comply™ Ethylene Oxide Chemical Indicator Strip, 1251",
+    "name": "3M\u2122 Comply\u2122 Ethylene Oxide Chemical Indicator Strip, 1251",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B00042802",
-    "packaging": "1251 — 240 Strips/Box (EO Sterilization)",
+    "packaging": "1251 \u2014 240 Strips/Box (EO Sterilization)",
     "packOptions": [
-      "1251 — 240 Strips/Box (EO Sterilization)"
+      "1251 \u2014 240 Strips/Box (EO Sterilization)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/11156J/comply-eo-steam-chemical-indicator-strips-1251.jpg",
+    "image": "/images/products/comply-eo-steam-chemical-indicator-strips-1251-67e2ee50.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/11156J/comply-eo-steam-chemical-indicator-strips-1251.jpg"
+      "/images/products/comply-eo-steam-chemical-indicator-strips-1251-67e2ee50.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042802/",
     "description": "Designed to monitor all warm and cool cycles of 100% EO and EO/HCFC (hydrochlorofluorocarbon) gas mixture sterilizer cycles  Strip is perforated enabling full or half length usage depending on pack size  Faster result time, making it possible to quarantine every load and eliminate recalls",
@@ -861,23 +861,23 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-comply-hydrogen-peroxide-chemical-indicator-1248-for-vaporized-hydrogen-peroxide-sterilization",
-    "name": "3M™ Comply™ Hydrogen Peroxide Chemical Indicator 1248, for vaporized hydrogen peroxide sterilization",
+    "name": "3M\u2122 Comply\u2122 Hydrogen Peroxide Chemical Indicator 1248, for vaporized hydrogen peroxide sterilization",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B10057970",
-    "packaging": "1248 — 250 Strips/Box (Hydrogen Peroxide)",
+    "packaging": "1248 \u2014 250 Strips/Box (Hydrogen Peroxide)",
     "packOptions": [
-      "1248 — 250 Strips/Box (Hydrogen Peroxide)"
+      "1248 \u2014 250 Strips/Box (Hydrogen Peroxide)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1216493J/comply-hydrogen-peroxide-chemical-indicator-1248.jpg",
+    "image": "/images/products/comply-hydrogen-peroxide-chemical-indicator-1248-d390e56c.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1216493J/comply-hydrogen-peroxide-chemical-indicator-1248.jpg"
+      "/images/products/comply-hydrogen-peroxide-chemical-indicator-1248-d390e56c.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b10057970/",
-    "description": "After processing in a vaporized hydrogen peroxide sterilization cycle, the blue bar changes toward pink. If the colour change is not complete, inadequate exposure to vaporized hydrogen peroxide is indicated  For use in STERRAD® 100, 100S, NX® (Standard and Advanced cycles), 100NX® (Standard, Flex, Express and Duo cycles), AMSCO® V-PRO™ 1 (Lumen cycle), AMSCO® V-PRO™ 1 Plus (Lumen and Non Lumen cycles), and AMSCO® V-PRO™ maX Low Temperature Sterilization System (Lumen, Non Lumen, and Flexible cycles) sterilizers  Consistent blue-toward-pink colour change for all 3M chemical indicators for vaporized hydrogen peroxide",
+    "description": "After processing in a vaporized hydrogen peroxide sterilization cycle, the blue bar changes toward pink. If the colour change is not complete, inadequate exposure to vaporized hydrogen peroxide is indicated  For use in STERRAD\u00ae 100, 100S, NX\u00ae (Standard and Advanced cycles), 100NX\u00ae (Standard, Flex, Express and Duo cycles), AMSCO\u00ae V-PRO\u2122 1 (Lumen cycle), AMSCO\u00ae V-PRO\u2122 1 Plus (Lumen and Non Lumen cycles), and AMSCO\u00ae V-PRO\u2122 maX Low Temperature Sterilization System (Lumen, Non Lumen, and Flexible cycles) sterilizers  Consistent blue-toward-pink colour change for all 3M chemical indicators for vaporized hydrogen peroxide",
     "applications": [
       "Model / Size: 1248"
     ],
@@ -894,7 +894,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-attest-rapid-steam-biological-indicator",
-    "name": "3M™ Attest™ Rapid Steam Biological Indicator",
+    "name": "3M\u2122 Attest\u2122 Rapid Steam Biological Indicator",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
@@ -904,11 +904,11 @@ export const MEDICAL_PRODUCTS = [
       "Standard Manufacturer Pack"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/881160J/3m-attest-rapid-readout-biological-indicator-1292.jpg",
+    "image": "/images/products/3m-attest-rapid-readout-biological-indicator-129-90014e3b.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/881160J/3m-attest-rapid-readout-biological-indicator-1292.jpg",
-      "https://multimedia.3m.com/mws/media/927812J/3m-sterilization-assurance.jpg"
+      "/images/products/3m-attest-rapid-readout-biological-indicator-129-90014e3b.jpg",
+      "/images/products/3m-sterilization-assurance-d3107068.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042757/",
     "description": "Provides results in three hours  Compliant with ANSI/AAMI/ISO 11138:2006 Parts 1 and 3  Reduces quarantine times allowing quick and efficient detection of sterilization process failure",
@@ -931,23 +931,23 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-attest-rapid-ethylene-oxide-biological-indicator-1294",
-    "name": "3M™ Attest™ Rapid Ethylene Oxide Biological Indicator, 1294",
+    "name": "3M\u2122 Attest\u2122 Rapid Ethylene Oxide Biological Indicator, 1294",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID B00042759",
-    "packaging": "1294 — 50 Each/Carton · 4 Cartons/Case (Green Cap)",
+    "packaging": "1294 \u2014 50 Each/Carton \u00b7 4 Cartons/Case (Green Cap)",
     "packOptions": [
-      "1294 — 50 Each/Carton · 4 Cartons/Case (Green Cap)"
+      "1294 \u2014 50 Each/Carton \u00b7 4 Cartons/Case (Green Cap)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/109083J/attest-rapid-readout-biological-indicators-for-eo.jpg",
+    "image": "/images/products/attest-rapid-readout-biological-indicators-for-e-6e0d7a3a.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/109083J/attest-rapid-readout-biological-indicators-for-eo.jpg"
+      "/images/products/attest-rapid-readout-biological-indicators-for-e-6e0d7a3a.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042759/",
-    "description": "Compliant with ANSI/AAMI/ISO 11138:2006 Parts 1 and 2  4-hour readout  Used in conjunction with the 3M™ Attest™ Auto-reader 390G",
+    "description": "Compliant with ANSI/AAMI/ISO 11138:2006 Parts 1 and 2  4-hour readout  Used in conjunction with the 3M\u2122 Attest\u2122 Auto-reader 390G",
     "applications": [
       "Model / Size: 1294, 50 Each per Carton, 4 Cartons/Case"
     ],
@@ -964,7 +964,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-attest-steam-biological-indicator",
-    "name": "3M™ Attest™ Steam Biological Indicator",
+    "name": "3M\u2122 Attest\u2122 Steam Biological Indicator",
     "brand": "3M",
     "line": "Attest",
     "category": "Sterilisation & Monitoring",
@@ -975,10 +975,10 @@ export const MEDICAL_PRODUCTS = [
       "1262-S (3M ID 70200750589)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/458672J/biological-indicator-1262-s-tif.jpg",
+    "image": "/images/products/biological-indicator-1262-s-tif-4251f1f7.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/458672J/biological-indicator-1262-s-tif.jpg"
+      "/images/products/biological-indicator-1262-s-tif-4251f1f7.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000057835/",
     "description": "Compliant with ANSI/AAMI/ISO 11138:2006 Parts 1 and 3  48-hour standard readout  Self-contained design",
@@ -1001,23 +1001,23 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-comply-steam-type-4-chemical-indicator-strip-1250",
-    "name": "3M™ Comply™ Steam Type 4 Chemical Indicator Strip, 1250",
+    "name": "3M\u2122 Comply\u2122 Steam Type 4 Chemical Indicator Strip, 1250",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID 70200614793",
-    "packaging": "1250 — Class 4 Steam Indicator Strip (240/Box)",
+    "packaging": "1250 \u2014 Class 4 Steam Indicator Strip (240/Box)",
     "packOptions": [
-      "1250 — Class 4 Steam Indicator Strip (240/Box)"
+      "1250 \u2014 Class 4 Steam Indicator Strip (240/Box)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/11155J/comply-steam-chemical-indicator-strip-1250.jpg",
+    "image": "/images/products/comply-steam-chemical-indicator-strip-1250-9ff43b31.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/11155J/comply-steam-chemical-indicator-strip-1250.jpg"
+      "/images/products/comply-steam-chemical-indicator-strip-1250-9ff43b31.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000057872/",
-    "description": "Can be used in all 121-134°C steam sterilization cycles  Color changes fro yellow to dark brown/black when exposed to steam sterilization. For use in all steam sterilizers  Long strip of chemical indicator ink printed on perforated-style strip. Allows full- or half-length use for different pack sizes. Have a large portion of indicator ink for a greater area of monitoring in the pack",
+    "description": "Can be used in all 121-134\u00b0C steam sterilization cycles  Color changes fro yellow to dark brown/black when exposed to steam sterilization. For use in all steam sterilizers  Long strip of chemical indicator ink printed on perforated-style strip. Allows full- or half-length use for different pack sizes. Have a large portion of indicator ink for a greater area of monitoring in the pack",
     "applications": [
       "Model / Size: 1250"
     ],
@@ -1034,21 +1034,21 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-comply-bowie-dick-plus-test-pack-with-early-warning-test-sheet-00135lf-aami-class-2",
-    "name": "3M™ Comply™ Bowie-Dick Plus Test Pack with Early Warning Test Sheet 00135LF (AAMI Class 2)",
+    "name": "3M\u2122 Comply\u2122 Bowie-Dick Plus Test Pack with Early Warning Test Sheet 00135LF (AAMI Class 2)",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID 70200760729",
-    "packaging": "00135LF — 5 Test Packs/Case with Early Warning Sheet",
+    "packaging": "00135LF \u2014 5 Test Packs/Case with Early Warning Sheet",
     "packOptions": [
-      "00135LF — 5 Test Packs/Case with Early Warning Sheet"
+      "00135LF \u2014 5 Test Packs/Case with Early Warning Sheet"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/637317J/comply-bowie-dick-test-pack-00135lf.jpg",
+    "image": "/images/products/comply-bowie-dick-test-pack-00135lf-ccb0b448.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/637317J/comply-bowie-dick-test-pack-00135lf.jpg",
-      "https://multimedia.3m.com/mws/media/630076J/test-with-confidence.jpg"
+      "/images/products/comply-bowie-dick-test-pack-00135lf-ccb0b448.jpg",
+      "/images/products/test-with-confidence-9b31d2d7.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000058126/",
     "description": "Features the Early Warning Test Sheet that identifies potential air leaks or vacuum pump failures before they appear on the Bowie-Dick Test Sheet  Make testing steam penetration and air removal, as well as detecting air leaks, more convenient and cost effective  Indicator pattern is easy to read and interpret",
@@ -1068,21 +1068,21 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-comply-bowie-dick-test-pack-1233lf-aami-class-2",
-    "name": "3M™ Comply™ Bowie-Dick Test Pack 1233LF (AAMI Class 2)",
+    "name": "3M\u2122 Comply\u2122 Bowie-Dick Test Pack 1233LF (AAMI Class 2)",
     "brand": "3M",
     "line": "Comply",
     "category": "Sterilisation & Monitoring",
     "model": "3M ID 70200760745",
-    "packaging": "1233LF — 30 Test Packs/Case (AAMI Class 2)",
+    "packaging": "1233LF \u2014 30 Test Packs/Case (AAMI Class 2)",
     "packOptions": [
-      "1233LF — 30 Test Packs/Case (AAMI Class 2)"
+      "1233LF \u2014 30 Test Packs/Case (AAMI Class 2)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/692624J/comply-bowie-dick-test-pack-1233lf.jpg",
+    "image": "/images/products/comply-bowie-dick-test-pack-1233lf-30ca5e37.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/692624J/comply-bowie-dick-test-pack-1233lf.jpg",
-      "https://multimedia.3m.com/mws/media/630076J/test-with-confidence.jpg"
+      "/images/products/comply-bowie-dick-test-pack-1233lf-30ca5e37.jpg",
+      "/images/products/test-with-confidence-9b31d2d7.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000058127/",
     "description": "Make testing steam penetration and air removal, as well as detecting air leaks, more convenient and cost effective  Indicator pattern is easy to read and interpret  Lead-free ink eliminates hazardous waste issues",
@@ -1102,7 +1102,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-warming-unit-model-77500",
-    "name": "3M™ Bair Hugger™ Warming Unit, Model 77500",
+    "name": "3M\u2122 Bair Hugger\u2122 Warming Unit, Model 77500",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
@@ -1112,13 +1112,13 @@ export const MEDICAL_PRODUCTS = [
       "Model 77500 Temperature Management Unit"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/804008J/3m-bair-hugger-temperature-management-unit-model-775.jpg",
+    "image": "/images/products/3m-bair-hugger-temperature-management-unit-model-6434a677.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/804008J/3m-bair-hugger-temperature-management-unit-model-775.jpg"
+      "/images/products/3m-bair-hugger-temperature-management-unit-model-6434a677.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042359/",
-    "description": "3M™ Bair Hugger™ warming units provide safe, quiet and effective warming to patients around the world  Adjustable airflow, precise temperature delivery and ease of use from a single, quiet warming unit  Safe, quick temperature response",
+    "description": "3M\u2122 Bair Hugger\u2122 warming units provide safe, quiet and effective warming to patients around the world  Adjustable airflow, precise temperature delivery and ease of use from a single, quiet warming unit  Safe, quick temperature response",
     "applications": [
       "Model / Size: 77500"
     ],
@@ -1134,7 +1134,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-temperature-monitoring-patient-sensors",
-    "name": "3M™ Bair Hugger™ Temperature Monitoring Patient Sensors",
+    "name": "3M\u2122 Bair Hugger\u2122 Temperature Monitoring Patient Sensors",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
@@ -1144,13 +1144,13 @@ export const MEDICAL_PRODUCTS = [
       "Model 36000 Non-invasive Sensor (Pack of 25)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/879797J/3m-spoton-temperature-monitoring-system.jpg",
+    "image": "/images/products/3m-spoton-temperature-monitoring-system-c4d5b2d1.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/879797J/3m-spoton-temperature-monitoring-system.jpg"
+      "/images/products/3m-spoton-temperature-monitoring-system-c4d5b2d1.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b00042343/",
-    "description": "Non-invasive technique: A single-use sensor is placed on the patient's forehead before surgery and is worn throughout the perioperative journey  Accurate: In a clinical trial comparing the SpotOn system to pulmonary artery catheters, the SpotOn system bias was less than 0.23 °C¹  Continuous: The temperature is always displayed. A patient temperature trend graph provides two hours of temperature data",
+    "description": "Non-invasive technique: A single-use sensor is placed on the patient's forehead before surgery and is worn throughout the perioperative journey  Accurate: In a clinical trial comparing the SpotOn system to pulmonary artery catheters, the SpotOn system bias was less than 0.23 \u00b0C\u00b9  Continuous: The temperature is always displayed. A patient temperature trend graph provides two hours of temperature data",
     "applications": [
       "Model / Size: 36000"
     ],
@@ -1166,7 +1166,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-underbody-warming-blanket",
-    "name": "3M™ Bair Hugger™ Underbody Warming Blanket",
+    "name": "3M\u2122 Bair Hugger\u2122 Underbody Warming Blanket",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
@@ -1178,17 +1178,17 @@ export const MEDICAL_PRODUCTS = [
       "55501, Pediatric Underbody, 10/Case (3M ID 70201185785)"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/804018J/3m-bair-hugger-adult-underbody-blanket-model-545.jpg",
+    "image": "/images/products/3m-bair-hugger-adult-underbody-blanket-model-545-9edd6ed6.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/804018J/3m-bair-hugger-adult-underbody-blanket-model-545.jpg",
-      "https://multimedia.3m.com/mws/media/804008J/3m-bair-hugger-temperature-management-unit-model-775.jpg",
-      "https://multimedia.3m.com/mws/media/768611J/breadth-of-line.jpg",
-      "https://multimedia.3m.com/mws/media/767885J/forced-air-warming-reinvented-from-below.jpg",
-      "https://multimedia.3m.com/mws/media/804037J/3m-bair-hugger-large-pediatric-underbody-blanket-model-550.jpg",
-      "https://multimedia.3m.com/mws/media/824686J/3m-infection-prevention.jpg",
-      "https://multimedia.3m.com/mws/media/768600J/complete-pediatric-solutions.jpg",
-      "https://multimedia.3m.com/mws/media/804040J/3m-bair-hugger-pediatric-underbody-blanket-model-555.jpg"
+      "/images/products/3m-bair-hugger-adult-underbody-blanket-model-545-9edd6ed6.jpg",
+      "/images/products/3m-bair-hugger-temperature-management-unit-model-6434a677.jpg",
+      "/images/products/breadth-of-line-38fe3891.jpg",
+      "/images/products/forced-air-warming-reinvented-from-below-a8db56b0.jpg",
+      "/images/products/3m-bair-hugger-large-pediatric-underbody-blanket-7dee3b22.jpg",
+      "/images/products/3m-infection-prevention-8521cc3a.jpg",
+      "/images/products/complete-pediatric-solutions-ebbde61a.jpg",
+      "/images/products/3m-bair-hugger-pediatric-underbody-blanket-model-f6383e11.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000253000/",
     "description": "Underbody design warms the patient while providing full, unrestricted patient access  Ideal for patient warming during diagnostic and interventional procedures  Unique fluid outlets minimize pooling of fluids on the surface of the blanket",
@@ -1210,22 +1210,22 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-warming-blanket-full-access-underbody",
-    "name": "3M™ Bair Hugger™ Warming Blanket, Full Access Underbody",
+    "name": "3M\u2122 Bair Hugger\u2122 Warming Blanket, Full Access Underbody",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
     "model": "3M ID 70201185843",
-    "packaging": "63500 — Full Access Underbody (91 cm × 221 cm) · 5/Case",
+    "packaging": "63500 \u2014 Full Access Underbody (91 cm \u00d7 221 cm) \u00b7 5/Case",
     "packOptions": [
-      "63500 — Full Access Underbody (91 cm × 221 cm) · 5/Case"
+      "63500 \u2014 Full Access Underbody (91 cm \u00d7 221 cm) \u00b7 5/Case"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/803977J/3m-bair-hugger-full-access-underbody-blanket-model-635-637.jpg",
+    "image": "/images/products/3m-bair-hugger-full-access-underbody-blanket-mod-6cb0c3a1.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/803977J/3m-bair-hugger-full-access-underbody-blanket-model-635-637.jpg",
-      "https://multimedia.3m.com/mws/media/804008J/3m-bair-hugger-temperature-management-unit-model-775.jpg",
-      "https://multimedia.3m.com/mws/media/807978J/3m-bair-hugger-therapy-full-access.jpg"
+      "/images/products/3m-bair-hugger-full-access-underbody-blanket-mod-6cb0c3a1.jpg",
+      "/images/products/3m-bair-hugger-temperature-management-unit-model-6434a677.jpg",
+      "/images/products/3m-bair-hugger-therapy-full-access-de7b99cc.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000253008/",
     "description": "Unique fluid outlets minimize pooling of fluids on the surface of the blanket  Pass-through slits allow flexible patient positioning (supine, lateral or prone) and the use of a drawsheet  Soft, radiolucent materials accommodate imaging requirements",
@@ -1244,25 +1244,25 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-warming-blanket-lithotomy-underbody",
-    "name": "3M™ Bair Hugger™ Warming Blanket, Lithotomy Underbody",
+    "name": "3M\u2122 Bair Hugger\u2122 Warming Blanket, Lithotomy Underbody",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
     "model": "3M ID 70201185827",
-    "packaging": "58501 — Lithotomy Underbody (91 cm × 188 cm) · 10/Case",
+    "packaging": "58501 \u2014 Lithotomy Underbody (91 cm \u00d7 188 cm) \u00b7 10/Case",
     "packOptions": [
-      "58501 — Lithotomy Underbody (91 cm × 188 cm) · 10/Case"
+      "58501 \u2014 Lithotomy Underbody (91 cm \u00d7 188 cm) \u00b7 10/Case"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/803979J/3m-bair-hugger-lithotomy-underbody-blanket-model-585.jpg",
+    "image": "/images/products/3m-bair-hugger-lithotomy-underbody-blanket-model-7ce11b24.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/803979J/3m-bair-hugger-lithotomy-underbody-blanket-model-585.jpg",
-      "https://multimedia.3m.com/mws/media/804008J/3m-bair-hugger-temperature-management-unit-model-775.jpg",
-      "https://multimedia.3m.com/mws/media/807979J/3m-bair-hugger-therapy-lithotomy-underbody-blanket.jpg",
-      "https://multimedia.3m.com/mws/media/768611J/breadth-of-line.jpg",
-      "https://multimedia.3m.com/mws/media/767885J/forced-air-warming-reinvented-from-below.jpg",
-      "https://multimedia.3m.com/mws/media/825153J/3m-ranger-irrigation-fluid-warming-system-3m-bair-hugger-therapy.jpg"
+      "/images/products/3m-bair-hugger-lithotomy-underbody-blanket-model-7ce11b24.jpg",
+      "/images/products/3m-bair-hugger-temperature-management-unit-model-6434a677.jpg",
+      "/images/products/3m-bair-hugger-therapy-lithotomy-underbody-blank-0cc10e7d.jpg",
+      "/images/products/breadth-of-line-38fe3891.jpg",
+      "/images/products/forced-air-warming-reinvented-from-below-a8db56b0.jpg",
+      "/images/products/3m-ranger-irrigation-fluid-warming-system-3m-bai-1a95ebb9.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000253006/",
     "description": "Unique fluid outlets minimize pooling of fluids on the surface of the blanket  Pass-through slits allow flexible patient positioning and the use of a drawsheet  Generous peritoneal cut-out at the base of the blanket provides the clinician unobstructed access to the patient",
@@ -1281,23 +1281,23 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-warming-blanket-surgical-access",
-    "name": "3M™ Bair Hugger™ Warming Blanket, Surgical Access",
+    "name": "3M\u2122 Bair Hugger\u2122 Warming Blanket, Surgical Access",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
     "model": "3M ID 70201185801",
-    "packaging": "57000 — Surgical Access Blanket (213 cm × 91 cm) · 10/Case",
+    "packaging": "57000 \u2014 Surgical Access Blanket (213 cm \u00d7 91 cm) \u00b7 10/Case",
     "packOptions": [
-      "57000 — Surgical Access Blanket (213 cm × 91 cm) · 10/Case"
+      "57000 \u2014 Surgical Access Blanket (213 cm \u00d7 91 cm) \u00b7 10/Case"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/804044J/3m-bair-hugger-surgical-access-blanket-model-570.jpg",
+    "image": "/images/products/3m-bair-hugger-surgical-access-blanket-model-570-d67fc85a.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/804044J/3m-bair-hugger-surgical-access-blanket-model-570.jpg",
-      "https://multimedia.3m.com/mws/media/804008J/3m-bair-hugger-temperature-management-unit-model-775.jpg",
-      "https://multimedia.3m.com/mws/media/807975J/3m-bair-hugger-therapy-surgical-access-blanket.jpg",
-      "https://multimedia.3m.com/mws/media/768611J/breadth-of-line.jpg"
+      "/images/products/3m-bair-hugger-surgical-access-blanket-model-570-d67fc85a.jpg",
+      "/images/products/3m-bair-hugger-temperature-management-unit-model-6434a677.jpg",
+      "/images/products/3m-bair-hugger-therapy-surgical-access-blanket-edd726b1.jpg",
+      "/images/products/breadth-of-line-38fe3891.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000252980/",
     "description": "Two resealable hose ports provide flexibility in positioning the warming unit on either side of the patient  Attached clear head drape retains warm air around the intubated patient's head and allows observation by the clinician  Large surgical access window provides patient access for the surgeon",
@@ -1316,22 +1316,22 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-warming-blanket-lower-body",
-    "name": "3M™ Bair Hugger™ Warming Blanket, Lower Body",
+    "name": "3M\u2122 Bair Hugger\u2122 Warming Blanket, Lower Body",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
     "model": "3M ID 70201185710",
-    "packaging": "52500 — Lower Body Blanket (152 cm × 91 cm) · 10/Case",
+    "packaging": "52500 \u2014 Lower Body Blanket (152 cm \u00d7 91 cm) \u00b7 10/Case",
     "packOptions": [
-      "52500 — Lower Body Blanket (152 cm × 91 cm) · 10/Case"
+      "52500 \u2014 Lower Body Blanket (152 cm \u00d7 91 cm) \u00b7 10/Case"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/803980J/3m-bair-hugger-lower-body-blanket-model-525.jpg",
+    "image": "/images/products/3m-bair-hugger-lower-body-blanket-model-525-f72ff91a.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/803980J/3m-bair-hugger-lower-body-blanket-model-525.jpg",
-      "https://multimedia.3m.com/mws/media/804008J/3m-bair-hugger-temperature-management-unit-model-775.jpg",
-      "https://multimedia.3m.com/mws/media/768611J/breadth-of-line.jpg"
+      "/images/products/3m-bair-hugger-lower-body-blanket-model-525-f72ff91a.jpg",
+      "/images/products/3m-bair-hugger-temperature-management-unit-model-6434a677.jpg",
+      "/images/products/breadth-of-line-38fe3891.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000252995/",
     "description": "Effectively used for patients in supine, lateral or prone positions  Foot drape minimizes risk of thermal injury to the feet and lower leg area  Continuous adhesive strip secures blanket to the patient",
@@ -1350,24 +1350,24 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "3m-bair-hugger-warming-blanket-multi-position-upper-body",
-    "name": "3M™ Bair Hugger™ Warming Blanket, Multi-position Upper Body",
+    "name": "3M\u2122 Bair Hugger\u2122 Warming Blanket, Multi-position Upper Body",
     "brand": "3M",
     "line": "Bair Hugger",
     "category": "Patient Temperature Management",
     "model": "3M ID 70201185876",
-    "packaging": "62200 — Multi-position Upper Body (198 cm × 60 cm) · 10/Case",
+    "packaging": "62200 \u2014 Multi-position Upper Body (198 cm \u00d7 60 cm) \u00b7 10/Case",
     "packOptions": [
-      "62200 — Multi-position Upper Body (198 cm × 60 cm) · 10/Case"
+      "62200 \u2014 Multi-position Upper Body (198 cm \u00d7 60 cm) \u00b7 10/Case"
     ],
     "colorOptions": [],
-    "image": "https://multimedia.3m.com/mws/media/1270365J",
+    "image": "/images/products/1270365J-3c68810c.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1270365J",
-      "https://multimedia.3m.com/mws/media/1270366J/bair-hugger-multi-position-upper-body-warm-blanket-lateral.jpg",
-      "https://multimedia.3m.com/mws/media/1270367J/bair-hugger-multi-position-upper-body-warm-blanket-prone.jpg",
-      "https://multimedia.3m.com/mws/media/1270384J/bair-hugger-multi-position-upper-body-warming-blanket-robotics.jpg",
-      "https://multimedia.3m.com/mws/media/804008J/3m-bair-hugger-temperature-management-unit-model-775.jpg"
+      "/images/products/1270365J-3c68810c.jpg",
+      "/images/products/bair-hugger-multi-position-upper-body-warm-blank-f1bfc293.jpg",
+      "/images/products/bair-hugger-multi-position-upper-body-warm-blank-5948196d.jpg",
+      "/images/products/bair-hugger-multi-position-upper-body-warming-bl-f0b2b5ac.jpg",
+      "/images/products/3m-bair-hugger-temperature-management-unit-model-6434a677.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000263682/",
     "description": "Engineered to deliver improved heat transfer in a wide range of surgical procedures  Bends and conforms while providing uniform temperatures  Offers optimal patient body surface coverage",
@@ -1386,8 +1386,8 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "littmann-core-digital-stethoscope",
-    "name": "Littmann® CORE Digital Stethoscope",
-    "brand": "Littmann®",
+    "name": "Littmann\u00ae CORE Digital Stethoscope",
+    "brand": "Littmann\u00ae",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "Littmann",
@@ -1400,10 +1400,10 @@ export const MEDICAL_PRODUCTS = [
       "High Polish Mirror Chestpiece, Black Tube",
       "Rainbow Chestpiece, Black Tube"
     ],
-    "image": "https://multimedia.3m.com/mws/media/1957349J/littmann-core-digital-stethoscope-8570.jpg",
+    "image": "/images/products/littmann-core-digital-stethoscope-8570-1d0a83f8.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/1957349J/littmann-core-digital-stethoscope-8570.jpg"
+      "/images/products/littmann-core-digital-stethoscope-8570-1d0a83f8.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/b5005222000/",
     "description": "Connects to Eko software to visualize and share heart sound waveforms  Up to 40x amplification (at peak frequency, vs. analog mode)  Active noise cancellation reduces unwanted background sounds",
@@ -1411,7 +1411,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / Size: Multiple options on 3M site"
     ],
     "specifications": {
-      "Brand": "Littmann®",
+      "Brand": "Littmann\u00ae",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Color Options": "3 options available"
@@ -1422,8 +1422,8 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "littmann-master-cardiology-stethoscope",
-    "name": "Littmann® Master Cardiology™ Stethoscope",
-    "brand": "Littmann®",
+    "name": "Littmann\u00ae Master Cardiology\u2122 Stethoscope",
+    "brand": "Littmann\u00ae",
     "line": "Littmann",
     "category": "Patient Monitoring Accessories",
     "model": "3M ID 70201184440",
@@ -1440,18 +1440,18 @@ export const MEDICAL_PRODUCTS = [
       "Standard-Finish Chestpiece, Navy Blue Tube, 27 in (2164, 3M ID 70201184523)",
       "Brass-Finish Chestpiece, Black Tube, 27 in (2175, 3M ID 70201185009)"
     ],
-    "image": "https://multimedia.3m.com/mws/media/10796J/3m-tm-littmann-r-master-cardiology-tm-stethoscope-model-2160.jpg",
+    "image": "/images/products/3m-tm-littmann-r-master-cardiology-tm-stethoscop-54933c99.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://multimedia.3m.com/mws/media/10796J/3m-tm-littmann-r-master-cardiology-tm-stethoscope-model-2160.jpg",
-      "https://multimedia.3m.com/mws/media/984069J/3m-tm-littmann-r-master-cardiology-tm-stethoscope-model-2160.jpg",
-      "https://multimedia.3m.com/mws/media/984071J/3m-tm-littmann-r-master-cardiology-tm-stethoscope-model-2160.jpg",
-      "https://multimedia.3m.com/mws/media/722883J/3m-tm-littmann-r-master-cardiology-tm-stethoscope-model-2161.jpg",
-      "https://multimedia.3m.com/mws/media/984298J/3m-tm-littmann-r-master-cardiology-tm-stethoscope-model-2161.jpg",
-      "https://multimedia.3m.com/mws/media/130039J/learn-the-convenience-of-tunable-technology-3m-littmann-scopes.jpg",
-      "https://multimedia.3m.com/mws/media/722891J/3m-tm-littmann-r-master-cardiology-tm-stethoscope-model-2167.jpg",
-      "https://multimedia.3m.com/mws/media/984372J/3m-tm-littmann-r-master-cardiology-tm-stethoscope-model-2167.jpg",
-      "https://multimedia.3m.com/mws/media/82047J/common-questions-littmann-master-cardiology-stethoscopes.jpg"
+      "/images/products/3m-tm-littmann-r-master-cardiology-tm-stethoscop-54933c99.jpg",
+      "/images/products/3m-tm-littmann-r-master-cardiology-tm-stethoscop-e9ecd1a0.jpg",
+      "/images/products/3m-tm-littmann-r-master-cardiology-tm-stethoscop-98996cdf.jpg",
+      "/images/products/3m-tm-littmann-r-master-cardiology-tm-stethoscop-ca547f89.jpg",
+      "/images/products/3m-tm-littmann-r-master-cardiology-tm-stethoscop-7124c7c1.jpg",
+      "/images/products/learn-the-convenience-of-tunable-technology-3m-l-291c6891.jpg",
+      "/images/products/3m-tm-littmann-r-master-cardiology-tm-stethoscop-d1539eed.jpg",
+      "/images/products/3m-tm-littmann-r-master-cardiology-tm-stethoscop-0c6e48b8.jpg",
+      "/images/products/common-questions-littmann-master-cardiology-stet-1ca7cb1c.jpg"
     ],
     "sourceUrl": "https://www.3mindia.in/3M/en_IN/p/d/v000057863/",
     "description": "Outstanding acoustics: The highest in Littmann mechanical stethoscopes  Tunable diaphragm: Hear high or low frequency sounds by slightly adjusting pressure on the chestpiece  Dual-lumen tubing: Two sound paths in one tube eliminates the rubbing noise of traditional double tubes",
@@ -1459,7 +1459,7 @@ export const MEDICAL_PRODUCTS = [
       "Models Available: 2160, 2161, 2167, 2176, 2163, 2164, 2175"
     ],
     "specifications": {
-      "Brand": "Littmann®",
+      "Brand": "Littmann\u00ae",
       "Product line": "Littmann",
       "Category": "Patient Monitoring Accessories",
       "Model / SKU": "3M ID 70201184440",
@@ -1471,7 +1471,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-sterillium",
-    "name": "Sterillium®",
+    "name": "Sterillium\u00ae",
     "brand": "Raman & Weil",
     "line": "Alcohol-Based Hand Rubs",
     "category": "Alcohol-Based Hand Rubs",
@@ -1484,15 +1484,15 @@ export const MEDICAL_PRODUCTS = [
       "Pack of 2 (500 ml each)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/familyphotosterillium_1500x.webp?v=1774418397",
+    "image": "/images/products/familyphotosterillium_1500x-7454cb1c.webp",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/familyphotosterillium_1500x.webp?v=1774418397",
-      "https://ramanweil.com/cdn/shop/files/100mlsterillium_1500x.webp?v=1774418397",
-      "https://ramanweil.com/cdn/shop/files/500mlsterillium_1500x.webp?v=1774418397",
-      "https://ramanweil.com/cdn/shop/files/5litreSterillium_1500x.webp?v=1774418397",
-      "https://ramanweil.com/cdn/shop/files/sterillium-3315427_1500x.png?v=1774418397",
-      "https://ramanweil.com/cdn/shop/files/sterillium-3576622_1500x.png?v=1774418397"
+      "/images/products/familyphotosterillium_1500x-7454cb1c.webp",
+      "/images/products/100mlsterillium_1500x-665470f8.webp",
+      "/images/products/500mlsterillium_1500x-89f4f13b.webp",
+      "/images/products/5litreSterillium_1500x-c60dc859.webp",
+      "/images/products/sterillium-3315427_1500x-d5025da2.png",
+      "/images/products/sterillium-3576622_1500x-a49b3797.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/sterillium",
     "description": "Gold-standard blue alcohol-based hand rub for hygienic and surgical hand disinfection, with skin protectors for frequent use.",
@@ -1521,7 +1521,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-baccirub",
-    "name": "Baccirub®",
+    "name": "Baccirub\u00ae",
     "brand": "Raman & Weil",
     "line": "Alcohol-Based Hand Rubs",
     "category": "Alcohol-Based Hand Rubs",
@@ -1533,13 +1533,13 @@ export const MEDICAL_PRODUCTS = [
       "5 L"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/baccirub-1764611_1500x.png?v=1766474343",
+    "image": "/images/products/baccirub-1764611_1500x-fb2a0b6a.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/baccirub-1764611_1500x.png?v=1766474343",
-      "https://ramanweil.com/cdn/shop/products/baccirub-7144319_1500x.png?v=1766474340",
-      "https://ramanweil.com/cdn/shop/products/baccirub-5721845_1500x.png?v=1766474341",
-      "https://ramanweil.com/cdn/shop/products/baccirub-6802571_1500x.png?v=1766474345"
+      "/images/products/baccirub-1764611_1500x-fb2a0b6a.png",
+      "/images/products/baccirub-7144319_1500x-2ec30a22.png",
+      "/images/products/baccirub-5721845_1500x-1e2a050a.png",
+      "/images/products/baccirub-6802571_1500x-4358b79b.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/baccirub",
     "description": "Ethanol + Chlorhexidine Gluconate (CHG) alcohol hand rub with germicidal action, at a cost-effective price.",
@@ -1568,7 +1568,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-bactorub-pink",
-    "name": "Bactorub Pink®",
+    "name": "Bactorub Pink\u00ae",
     "brand": "Raman & Weil",
     "line": "Alcohol-Based Hand Rubs",
     "category": "Alcohol-Based Hand Rubs",
@@ -1580,15 +1580,15 @@ export const MEDICAL_PRODUCTS = [
       "Pack of 2 (500 ml each)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/bactorub-pink-6907397_1500x.webp?v=1766474433",
+    "image": "/images/products/bactorub-pink-6907397_1500x-b884aa4a.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/bactorub-pink-6907397_1500x.webp?v=1766474433",
-      "https://ramanweil.com/cdn/shop/files/bactorub-pink-6645002_1500x.webp?v=1766474429",
-      "https://ramanweil.com/cdn/shop/files/bactorub-pink-8430549_1500x.webp?v=1766474430",
-      "https://ramanweil.com/cdn/shop/files/bactorub-pink-6665839_1500x.webp?v=1766474431",
-      "https://ramanweil.com/cdn/shop/files/bactorub-pink-8452792_1500x.webp?v=1766474434",
-      "https://ramanweil.com/cdn/shop/files/bactorub-pink-2617073_1500x.webp?v=1766474436"
+      "/images/products/bactorub-pink-6907397_1500x-b884aa4a.png",
+      "/images/products/bactorub-pink-6645002_1500x-a20d2ea3.png",
+      "/images/products/bactorub-pink-8430549_1500x-a6a2aa0f.png",
+      "/images/products/bactorub-pink-6665839_1500x-74c7b7a7.png",
+      "/images/products/bactorub-pink-8452792_1500x-1dbff0af.webp",
+      "/images/products/bactorub-pink-2617073_1500x-4f378915.webp"
     ],
     "sourceUrl": "https://ramanweil.com/products/bactorub-pink",
     "description": "Popular Ethanol + CHG antiseptic hand rub offering broad-spectrum microbicidal action for hygienic and surgical use.",
@@ -1628,13 +1628,13 @@ export const MEDICAL_PRODUCTS = [
       "5 L"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/bactoscrub-2281360_1500x.png?v=1766474314",
+    "image": "/images/products/bactoscrub-2281360_1500x-2723b8eb.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/bactoscrub-2281360_1500x.png?v=1766474314",
-      "https://ramanweil.com/cdn/shop/products/bactoscrub-8144768_1500x.png?v=1766474311",
-      "https://ramanweil.com/cdn/shop/products/bactoscrub-2881746_1500x.png?v=1766474312",
-      "https://ramanweil.com/cdn/shop/products/bactoscrub-9401004_1500x.png?v=1766474315"
+      "/images/products/bactoscrub-2281360_1500x-2723b8eb.png",
+      "/images/products/bactoscrub-8144768_1500x-2bcba367.png",
+      "/images/products/bactoscrub-2881746_1500x-ace9762d.png",
+      "/images/products/bactoscrub-9401004_1500x-3cb9d9b2.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/bacto-scrub",
     "description": "4% Chlorhexidine Gluconate medicated hand & body wash - bactericidal, fungicidal and gentle on skin.",
@@ -1661,7 +1661,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-stellisept-med",
-    "name": "Stellisept Med®",
+    "name": "Stellisept Med\u00ae",
     "brand": "Raman & Weil",
     "line": "Surgical Hand Scrubs",
     "category": "Surgical Hand Scrubs",
@@ -1671,11 +1671,11 @@ export const MEDICAL_PRODUCTS = [
       "Not listed on R&W site (enquiry only)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/stellisept-med-3723373_1500x.webp?v=1766474383",
+    "image": "/images/products/stellisept-med-3723373_1500x-327a56aa.webp",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/stellisept-med-3723373_1500x.webp?v=1766474383",
-      "https://ramanweil.com/cdn/shop/files/stellisept-med-7222375_1500x.webp?v=1766474385"
+      "/images/products/stellisept-med-3723373_1500x-327a56aa.webp",
+      "/images/products/stellisept-med-7222375_1500x-fcf3f242.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/stellisept-med",
     "description": "Antimicrobial body and hand wash lotion with broad-spectrum action against MRSA/ORSA and VRE.",
@@ -1699,7 +1699,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-baktolin-5-5",
-    "name": "Baktolin® 5.5",
+    "name": "Baktolin\u00ae 5.5",
     "brand": "Raman & Weil",
     "line": "Hand & Body Wash",
     "category": "Hand & Body Wash",
@@ -1710,12 +1710,12 @@ export const MEDICAL_PRODUCTS = [
       "5 L"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/baktolin-55-3341833_1500x.png?v=1766474320",
+    "image": "/images/products/baktolin-55-3341833_1500x-7d15d242.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/baktolin-55-3341833_1500x.png?v=1766474320",
-      "https://ramanweil.com/cdn/shop/products/baktolin-55-8891737_1500x.png?v=1766474317",
-      "https://ramanweil.com/cdn/shop/products/baktolin-55-7003509_1500x.png?v=1766474318"
+      "/images/products/baktolin-55-3341833_1500x-7d15d242.png",
+      "/images/products/baktolin-55-8891737_1500x-d0f4a49f.png",
+      "/images/products/baktolin-55-7003509_1500x-71e8f972.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/baktolin-5-5",
     "description": "Soap-free, pH 5.5 hygienic hand and body wash lotion designed for frequent hand washers.",
@@ -1743,7 +1743,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-bacillocid-extra",
-    "name": "Bacillocid® Extra",
+    "name": "Bacillocid\u00ae Extra",
     "brand": "Raman & Weil",
     "line": "General Surface Disinfectants",
     "category": "General Surface Disinfectants",
@@ -1755,14 +1755,14 @@ export const MEDICAL_PRODUCTS = [
       "Pack of 2 (500 ml each)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/bacillocid-extra-6967601_1500x.webp?v=1766474456",
+    "image": "/images/products/bacillocid-extra-6967601_1500x-837606a2.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/bacillocid-extra-6967601_1500x.webp?v=1766474456",
-      "https://ramanweil.com/cdn/shop/files/bacillocid-extra-5280494_1500x.webp?v=1766474453",
-      "https://ramanweil.com/cdn/shop/files/bacillocid-extra-8933367_1500x.webp?v=1766474455",
-      "https://ramanweil.com/cdn/shop/files/bacillocid-extra-8101709_1500x.webp?v=1766474458",
-      "https://ramanweil.com/cdn/shop/files/bacillocid-extra-1626768_1500x.webp?v=1766474460"
+      "/images/products/bacillocid-extra-6967601_1500x-837606a2.png",
+      "/images/products/bacillocid-extra-5280494_1500x-88c41174.png",
+      "/images/products/bacillocid-extra-8933367_1500x-d1a846c8.png",
+      "/images/products/bacillocid-extra-8101709_1500x-a40748b5.webp",
+      "/images/products/bacillocid-extra-1626768_1500x-e97055b7.webp"
     ],
     "sourceUrl": "https://ramanweil.com/products/bacillocid-extra",
     "description": "Surface and environmental disinfectant concentrate with strong cleaning action and broad-spectrum, sporicidal activity.",
@@ -1800,12 +1800,12 @@ export const MEDICAL_PRODUCTS = [
       "5 L"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/bacillo-floor-3107374_1500x.webp?v=1766474291",
+    "image": "/images/products/bacillo-floor-3107374_1500x-9091e5e3.webp",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/bacillo-floor-3107374_1500x.webp?v=1766474291",
-      "https://ramanweil.com/cdn/shop/files/bacillo-floor-1906279_1500x.webp?v=1766474289",
-      "https://ramanweil.com/cdn/shop/files/bacillo-floor-6955128_1500x.webp?v=1766474290"
+      "/images/products/bacillo-floor-3107374_1500x-9091e5e3.webp",
+      "/images/products/bacillo-floor-1906279_1500x-45822e32.png",
+      "/images/products/bacillo-floor-6955128_1500x-8701d827.webp"
     ],
     "sourceUrl": "https://ramanweil.com/products/bacillo-floor-aldehyde-free",
     "description": "Economical aldehyde-free floor and surface disinfectant concentrate with built-in cleansers and a pleasant fragrance.",
@@ -1831,7 +1831,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-aceptik-hc-plus",
-    "name": "Aceptik® HC Plus",
+    "name": "Aceptik\u00ae HC Plus",
     "brand": "Raman & Weil",
     "line": "General Surface Disinfectants",
     "category": "General Surface Disinfectants",
@@ -1841,10 +1841,10 @@ export const MEDICAL_PRODUCTS = [
       "1 L"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/aceptik-hc-plus-5548505_1500x.png?v=1766474338",
+    "image": "/images/products/aceptik-hc-plus-5548505_1500x-b9e3bb9f.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/aceptik-hc-plus-5548505_1500x.png?v=1766474338"
+      "/images/products/aceptik-hc-plus-5548505_1500x-b9e3bb9f.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/aceptik-hc",
     "description": "Multipurpose hospital concentrate - disinfectant cum antiseptic and antibacterial cleansing agent.",
@@ -1870,7 +1870,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-bacillocid-special",
-    "name": "Bacillocid® Special",
+    "name": "Bacillocid\u00ae Special",
     "brand": "Raman & Weil",
     "line": "Hospital Surface Disinfectants",
     "category": "Hospital Surface Disinfectants",
@@ -1881,10 +1881,10 @@ export const MEDICAL_PRODUCTS = [
       "5 L"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/bacillocid-special-7196131_1500x.webp?v=1766474447",
+    "image": "/images/products/bacillocid-special-7196131_1500x-d2202f96.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/bacillocid-special-7196131_1500x.webp?v=1766474447"
+      "/images/products/bacillocid-special-7196131_1500x-d2202f96.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/bacillocid-special%C2%AE",
     "description": "High-level surface, environmental and equipment disinfectant concentrate for OTs, critical care and special wards.",
@@ -1922,10 +1922,10 @@ export const MEDICAL_PRODUCTS = [
       "5 L (with liquid activator)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/glutihyde-2-and-glutihyde-245-5616346_1500x.png?v=1766474323",
+    "image": "/images/products/glutihyde-2-and-glutihyde-245-5616346_1500x-a1b7bfd1.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/glutihyde-2-and-glutihyde-245-5616346_1500x.png?v=1766474323"
+      "/images/products/glutihyde-2-and-glutihyde-245-5616346_1500x-a1b7bfd1.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/glutihyde-2",
     "description": "2% glutaraldehyde high-level disinfectant for heat-sensitive endoscopes, anaesthesia accessories and instruments.",
@@ -1962,10 +1962,10 @@ export const MEDICAL_PRODUCTS = [
       "5 L (with liquid activator)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/glutihyde-2-and-glutihyde-245-5616346_1500x.png?v=1766474323",
+    "image": "/images/products/glutihyde-2-and-glutihyde-245-5616346_1500x-a1b7bfd1.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/glutihyde-2-and-glutihyde-245-5616346_1500x.png?v=1766474323"
+      "/images/products/glutihyde-2-and-glutihyde-245-5616346_1500x-a1b7bfd1.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/glutihyde-2",
     "description": "2.45% glutaraldehyde high-level disinfectant for heat-sensitive endoscopes, anaesthesia accessories and instruments.",
@@ -2002,11 +2002,11 @@ export const MEDICAL_PRODUCTS = [
       "Not listed on R&W site (enquiry only)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/rw-opa-3700672_1500x.png?v=1766474357",
+    "image": "/images/products/rw-opa-3700672_1500x-13703269.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/rw-opa-3700672_1500x.png?v=1766474357",
-      "https://ramanweil.com/cdn/shop/files/rw-opa-2079218_1500x.png?v=1766474358"
+      "/images/products/rw-opa-3700672_1500x-13703269.png",
+      "/images/products/rw-opa-2079218_1500x-8ef15b9f.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/glutihyde-opa",
     "description": "OPA-based high-level disinfectant for semi-critical medical and dental devices and endoscope reprocessing.",
@@ -2030,7 +2030,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-korsolex-rapid",
-    "name": "Korsolex® Rapid",
+    "name": "Korsolex\u00ae Rapid",
     "brand": "Raman & Weil",
     "line": "Instrument Disinfectants",
     "category": "Instrument Disinfectants",
@@ -2040,10 +2040,10 @@ export const MEDICAL_PRODUCTS = [
       "500 ml"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/korsolex-rapid-7429818_1500x.webp?v=1766474469",
+    "image": "/images/products/korsolex-rapid-7429818_1500x-8676bd3e.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/korsolex-rapid-7429818_1500x.webp?v=1766474469"
+      "/images/products/korsolex-rapid-7429818_1500x-8676bd3e.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/korsolex-rapid",
     "description": "Cold steriliser concentrate for thermolabile and thermostable instruments, effective against spores, bacteria, viruses and mycobacteria.",
@@ -2070,7 +2070,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-bodedex-forte",
-    "name": "Bodedex® Forte",
+    "name": "Bodedex\u00ae Forte",
     "brand": "Raman & Weil",
     "line": "Instrument Cleaning Solutions",
     "category": "Instrument Cleaning Solutions",
@@ -2080,10 +2080,10 @@ export const MEDICAL_PRODUCTS = [
       "500 ml"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/bodedex-forte-7839892_1500x.png?v=1766474322",
+    "image": "/images/products/bodedex-forte-7839892_1500x-1a74acac.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/bodedex-forte-7839892_1500x.png?v=1766474322"
+      "/images/products/bodedex-forte-7839892_1500x-1a74acac.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/bodedex-forte",
     "description": "pH-neutral pre-cleaner concentrate for instruments and endoscopes, removing up to 94% of bioburden.",
@@ -2110,7 +2110,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-bacillol-25",
-    "name": "Bacillol® 25",
+    "name": "Bacillol\u00ae 25",
     "brand": "Raman & Weil",
     "line": "Alcohol-Based Surface Disinfectants",
     "category": "Alcohol-Based Surface Disinfectants",
@@ -2122,14 +2122,14 @@ export const MEDICAL_PRODUCTS = [
       "Pack of 2 (250 ml each)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/bacillol-25-5085970_1500x.webp?v=1766474461",
+    "image": "/images/products/bacillol-25-5085970_1500x-57b62201.webp",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/bacillol-25-5085970_1500x.webp?v=1766474461",
-      "https://ramanweil.com/cdn/shop/files/bacillol-25-4992488_1500x.webp?v=1766474463",
-      "https://ramanweil.com/cdn/shop/files/bacillol-25-4374357_1500x.webp?v=1766474464",
-      "https://ramanweil.com/cdn/shop/files/bacillol-25-4284190_1500x.webp?v=1766474466",
-      "https://ramanweil.com/cdn/shop/files/bacillol-25-1133695_1500x.webp?v=1766474467"
+      "/images/products/bacillol-25-5085970_1500x-57b62201.webp",
+      "/images/products/bacillol-25-4992488_1500x-54ee3d89.png",
+      "/images/products/bacillol-25-4374357_1500x-2cc3074f.png",
+      "/images/products/bacillol-25-4284190_1500x-a40e571f.webp",
+      "/images/products/bacillol-25-1133695_1500x-496c0f7e.webp"
     ],
     "sourceUrl": "https://ramanweil.com/products/bacillol-25",
     "description": "Ready-to-use, aldehyde-free alcohol spray for rapid disinfection of surfaces and electronic equipment.",
@@ -2166,14 +2166,14 @@ export const MEDICAL_PRODUCTS = [
       "1 L"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/rw-ipa-70-8557140_1500x.webp?v=1766474405",
+    "image": "/images/products/rw-ipa-70-8557140_1500x-72a645a4.webp",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/rw-ipa-70-8557140_1500x.webp?v=1766474405",
-      "https://ramanweil.com/cdn/shop/files/rw-ipa-70-2196253_1500x.webp?v=1766474398",
-      "https://ramanweil.com/cdn/shop/files/rw-ipa-70-3408100_1500x.webp?v=1766474400",
-      "https://ramanweil.com/cdn/shop/files/rw-ipa-70-1938037_1500x.webp?v=1766474402",
-      "https://ramanweil.com/cdn/shop/files/rw-ipa-70-4354870_1500x.webp?v=1766474404"
+      "/images/products/rw-ipa-70-8557140_1500x-72a645a4.webp",
+      "/images/products/rw-ipa-70-2196253_1500x-813e03d9.webp",
+      "/images/products/rw-ipa-70-3408100_1500x-007c5561.webp",
+      "/images/products/rw-ipa-70-1938037_1500x-1f6df07c.webp",
+      "/images/products/rw-ipa-70-4354870_1500x-ac967faf.webp"
     ],
     "sourceUrl": "https://ramanweil.com/products/rw-ipa-70",
     "description": "70% isopropyl alcohol ready-to-use surface and equipment disinfectant that evaporates fully, leaving no residue.",
@@ -2199,7 +2199,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-baccishield",
-    "name": "Baccishield®",
+    "name": "Baccishield\u00ae",
     "brand": "Raman & Weil",
     "line": "Sporicidal Disinfectants",
     "category": "Sporicidal Disinfectants",
@@ -2209,11 +2209,11 @@ export const MEDICAL_PRODUCTS = [
       "Not listed (enquiry only)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/baccishield-9138793_1500x.jpg?v=1766474352",
+    "image": "/images/products/baccishield-9138793_1500x-2b08f9fd.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/baccishield-9138793_1500x.jpg?v=1766474352",
-      "https://ramanweil.com/cdn/shop/files/baccishield-1024096_1500x.jpg?v=1766474353"
+      "/images/products/baccishield-9138793_1500x-2b08f9fd.jpg",
+      "/images/products/baccishield-1024096_1500x-9705269d.jpg"
     ],
     "sourceUrl": "https://ramanweil.com/products/baccishield-surface-fogging",
     "description": "Hydrogen peroxide-based, broad-spectrum sporicidal surface and environmental disinfectant - non-toxic and non-irritant.",
@@ -2239,7 +2239,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-bacillocid-special-pharma",
-    "name": "Bacillocid® Special (Pharma)",
+    "name": "Bacillocid\u00ae Special (Pharma)",
     "brand": "Raman & Weil",
     "line": "Sporicidal Disinfectants",
     "category": "Sporicidal Disinfectants",
@@ -2249,10 +2249,10 @@ export const MEDICAL_PRODUCTS = [
       "Not listed (enquiry only)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/bacillocid-special-pharma-4060108_533x.webp?v=1766474414",
+    "image": "/images/products/bacillocid-special-pharma-4060108_533x-cf99d55f.webp",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/bacillocid-special-pharma-4060108_533x.webp?v=1766474414"
+      "/images/products/bacillocid-special-pharma-4060108_533x-cf99d55f.webp"
     ],
     "sourceUrl": "https://ramanweil.com/products/bacillocid-special-pharma",
     "description": "USP <1072>-compliant sporicidal surface and environmental disinfectant concentrate for high-risk pharma areas.",
@@ -2277,7 +2277,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-bacillocid-extra-pharma",
-    "name": "Bacillocid® Extra (Pharma)",
+    "name": "Bacillocid\u00ae Extra (Pharma)",
     "brand": "Raman & Weil",
     "line": "Sporicidal Disinfectants",
     "category": "Sporicidal Disinfectants",
@@ -2287,10 +2287,10 @@ export const MEDICAL_PRODUCTS = [
       "Not listed (enquiry only)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/bacillocid-extra-6967601_1500x.webp?v=1766474456",
+    "image": "/images/products/bacillocid-extra-6967601_1500x-837606a2.png",
     "imageIsRepresentative": true,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/bacillocid-extra-6967601_1500x.webp?v=1766474456"
+      "/images/products/bacillocid-extra-6967601_1500x-837606a2.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/bacillocid-extra-pharma",
     "description": "USP <1072>-compliant sporicidal surface and environmental disinfectant concentrate for high-risk pharma areas.",
@@ -2315,7 +2315,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-cutasept",
-    "name": "Cutasept®",
+    "name": "Cutasept\u00ae",
     "brand": "Raman & Weil",
     "line": "Skin Antiseptics",
     "category": "Skin Antiseptics",
@@ -2326,11 +2326,11 @@ export const MEDICAL_PRODUCTS = [
       "500 ml"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/cutasept-2975461_1500x.png?v=1766474333",
+    "image": "/images/products/cutasept-2975461_1500x-0d24203a.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/cutasept-2975461_1500x.png?v=1766474333",
-      "https://ramanweil.com/cdn/shop/products/cutasept-5956733_1500x.jpg?v=1766474334"
+      "/images/products/cutasept-2975461_1500x-0d24203a.png",
+      "/images/products/cutasept-5956733_1500x-5fbf4686.jpg"
     ],
     "sourceUrl": "https://ramanweil.com/products/cutasept-g",
     "description": "Coloured, broad-spectrum skin antiseptic for pre-operative prepping and post-closure skin care.",
@@ -2356,7 +2356,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-cutasept-f",
-    "name": "Cutasept® F",
+    "name": "Cutasept\u00ae F",
     "brand": "Raman & Weil",
     "line": "Skin Antiseptics",
     "category": "Skin Antiseptics",
@@ -2367,11 +2367,11 @@ export const MEDICAL_PRODUCTS = [
       "250 ml"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/cutaseptF-spray_1500x.webp?v=1773401436",
+    "image": "/images/products/cutaseptF-spray_1500x-4dd72143.webp",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/cutaseptF-spray_1500x.webp?v=1773401436",
-      "https://ramanweil.com/cdn/shop/files/cutaseptF_1500x.webp?v=1773401436"
+      "/images/products/cutaseptF-spray_1500x-4dd72143.webp",
+      "/images/products/cutaseptF_1500x-093202cc.webp"
     ],
     "sourceUrl": "https://ramanweil.com/products/cutasept-f",
     "description": "Colourless skin antiseptic spray that cleans, degreases and disinfects skin in 30 seconds.",
@@ -2397,7 +2397,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-bactoprep",
-    "name": "Bactoprep®",
+    "name": "Bactoprep\u00ae",
     "brand": "Raman & Weil",
     "line": "Skin Antiseptics",
     "category": "Skin Antiseptics",
@@ -2408,10 +2408,10 @@ export const MEDICAL_PRODUCTS = [
       "500 ml"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/bactoprep-8714781_1500x.png?v=1766474337",
+    "image": "/images/products/bactoprep-8714781_1500x-3ee24b10.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/bactoprep-8714781_1500x.png?v=1766474337"
+      "/images/products/bactoprep-8714781_1500x-3ee24b10.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/bactoprep",
     "description": "Ready-to-use CHG-based surgical skin prepping solution that helps prevent catheter-related bloodstream infections.",
@@ -2439,7 +2439,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-ramadine-5-7-5-10",
-    "name": "Ramadine® 5%, 7.5%, 10%",
+    "name": "Ramadine\u00ae 5%, 7.5%, 10%",
     "brand": "Raman & Weil",
     "line": "Skin Antiseptics",
     "category": "Skin Antiseptics",
@@ -2451,10 +2451,10 @@ export const MEDICAL_PRODUCTS = [
       "Ramadine 10%: 100 ml, 500 ml"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/ramadine-5-75-10-4480274_1500x.webp?v=1766474471",
+    "image": "/images/products/ramadine-5-75-10-4480274_1500x-4addde48.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/ramadine-5-75-10-4480274_1500x.webp?v=1766474471"
+      "/images/products/ramadine-5-75-10-4480274_1500x-4addde48.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/ramadine-5-7-5-10",
     "description": "Povidone-iodine antiseptic range - 5% topical solution, 7.5% scrub and 10% surgical skin prep - for skin, wounds and mucous membranes.",
@@ -2482,7 +2482,7 @@ export const MEDICAL_PRODUCTS = [
   },
   {
     "id": "raman-weil-korso-plus",
-    "name": "Korso Plus®",
+    "name": "Korso Plus\u00ae",
     "brand": "Raman & Weil",
     "line": "Fogging & Environmental Disinfection",
     "category": "Fogging & Environmental Disinfection",
@@ -2493,12 +2493,12 @@ export const MEDICAL_PRODUCTS = [
       "1 L"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/korso-plus-3764647_1500x.png?v=1772607661",
+    "image": "/images/products/korso-plus-3764647_1500x-5772917c.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/korso-plus-3764647_1500x.png?v=1772607661",
-      "https://ramanweil.com/cdn/shop/files/korso-plus-6484128_1500x.png?v=1766474345",
-      "https://ramanweil.com/cdn/shop/files/korso-plus-5119153_1500x.png?v=1766474347"
+      "/images/products/korso-plus-3764647_1500x-5772917c.png",
+      "/images/products/korso-plus-6484128_1500x-899e1124.png",
+      "/images/products/korso-plus-5119153_1500x-1e2dd126.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/korso-plus",
     "description": "Aldehyde-free 5th-generation QAC disinfectant concentrate for surface mopping, fogging and instrument disinfection.",
@@ -2536,12 +2536,12 @@ export const MEDICAL_PRODUCTS = [
       "Standard Pack (Enquiry only)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/isoflurane-4057468_1500x.png?v=1766474367",
+    "image": "/images/products/isoflurane-4057468_1500x-140082d2.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/isoflurane-4057468_1500x.png?v=1766474367",
-      "https://ramanweil.com/cdn/shop/products/isoflurane-8797855_1500x.png?v=1766474366",
-      "https://ramanweil.com/cdn/shop/products/isoflurane-4851213_1500x.png?v=1766474369"
+      "/images/products/isoflurane-4057468_1500x-140082d2.png",
+      "/images/products/isoflurane-8797855_1500x-ccc65dd5.png",
+      "/images/products/isoflurane-4851213_1500x-564ccd17.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/isoflurane",
     "description": "Stable, non-flammable second-generation general inhalation anaesthetic for smooth, rapid induction and recovery.",
@@ -2575,10 +2575,10 @@ export const MEDICAL_PRODUCTS = [
       "Standard Pack (Enquiry only)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/sevoflurane-8298752_1500x.png?v=1766474362",
+    "image": "/images/products/sevoflurane-8298752_1500x-1b412c8d.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/sevoflurane-8298752_1500x.png?v=1766474362"
+      "/images/products/sevoflurane-8298752_1500x-1b412c8d.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/sevoflurane",
     "description": "Stable, non-flammable third-generation inhalation anaesthetic with fast onset and rapid recovery.",
@@ -2613,10 +2613,10 @@ export const MEDICAL_PRODUCTS = [
       "Standard Pack (Enquiry only)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/sojourn-6742645_1500x.png?v=1766474364",
+    "image": "/images/products/sojourn-6742645_1500x-61f2e29d.png",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/sojourn-6742645_1500x.png?v=1766474364"
+      "/images/products/sojourn-6742645_1500x-61f2e29d.png"
     ],
     "sourceUrl": "https://ramanweil.com/products/sojourn",
     "description": "Stable, non-flammable third-generation inhalation anaesthetic with fast onset.",
@@ -2649,10 +2649,10 @@ export const MEDICAL_PRODUCTS = [
       "100 ml"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/100ml-cot-stand-9253601_1500x.webp?v=1766474379",
+    "image": "/images/products/100ml-cot-stand-9253601_1500x-9bca57c3.webp",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/100ml-cot-stand-9253601_1500x.webp?v=1766474379"
+      "/images/products/100ml-cot-stand-9253601_1500x-9bca57c3.webp"
     ],
     "sourceUrl": "https://ramanweil.com/products/100ml-cot-stand",
     "description": "Stainless-steel bedside stand for a 100 ml hand rub bottle, placed on each patient's bed.",
@@ -2687,10 +2687,10 @@ export const MEDICAL_PRODUCTS = [
       "500 ml"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/500ml-cot-stand-9459889_533x.jpg?v=1766474375",
+    "image": "/images/products/500ml-cot-stand-9459889_533x-f06fd4e8.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/500ml-cot-stand-9459889_533x.jpg?v=1766474375"
+      "/images/products/500ml-cot-stand-9459889_533x-f06fd4e8.jpg"
     ],
     "sourceUrl": "https://ramanweil.com/products/500ml-cot-stand",
     "description": "Stainless-steel bedside stand for a 500 ml hand rub bottle, placed on each patient's bed.",
@@ -2725,10 +2725,10 @@ export const MEDICAL_PRODUCTS = [
       "Standard Pack (Enquiry only)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/long-handle-stainless-steel-dispensing-stand-1383114_533x.webp?v=1766474381",
+    "image": "/images/products/long-handle-stainless-steel-dispensing-stand-138-1ba751fa.webp",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/long-handle-stainless-steel-dispensing-stand-1383114_533x.webp?v=1766474381"
+      "/images/products/long-handle-stainless-steel-dispensing-stand-138-1ba751fa.webp"
     ],
     "sourceUrl": "https://ramanweil.com/products/long-handle-stainless-steel-dispensing-stand",
     "description": "Long-handle stainless-steel stand for aseptic dispensing of hand rubs and scrubs at scrub stations.",
@@ -2761,10 +2761,10 @@ export const MEDICAL_PRODUCTS = [
       "Standard Pack (Enquiry only)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/files/plastic-dispensing-stand-1664310_533x.webp?v=1766474377",
+    "image": "/images/products/plastic-dispensing-stand-1664310_533x-470d1899.webp",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/files/plastic-dispensing-stand-1664310_533x.webp?v=1766474377"
+      "/images/products/plastic-dispensing-stand-1664310_533x-470d1899.webp"
     ],
     "sourceUrl": "https://ramanweil.com/products/plastic-dispensing-stand",
     "description": "Free-standing dispensing stand for hand rubs or hand washes at entrances, patient areas and restrooms.",
@@ -2797,10 +2797,10 @@ export const MEDICAL_PRODUCTS = [
       "Standard Pack (Enquiry only)"
     ],
     "colorOptions": [],
-    "image": "https://ramanweil.com/cdn/shop/products/stainless-steel-elbow-dispensing-stand-6806299_533x.jpg?v=1766474372",
+    "image": "/images/products/stainless-steel-elbow-dispensing-stand-6806299_5-ca5d49d8.jpg",
     "imageIsRepresentative": false,
     "gallery": [
-      "https://ramanweil.com/cdn/shop/products/stainless-steel-elbow-dispensing-stand-6806299_533x.jpg?v=1766474372"
+      "/images/products/stainless-steel-elbow-dispensing-stand-6806299_5-ca5d49d8.jpg"
     ],
     "sourceUrl": "https://ramanweil.com/products/stainless-steel-elbow-dispensing-stand",
     "description": "Elbow-operated stainless-steel dispensing stand for wash stations in OT, ICU and high-risk areas.",
