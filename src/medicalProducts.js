@@ -1,4 +1,5 @@
 // Auto-generated comprehensive Medical & Healthcare Catalog (3M & Raman & Weil)
+import { SUPPLIED_PRODUCTS } from './suppliedProducts.js';
 export const INDUSTRY_CATEGORIES = [
   {
     "name": "Hospitals & Healthcare",
@@ -38,7 +39,8 @@ export const INDUSTRY_CATEGORIES = [
     "icon": "pharmaceutical",
     "productCategories": [
       "Sterilisation & Monitoring",
-      "Hospital Surface Disinfectants"
+      "Hospital Surface Disinfectants",
+      "Wipes & Mop"
     ]
   },
   {
@@ -64,7 +66,16 @@ export const INDUSTRY_CATEGORIES = [
       "Skin Antiseptics",
       "Fogging & Environmental Disinfection",
       "Inhalation Anaesthesia Products",
-      "Accessories"
+      "Accessories",
+      "Wipes & Mop"
+    ]
+  },
+  {
+    "name": "Food Industry",
+    "icon": "pharmaceutical",
+    "productCategories": [
+      "Food Industry",
+      "Wipes & Mop"
     ]
   }
 ];
@@ -149,6 +160,14 @@ export const MEDICAL_CATEGORIES = [
   {
     "name": "Accessories",
     "icon": "accessory"
+  },
+  {
+    "name": "Wipes & Mop",
+    "icon": "accessory"
+  },
+  {
+    "name": "Food Industry",
+    "icon": "pharmaceutical"
   }
 ];
 
@@ -2916,5 +2935,6 @@ export const MEDICAL_PRODUCTS = [
       "Hospitals & Healthcare",
       "Operation Theatres & CSSD"
     ]
-  }
+  },
+  ...SUPPLIED_PRODUCTS
 ];
