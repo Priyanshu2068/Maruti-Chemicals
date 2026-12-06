@@ -82,6 +82,11 @@ const PRODUCT_CATEGORIES = MEDICAL_CATEGORIES.map((category) => ({
   ...category,
   icon: CATEGORY_ICONS[category.icon] || Package
 }));
+const BRAND_NAMES = [...new Set(
+  PRODUCT_LISTINGS
+    .map((product) => product.brand)
+    .filter((brand) => brand && brand !== 'Not specified')
+)].sort((a, b) => a.localeCompare(b));
 
 const slugify = (value) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const getHighResolutionProductImage = (image) => {
@@ -807,9 +812,9 @@ export default function App() {
                         className="w-full flex items-center justify-between rounded-lg px-3 py-2 text-left text-xs leading-snug hover:bg-sky-50 dark:hover:bg-slate-800 transition-colors font-semibold text-slate-700 dark:text-slate-300 cursor-pointer"
                       >
                         <span>All Brands</span>
-                        <span className="text-[10px] bg-slate-100 dark:bg-slate-800 px-1.5 py-0.5 rounded text-slate-500">88 products</span>
+                        <span className="text-[10px] bg-slate-100 dark:bg-slate-800 px-1.5 py-0.5 rounded text-slate-500">{PRODUCT_LISTINGS.length} products</span>
                       </button>
-                      {['3M', 'Raman & Weil'].map((b) => (
+                      {BRAND_NAMES.map((b) => (
                         <button
                           key={b}
                           type="button"
@@ -822,7 +827,7 @@ export default function App() {
                         >
                           <span className="text-[#0284c7] dark:text-[#4fc3f7]">{b}</span>
                           <span className="text-[10px] bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 px-1.5 py-0.5 rounded font-medium">
-                            {b === '3M' ? '51 products' : '37 products'}
+                            {PRODUCT_LISTINGS.filter((product) => product.brand === b).length} products
                           </span>
                         </button>
                       ))}
