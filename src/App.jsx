@@ -497,13 +497,16 @@ export default function App() {
     if (activeProductCategory) {
       prods = prods.filter(p => p.category === activeProductCategory.name);
     }
-    const count3M = prods.filter(p => p.brand === '3M' || p.brand.toLowerCase().includes('littmann')).length;
-    const countRW = prods.filter(p => p.brand.toLowerCase().includes('raman')).length;
-    return {
-      all: prods.length,
-      '3M': count3M,
-      'Raman & Weil': countRW
-    };
+    const counts = { all: prods.length };
+    BRAND_NAMES.forEach((b) => {
+      const bLower = b.toLowerCase();
+      counts[b] = prods.filter((p) => {
+        const prodBrand = (p.brand || '').toLowerCase();
+        if (bLower === '3m') return prodBrand === '3m' || prodBrand.includes('littmann');
+        return prodBrand === bLower;
+      }).length;
+    });
+    return counts;
   }, [activeCategory, activeProductCategory]);
 
   const visibleProductCategories = PRODUCT_CATEGORIES.filter(category =>
@@ -936,9 +939,9 @@ export default function App() {
                     }}
                     className="block w-full text-left rounded-lg px-3 py-2 text-xs hover:bg-sky-50 dark:hover:bg-slate-800"
                   >
-                    All Brands (88 products)
+                    All Brands ({PRODUCT_LISTINGS.length} products)
                   </button>
-                  {['3M', 'Raman & Weil'].map((b) => (
+                  {BRAND_NAMES.map((b) => (
                     <button
                       key={b}
                       onClick={() => {
@@ -948,7 +951,7 @@ export default function App() {
                       }}
                       className="block w-full text-left rounded-lg px-3 py-2 text-xs font-bold text-[#0284c7] dark:text-[#4fc3f7] hover:bg-sky-50 dark:hover:bg-slate-800"
                     >
-                      {b} ({b === '3M' ? '51' : '37'})
+                      {b} ({PRODUCT_LISTINGS.filter((product) => product.brand === b).length})
                     </button>
                   ))}
                 </div>
@@ -1605,8 +1608,9 @@ export default function App() {
               </span>
               {[
                 { id: 'All', label: 'All Brands', count: brandCounts.all },
-                { id: '3M', label: '3M', count: brandCounts['3M'] },
-                { id: 'Raman & Weil', label: 'Raman & Weil', count: brandCounts['Raman & Weil'] }
+                ...BRAND_NAMES
+                  .filter((b) => (brandCounts[b] || 0) > 0 || selectedBrand === b)
+                  .map((b) => ({ id: b, label: b, count: brandCounts[b] || 0 }))
               ].map((b) => {
                 const isSelected = selectedBrand === b.id;
                 return (
