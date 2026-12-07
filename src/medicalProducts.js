@@ -46,29 +46,7 @@ export const INDUSTRY_CATEGORIES = [
   {
     "name": "Operation Theatres & CSSD",
     "icon": "theatre",
-    "productCategories": [
-      "Surgical Tapes & Medical Fixation",
-      "Wound Care & Dressings",
-      "Infection Prevention",
-      "Skin Protection",
-      "Sterilisation & Monitoring",
-      "Patient Temperature Management",
-      "Patient Monitoring Accessories",
-      "Alcohol-Based Hand Rubs",
-      "Surgical Hand Scrubs",
-      "Hand & Body Wash",
-      "General Surface Disinfectants",
-      "Hospital Surface Disinfectants",
-      "Instrument Disinfectants",
-      "Instrument Cleaning Solutions",
-      "Alcohol-Based Surface Disinfectants",
-      "Sporicidal Disinfectants",
-      "Skin Antiseptics",
-      "Fogging & Environmental Disinfection",
-      "Inhalation Anaesthesia Products",
-      "Accessories",
-      "Wipes & Mop"
-    ]
+    "productCategories": []
   },
   {
     "name": "Food Industry",
@@ -211,8 +189,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201176743"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -249,8 +226,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IE410160147"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -285,8 +261,7 @@ export const MEDICAL_PRODUCTS = [
       "Category": "Surgical Tapes & Medical Fixation"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -325,8 +300,7 @@ export const MEDICAL_PRODUCTS = [
       "Category": "Surgical Tapes & Medical Fixation"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -363,8 +337,7 @@ export const MEDICAL_PRODUCTS = [
       "Category": "Surgical Tapes & Medical Fixation"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -413,8 +386,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA410134562"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -448,8 +420,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA410112329"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -483,8 +454,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA410134711"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -516,8 +486,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID B00041984"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -554,8 +523,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA420100298"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -594,8 +562,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA420100215"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -633,8 +600,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA420100199"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -671,8 +637,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA420100330"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -708,8 +673,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID IA420100314"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -744,8 +708,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID B00042019"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -778,8 +741,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -818,8 +780,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -852,8 +813,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -886,8 +846,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -920,8 +879,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -954,8 +912,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -992,8 +949,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1026,8 +982,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1067,8 +1022,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1101,8 +1055,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1136,8 +1089,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1171,8 +1123,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -1204,8 +1155,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID B00042359"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1237,8 +1187,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID B00042343"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1282,8 +1231,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185769"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1317,8 +1265,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185843"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1355,8 +1302,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185827"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1391,8 +1337,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185801"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1426,8 +1371,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185710"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1463,8 +1407,7 @@ export const MEDICAL_PRODUCTS = [
       "Model / SKU": "3M ID 70201185876"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1500,8 +1443,7 @@ export const MEDICAL_PRODUCTS = [
       "Color Options": "3 options available"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1550,8 +1492,7 @@ export const MEDICAL_PRODUCTS = [
       "Color Options": "7 options available"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1601,8 +1542,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Diagnostic Laboratories"
     ]
   },
   {
@@ -1649,8 +1589,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Diagnostic Laboratories"
     ]
   },
   {
@@ -1698,8 +1637,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Diagnostic Laboratories",
-      "Operation Theatres & CSSD"
+      "Diagnostic Laboratories"
     ]
   },
   {
@@ -1744,8 +1682,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "100 ml, 500 ml, 5 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1783,8 +1720,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "Not listed on R&W site (enquiry only)"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1828,8 +1764,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "500 ml, 5 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1875,8 +1810,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "500 ml, 5 L, Pack of 2 x 500 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1918,8 +1852,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "500 ml, 5 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -1958,8 +1891,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack size": "1 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2001,8 +1933,7 @@ export const MEDICAL_PRODUCTS = [
     },
     "industries": [
       "Hospitals & Healthcare",
-      "Pharmaceutical Manufacturing",
-      "Operation Theatres & CSSD"
+      "Pharmaceutical Manufacturing"
     ]
   },
   {
@@ -2042,8 +1973,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack size": "5 L with liquid activator"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2083,8 +2013,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack size": "5 L with liquid activator"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2122,8 +2051,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "Not listed on R&W site (enquiry only)"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2163,8 +2091,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack size": "500 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2204,8 +2131,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack size": "500 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2250,8 +2176,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "250 ml, 5 L, Pack of 2 x 250 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2295,8 +2220,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "250 ml, 1 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2336,8 +2260,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "Not listed (enquiry only)"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2375,8 +2298,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "Not listed (enquiry only)"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2414,8 +2336,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "Not listed (enquiry only)"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2456,8 +2377,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "100 ml, 500 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2498,8 +2418,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "50 ml, 250 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2541,8 +2460,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "100 ml, 500 ml"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2585,8 +2503,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "100 ml and 500 ml (all strengths); 2 L (5% only)"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2630,8 +2547,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes": "100 ml, 1 L"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2670,8 +2586,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes / price": "Enquiry only on R&W site"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2709,8 +2624,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes / price": "Enquiry only on R&W site"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2746,8 +2660,7 @@ export const MEDICAL_PRODUCTS = [
       "Pack sizes / price": "Enquiry only on R&W site"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2785,8 +2698,7 @@ export const MEDICAL_PRODUCTS = [
       "Fits": "100 ml bottle"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2824,8 +2736,7 @@ export const MEDICAL_PRODUCTS = [
       "Fits": "500 ml bottle"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2861,8 +2772,7 @@ export const MEDICAL_PRODUCTS = [
       "Material": "Stainless steel"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2898,8 +2808,7 @@ export const MEDICAL_PRODUCTS = [
       "Material": "Plastic"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   {
@@ -2935,8 +2844,7 @@ export const MEDICAL_PRODUCTS = [
       "Material": "Stainless steel"
     },
     "industries": [
-      "Hospitals & Healthcare",
-      "Operation Theatres & CSSD"
+      "Hospitals & Healthcare"
     ]
   },
   ...SUPPLIED_PRODUCTS

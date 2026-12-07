@@ -1,4 +1,4 @@
-const cssdAndPharma = ['Operation Theatres & CSSD', 'Pharmaceutical Manufacturing'];
+const cssdAndPharma = ['Pharmaceutical Manufacturing'];
 const foodIndustry = ['Food Industry'];
 const wipesAndMopIndustries = [...foodIndustry, ...cssdAndPharma];
 

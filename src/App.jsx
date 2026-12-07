@@ -513,13 +513,17 @@ export default function App() {
     return counts;
   }, [activeCategory, activeProductCategory]);
 
+  const searchIsActive = searchQuery.trim().length > 0;
   const visibleProductCategories = PRODUCT_CATEGORIES.filter(category =>
     filteredProducts.some(product => product.category === category.name)
   );
   const visibleIndustryCategories = CATEGORIES.filter(category =>
-    filteredProducts.some(product => category.productCategories.includes(product.category))
+    (!searchIsActive && selectedBrand === 'All') ||
+    filteredProducts.some(product =>
+      category.productCategories.includes(product.category) ||
+      (product.industries && product.industries.includes(category.name))
+    )
   );
-  const searchIsActive = searchQuery.trim().length > 0;
   const activeProductImages = activeProduct
     ? (activeProduct.gallery?.length ? activeProduct.gallery : activeProduct.image ? [activeProduct.image] : [])
     : [];
@@ -1767,22 +1771,30 @@ export default function App() {
             darkMode ? 'bg-slate-900 border-slate-800' : 'bg-white border-slate-200'
           }`}>
             <AlertCircle className="w-12 h-12 text-slate-400 mx-auto mb-4" />
-            <h3 className="text-lg font-bold text-slate-900 dark:text-white">No Medical Products Matched Your Criteria</h3>
+            <h3 className="text-lg font-bold text-slate-900 dark:text-white">
+              {!searchIsActive && activeCategory
+                ? `No Products Currently Listed in ${activeCategory.name}`
+                : 'No Medical Products Matched Your Criteria'}
+            </h3>
             <p className="mt-1 text-xs text-slate-500 max-w-md mx-auto">
-              We couldn't find products matching "{searchQuery}". Try a product name, brand (such as 3M), product category, model, or listed size.
+              {!searchIsActive && activeCategory
+                ? `Products for ${activeCategory.name} are being updated. Please explore other industry sectors or contact our procurement desk for supply enquiries.`
+                : `We couldn't find products matching "${searchQuery}". Try a product name, brand (such as 3M), product category, model, or listed size.`}
             </p>
             <button
               onClick={() => {
                 setSearchQuery('');
                 setSelectedBrand('All');
-                if (page.type === 'group' || page.type === 'brand') {
+                if (!searchIsActive && activeCategory) {
+                  navigateTo('/');
+                } else if (page.type === 'group' || page.type === 'brand') {
                   const target = effectiveIndustry ? `/category/${slugify(effectiveIndustry)}` : '/';
                   navigateTo(target);
                 }
               }}
               className="mt-5 px-4 py-2 rounded-xl text-xs font-semibold bg-[#0284c7] text-white hover:bg-[#0369a1] cursor-pointer"
             >
-              Reset Filters
+              {!searchIsActive && activeCategory ? 'Browse All Industries' : 'Reset Filters'}
             </button>
           </div>
         ) : page.type === 'home' && !searchIsActive ? (
@@ -1791,7 +1803,10 @@ export default function App() {
               const Icon = category.icon;
               const groupCount = PRODUCT_CATEGORIES.filter(productCategory =>
                 category.productCategories.includes(productCategory.name) &&
-                filteredProducts.some(product => product.category === productCategory.name)
+                filteredProducts.some(product =>
+                  product.category === productCategory.name &&
+                  (!product.industries || product.industries.includes(category.name))
+                )
               ).length;
 
               return (
