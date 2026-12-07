@@ -82,11 +82,15 @@ const PRODUCT_CATEGORIES = MEDICAL_CATEGORIES.map((category) => ({
   ...category,
   icon: CATEGORY_ICONS[category.icon] || Package
 }));
-const BRAND_NAMES = [...new Set(
-  PRODUCT_LISTINGS
-    .map((product) => product.brand)
-    .filter((brand) => brand && brand !== 'Not specified')
-)].sort((a, b) => a.localeCompare(b));
+const BRAND_NAMES = ['3M', 'Raman & Weil'];
+const getBrandProductCount = (products, brand) => {
+  const bLower = brand.toLowerCase();
+  return products.filter((p) => {
+    const prodBrand = (p.brand || '').toLowerCase();
+    if (bLower === '3m') return prodBrand === '3m' || prodBrand.includes('littmann');
+    return prodBrand === bLower;
+  }).length;
+};
 
 const slugify = (value) => value.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const getHighResolutionProductImage = (image) => {
@@ -830,7 +834,7 @@ export default function App() {
                         >
                           <span className="text-[#0284c7] dark:text-[#4fc3f7]">{b}</span>
                           <span className="text-[10px] bg-sky-50 dark:bg-sky-950 text-sky-700 dark:text-sky-300 px-1.5 py-0.5 rounded font-medium">
-                            {PRODUCT_LISTINGS.filter((product) => product.brand === b).length} products
+                            {getBrandProductCount(PRODUCT_LISTINGS, b)} products
                           </span>
                         </button>
                       ))}
@@ -951,7 +955,7 @@ export default function App() {
                       }}
                       className="block w-full text-left rounded-lg px-3 py-2 text-xs font-bold text-[#0284c7] dark:text-[#4fc3f7] hover:bg-sky-50 dark:hover:bg-slate-800"
                     >
-                      {b} ({PRODUCT_LISTINGS.filter((product) => product.brand === b).length})
+                      {b} ({getBrandProductCount(PRODUCT_LISTINGS, b)})
                     </button>
                   ))}
                 </div>
