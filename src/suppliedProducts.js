@@ -226,29 +226,6 @@ export const SUPPLIED_PRODUCTS = [
     industries: cssdAndPharma
   },
   {
-    id: '3m-attest-steam-biological-indicator-1262p',
-    name: '3M™ Attest™ Biological Indicators, 1262P',
-    brand: '3M',
-    line: 'Attest',
-    category: 'Sterilisation & Monitoring',
-    model: '1262P',
-    packaging: '25 Indicators/Box',
-    packOptions: ['1262P — 25 Indicators/Box (Color code: brown)'],
-    colorOptions: [],
-    image: '/images/products/biological-indicator-1262-s-tif-4251f1f7.jpg',
-    imageIsRepresentative: true,
-    gallery: ['/images/products/biological-indicator-1262-s-tif-4251f1f7.jpg'],
-    description: 'For use with steam sterilizers—Geobacillus stearothermophilus.',
-    applications: ['Steam sterilization'],
-    specifications: {
-      'Product name in ordering information': '3M Attest Biological Indicators',
-      'Catalogue number': '1262P',
-      'Description': 'Color code: brown',
-      'Indicators/Box': '25'
-    },
-    industries: cssdAndPharma
-  },
-  {
     id: '3m-attest-incubator',
     name: '3M™ Attest™ Incubator',
     brand: '3M',

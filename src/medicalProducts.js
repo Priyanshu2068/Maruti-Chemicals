@@ -1040,7 +1040,8 @@ export const MEDICAL_PRODUCTS = [
     "packaging": "1262, 100/Box, 4 Boxes/Carton (3M ID 70200503483)",
     "packOptions": [
       "1262, 100/Box, 4 Boxes/Carton (3M ID 70200503483)",
-      "1262-S (3M ID 70200750589)"
+      "1262-S (3M ID 70200750589)",
+      "1262P — 25 Indicators/Box (Color code: brown)"
     ],
     "colorOptions": [],
     "image": "/images/products/biological-indicator-1262-s-tif-4251f1f7.jpg",
@@ -1054,13 +1055,15 @@ export const MEDICAL_PRODUCTS = [
       "Dimensions and Classifications(Sizes Available)",
       "1262, 100/Box, 4 Boxes/Carton",
       "3M ID: 70200503483",
-      "1262-S"
+      "1262-S",
+      "1262P — 25 Indicators/Box (Color code: brown)"
     ],
     "specifications": {
       "Brand": "3M",
       "Product line": "Attest",
       "Category": "Sterilisation & Monitoring",
-      "Model / SKU": "3M ID 70200503483"
+      "Model / SKU": "3M ID 70200503483",
+      "Catalogue numbers": "1262, 1262-S, 1262P (25 Indicators/Box, Brown)"
     },
     "industries": [
       "Hospitals & Healthcare",
