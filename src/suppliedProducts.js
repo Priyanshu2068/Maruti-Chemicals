@@ -1,6 +1,8 @@
-const cssdAndPharma = ['Pharmaceutical Manufacturing'];
+const Pharma = ['Pharmaceutical Manufacturing'];
 const foodIndustry = ['Food Industry'];
-const wipesAndMopIndustries = [...foodIndustry, ...cssdAndPharma];
+const wipesAndMopIndustries = [...foodIndustry, ...Pharma];
+const cssd = ['Operation Theatres & CSSD'];
+const cssdAndPharma = [...cssd, ...Pharma];
 
 export const SUPPLIED_PRODUCTS = [
   {
@@ -223,7 +225,7 @@ export const SUPPLIED_PRODUCTS = [
       'Product name in ordering information': '3M Attest Monitoring Kit',
       'Contents': 'One roll of Comply 1222-6N Indicator Tape; one box of Attest 1262P Biological Indicators; an Attest 116 Incubator; one bag of Comply 1243B Chemical Integrators; one Attest 1266 Log Book; wall chart'
     },
-    industries: cssdAndPharma
+    industries: Pharma
   },
   {
     id: '3m-attest-incubator',
@@ -245,7 +247,7 @@ export const SUPPLIED_PRODUCTS = [
       '126': '28 vial capacity',
       'Use': 'For use with 1262/1262P Attest biological indicators (56°C)'
     },
-    industries: cssdAndPharma
+    industries: Pharma
   },
   {
     id: '3m-comply-sterigage-chemical-integrators-1243b',
@@ -266,7 +268,7 @@ export const SUPPLIED_PRODUCTS = [
       'Catalogue number': '1243B',
       'Indicators/Bag': '100'
     },
-    industries: cssdAndPharma
+    industries: Pharma
   },
   {
     id: '3m-comply-steam-indicator-tape-1222',
@@ -294,7 +296,7 @@ export const SUPPLIED_PRODUCTS = [
       '1222-6N width': '3/4”',
       '1222-2N width': '2”'
     },
-    industries: cssdAndPharma
+    industries: Pharma
   },
   {
     id: '3m-attest-record-keeping-system',
@@ -320,6 +322,144 @@ export const SUPPLIED_PRODUCTS = [
       '1266S product name': 'Replacement Record Charts',
       '1266S description': 'For use with steam sterilization',
       '1266S charts/book': '50'
+    },
+    industries: Pharma
+  },
+  {
+    id: 'autoclave-slefa',
+    name: 'Vertical Autoclave (SLEFA Series)',
+    brand: 'Equitron',
+    line: 'Autoclaves',
+    category: 'Laboratory Medical Equipment',
+    model: '#7421SLEFA – #74403SLEFA',
+    packaging: '43 L to 212 L chamber capacity',
+    packOptions: [
+      '#7421SLEFA — 43 / 35 L, Ø 300 x 500 mm, 103.4 kPa (15 psi) / 122°C',
+      '#7431SLEFA — 64 / 53 L, Ø 350 x 550 mm, 103.4 kPa (15 psi) / 122°C',
+      '#7440SLEFA — 91 / 75 L, Ø 400 x 600 mm, 103.4 kPa (15 psi) / 122°C',
+      '#7441SLEFA — 135 / 113 L, Ø 450 x 710 mm, 103.4 kPa (15 psi) / 122°C',
+      '#7451SLEFA — 212 / 180 L, Ø 550 x 760 mm, 103.4 kPa (15 psi) / 122°C',
+      '#7423SLEFA — 43 / 35 L, Ø 300 x 500 mm, 206.8 kPa (30 psi) / 135°C',
+      '#7433SLEFA — 64 / 53 L, Ø 350 x 550 mm, 206.8 kPa (30 psi) / 135°C',
+      '#74403SLEFA — 91 / 75 L, Ø 400 x 600 mm, 206.8 kPa (30 psi) / 135°C'
+    ],
+    colorOptions: [],
+    image: '/images/products/autoclave-slefa-1.jpg',
+    imageIsRepresentative: false,
+    gallery: [
+      '/images/products/autoclave-slefa-1.jpg',
+      '/images/products/autoclave-slefa-2.jpg'
+    ],
+    description: 'Fully automatic, microprocessor-controlled vertical autoclave with an ergonomic single-lever lid closing system. Lid safety interlock prevents the process from starting unless the lid is fully locked, and the lid cannot be opened while the chamber is under pressure. Chamber is designed and tested as per ASME guidelines.',
+    applications: [
+      'Steam sterilization',
+      'CSSD',
+      'Operation theatres',
+      'Laboratories'
+    ],
+    specifications: {
+      'Control': 'Fully automatic, microprocessor controller',
+      'Lid closing': 'Ergonomic single lever',
+      'Lid safety': 'Process will not start unless lid is locked fully; lid will not open when chamber is under pressure',
+      'Over temperature safety': 'Independent alarm',
+      'Models': 'High speed 134°C (30 psi) models / external panels in SS 304',
+      'Design standard': 'Chamber designed and tested as per ASME guidelines',
+      'Supplied with': 'SS wire mesh carrier(s) and spare gasket',
+      'Max. operating parameters': '103.4 kPa (15 psi) / 122°C or 206.8 kPa (30 psi) / 135°C, depending on model'
+    },
+    industries: cssdAndPharma
+  },
+  {
+    id: 'autoclave-horizontal-square',
+    name: 'Autoclave Horizontal Square / Rectangular',
+    brand: 'Equitron',
+    line: 'Autoclaves',
+    category: 'Laboratory Medical Equipment',
+    model: '#7461-0324 / 0432 / 0540 (SU1G, SU2G)',
+    packaging: '324 L to 540 L effective volume; 1 or 2 doors',
+    packOptions: [
+      '#7461-0324-SU1G — 324 L, 1 door, 600 x 600 x 920 mm',
+      '#7461-0324-SU2G — 324 L, 2 doors, 600 x 600 x 920 mm',
+      '#7461-0432-SU1G — 432 L, 1 door, 600 x 600 x 1220 mm',
+      '#7461-0432-SU2G — 432 L, 2 doors, 600 x 600 x 1220 mm',
+      '#7461-0540-SU1G — 540 L, 1 door, 600 x 600 x 1520 mm',
+      '#7461-0540-SU2G — 540 L, 2 doors, 600 x 600 x 1520 mm'
+    ],
+    colorOptions: [],
+    image: '/images/products/autoclave-horizontal-square-1.jpg',
+    imageIsRepresentative: false,
+    gallery: [
+      '/images/products/autoclave-horizontal-square-1.jpg',
+      '/images/products/autoclave-horizontal-square-2.jpg'
+    ],
+    description: 'CAT A horizontal square / rectangular autoclave with automated sliding door for convenient loading and unloading. Compact design for confined spaces, with pre and post vacuum using a low-noise liquid ring pump, touchscreen HMI with advanced PLC, and built-in Bowie-Dick and Vacuum Leak Test cycles. Compliant with HTM 2010, EN 285 and FDA; chamber manufactured and tested as per ASME guidelines.',
+    applications: [
+      'Steam sterilization',
+      'CSSD',
+      'Operation theatres',
+      'Hospitals'
+    ],
+    specifications: {
+      'Category': 'CAT A, CE marked',
+      'Door': 'Automated sliding door',
+      'Design': 'Compact; optimised chamber and tray/carriage loading design',
+      'Valves': 'All control valves to chamber and jacket are pneumatic',
+      'Vacuum': 'Pre and post vacuum using a superior low-noise liquid ring pump',
+      'Controls': 'Touchscreen HMI with advanced PLC for process accuracy and repeatability',
+      'Documentation': 'Advanced cycle documenting options',
+      'Safety': 'Corrective action on power failure',
+      'Test cycles': 'Built-in Bowie-Dick and Vacuum Leak Test cycles',
+      'Compliance': 'HTM 2010, EN 285 and FDA',
+      'Design standard': 'Chamber manufactured and tested as per ASME guidelines',
+      'Optional': 'Critical utility monitoring system and vacuum pump water-saving solution',
+      'Steam source': 'Built-in steam generator',
+      'Max. operating parameters': '206.8 kPa (30 psi) / 135°C / Vacuum'
+    },
+    industries: cssdAndPharma
+  },
+  {
+    id: 'autoclave-horizontal-cylindrical',
+    name: 'Autoclave Horizontal Cylindrical',
+    brand: 'Equitron',
+    line: 'Autoclaves',
+    category: 'Laboratory Medical Equipment',
+    model: '#7461-0075 / 0138 / 0216 / 0255 (CH1G, CH2G)',
+    packaging: '75 L to 255 L effective volume; 1 or 2 doors',
+    packOptions: [
+      '#7461-0075-CH1G — 75 L, 1 door, Ø 400 x 650 mm',
+      '#7461-0138-CH1G — 138 L, 1 door, Ø 400 x 1140 mm',
+      '#7461-0138-CH2G — 138 L, 2 doors, Ø 400 x 1100 mm',
+      '#7461-0216-CH1G — 216 L, 1 door, Ø 500 x 1150 mm',
+      '#7461-0216-CH2G — 216 L, 2 doors, Ø 500 x 1100 mm',
+      '#7461-0255-CH1G — 255 L, 1 door, Ø 500 x 1390 mm',
+      '#7461-0255-CH2G — 255 L, 2 doors, Ø 500 x 1300 mm'
+    ],
+    colorOptions: [],
+    image: '/images/products/autoclave-horizontal-cylindrical-1.jpg',
+    imageIsRepresentative: false,
+    gallery: [
+      '/images/products/autoclave-horizontal-cylindrical-1.jpg',
+      '/images/products/autoclave-horizontal-cylindrical-2.jpg'
+    ],
+    description: 'CAT A horizontal cylindrical autoclave with a unique single lever locking mechanism for effortless locking. Touch screen graphical programmable logic control with a preset library of cycles, and documenting of 3 temperature and 1 pressure channel along with F0 summation to an external DMP (included). Compliant with HTM 2010, EN 285 and FDA; chamber and loading trays of SS 316, designed and tested as per ASME guidelines.',
+    applications: [
+      'Steam sterilization',
+      'CSSD',
+      'Operation theatres',
+      'Hospitals'
+    ],
+    specifications: {
+      'Category': 'CAT A, CE marked',
+      'Locking': 'Unique single lever locking mechanism',
+      'Controls': 'Touch screen graphical programmable logic control with preset library of cycles',
+      'Documentation': '3 temperature and 1 pressure channel with F0 summation to external DMP (included)',
+      'Safety': 'Corrective action on power failure',
+      'Compliance': 'HTM 2010, EN 285 and FDA',
+      'Material': 'Chamber and loading trays of SS 316',
+      'Design standard': 'Chamber designed and tested as per ASME guidelines',
+      'Optional': 'Four-side external panelling; 21 CFR compliant software',
+      'Steam source': 'Built-in steam generator',
+      'Max. operating parameters': '206.8 kPa (30 psi) / 135°C / Vacuum'
     },
     industries: cssdAndPharma
   }

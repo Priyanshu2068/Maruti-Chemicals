@@ -40,13 +40,16 @@ export const INDUSTRY_CATEGORIES = [
     "productCategories": [
       "Sterilisation & Monitoring",
       "Hospital Surface Disinfectants",
-      "Wipes & Mop"
+      "Wipes & Mop",
+      "Laboratory Medical Equipment"
     ]
   },
   {
     "name": "Operation Theatres & CSSD",
     "icon": "theatre",
-    "productCategories": []
+    "productCategories": [
+      "Laboratory Medical Equipment"
+    ]
   },
   {
     "name": "Food Industry",
@@ -146,6 +149,10 @@ export const MEDICAL_CATEGORIES = [
   {
     "name": "Food Industry",
     "icon": "pharmaceutical"
+  },
+  {
+    "name": "Laboratory Medical Equipment",
+    "icon": "accessory"
   }
 ];
 
